@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-11-28T01:29:44.422Z",
- "updated_at": "2026-11-28T01:29:44.422Z",
+ "stats_checked_at": "2026-11-29T01:27:35.414Z",
+ "updated_at": "2026-11-29T01:27:35.414Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -1556,6 +1556,57 @@
    ],
    "reference_assets": true,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126295921642397833",
+   "category": "edit",
+   "title": {
+    "zh": "三组照片配九宫格复古手绘双联海报",
+    "en": "Three diptych posters pairing photos with 3x3 sketch grids"
+   },
+   "creator": {
+    "handle": "Just_sharon7",
+    "name": "Sharon Riley"
+   },
+   "original_post_url": "https://x.com/Just_sharon7/status/2126295921642397833",
+   "posted_at": "2026-11-27T12:43:47.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYId88QWEAA3kE-?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYId8-BXIAAYEIP?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYId88PXUAAIwCo?format=jpg&name=small"
+    }
+   ],
+   "views": 26439,
+   "likes": 171,
+   "bookmarks": 8,
+   "views_checked_at": "2026-11-29T01:27:35.414Z",
+   "tools_reported": [
+    "TapNow"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Just_sharon7/status/2126295921642397833",
+    "length": 1112,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126295921642397833"
+   },
    "resources": []
   },
   {
@@ -5252,6 +5303,116 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126130876665012704",
+   "category": "design",
+   "title": {
+    "zh": "以角色姓名文字构筑的极简肖像海报",
+    "en": "Typographic character portraits built from repeated names"
+   },
+   "creator": {
+    "handle": "DeepBlueX0",
+    "name": "DeepBlue深藍"
+   },
+   "original_post_url": "https://x.com/DeepBlueX0/status/2126130876665012704",
+   "posted_at": "2026-11-27T01:47:57.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYGImymbQAA4G0a?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYGImyqbIAA6UuK?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 940,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYGImyobcAALX6t?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYGImynaoAADfsh?format=jpg&name=small"
+    }
+   ],
+   "views": 6145,
+   "likes": 169,
+   "bookmarks": 130,
+   "views_checked_at": "2026-11-29T01:27:35.414Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/DeepBlueX0/status/2126130876665012704",
+    "length": 386,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126130876665012704"
+   },
+   "resources": []
+  },
+  {
+   "id": "2126253744048554148",
+   "category": "illustration",
+   "title": {
+    "zh": "棱镜虹彩光影与残像风动漫角色肖像",
+    "en": "Anime heroines in prismatic rainbow light and afterimages"
+   },
+   "creator": {
+    "handle": "DeepBlueX0",
+    "name": "DeepBlue深藍"
+   },
+   "original_post_url": "https://x.com/DeepBlueX0/status/2126253744048554148",
+   "posted_at": "2026-11-27T09:56:11.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYH4gLvbgAExdIK?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYH4gLvbIAAs7mn?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYH4gLuaAAIgvrW?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYH4gLwacAAGX3c?format=jpg&name=small"
+    }
+   ],
+   "views": 5702,
+   "likes": 154,
+   "bookmarks": 102,
+   "views_checked_at": "2026-11-29T01:27:35.414Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/DeepBlueX0/status/2126253744048554148",
+    "length": 377,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126253744048554148"
+   },
    "resources": []
   },
   {

@@ -1,6 +1,6 @@
 # Illustration & anime
 
-18 works, 5 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+19 works, 6 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -21,4 +21,5 @@
 | [Autumn village rooftops among maple trees](https://x.com/DeryaTR_/status/2122068315690692778) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [Final Fantasy VII characters in cinematic anime style](https://x.com/AIna_artmusic/status/2121765678382252363) | image | [@AIna_artmusic](https://x.com/AIna_artmusic) | — |
 | [Four watercolor travel postcards of famous world cities](https://x.com/Naiknelofar788/status/2124723328414048351) | image | [@Naiknelofar788](https://x.com/Naiknelofar788) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124723328414048351) |
+| [Anime heroines in prismatic rainbow light and afterimages](https://x.com/DeepBlueX0/status/2126253744048554148) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126253744048554148) |
 | [Stylized animation "The Last Court" and character sheets](https://x.com/itsPixieVerse/status/2125586355124306111) | video | [@itsPixieVerse](https://x.com/itsPixieVerse) | — |

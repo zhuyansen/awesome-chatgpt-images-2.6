@@ -1,6 +1,6 @@
 # 海报排版
 
-共 31 个作品，其中 18 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 32 个作品，其中 19 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -33,5 +33,6 @@
 | [彩色花朵环绕的宣传标题卡](https://x.com/vikktorrrre/status/2118128944058716210) | image | [@vikktorrrre](https://x.com/vikktorrrre) | — |
 | [圣诞插画与复古几何色卡上下拼贴海报三张](https://x.com/Just_sharon7/status/2125520256022216961) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2125520256022216961) |
 | [三个品牌的网约车广告系列](https://x.com/Diplomeme/status/2119302158936146170) | image | [@Diplomeme](https://x.com/Diplomeme) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2119302158936146170) |
+| [以角色姓名文字构筑的极简肖像海报](https://x.com/DeepBlueX0/status/2126130876665012704) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2126130876665012704) |
 | [石榴与草莓植物图鉴及几何重构分屏海报](https://x.com/Just_sharon7/status/2124201696830386391) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124201696830386391) |
 | [四幅地标字母构成建筑海报](https://x.com/Aiwithkami/status/2121660880178106681) | image | [@Aiwithkami](https://x.com/Aiwithkami) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2121660880178106681) |

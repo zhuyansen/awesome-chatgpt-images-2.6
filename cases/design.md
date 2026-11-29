@@ -1,6 +1,6 @@
 # Posters, typography & design
 
-31 works, 18 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+32 works, 19 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -33,5 +33,6 @@
 | [Pastel blossoms framing a promotional title card](https://x.com/vikktorrrre/status/2118128944058716210) | image | [@vikktorrrre](https://x.com/vikktorrrre) | — |
 | [Three holiday illustrations paired with retro posters](https://x.com/Just_sharon7/status/2125520256022216961) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2125520256022216961) |
 | [Three branded ride-hailing campaigns](https://x.com/Diplomeme/status/2119302158936146170) | image | [@Diplomeme](https://x.com/Diplomeme) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2119302158936146170) |
+| [Typographic character portraits built from repeated names](https://x.com/DeepBlueX0/status/2126130876665012704) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126130876665012704) |
 | [Botanical pomegranate and strawberry split geometry posters](https://x.com/Just_sharon7/status/2124201696830386391) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124201696830386391) |
 | [Four landmark monogram architectural posters](https://x.com/Aiwithkami/status/2121660880178106681) | image | [@Aiwithkami](https://x.com/Aiwithkami) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2121660880178106681) |

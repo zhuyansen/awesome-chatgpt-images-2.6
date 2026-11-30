@@ -1,6 +1,6 @@
 # 人像摄影
 
-共 5 个作品，其中 2 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 7 个作品，其中 4 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -9,3 +9,5 @@
 | [罪恶都市街头系列：敞篷车、快餐店鳄鱼与赛车](https://x.com/Just_sharon7/status/2124175776727658761) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124175776727658761) |
 | [泳池边身穿泳装的俏皮眨眼肖像](https://x.com/XeroMETAL/status/2119432059760566311) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [四张写实日本女性办公室随拍](https://x.com/buusk4/status/2118543259257712714) | image | [@buusk4](https://x.com/buusk4) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118543259257712714) |
+| [华夏历代女性传统内衣国风人像海报](https://x.com/DeepBlueX0/status/2126508537883037710) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2126508537883037710) |
+| [阳光穿透蕾丝头纱的新娘特写人像](https://x.com/sereinworld/status/2126705700353331674) | image | [@sereinworld](https://x.com/sereinworld) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2126705700353331674) |

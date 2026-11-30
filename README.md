@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Images and GIFs made with **ChatGPT Images 2.6** (OpenAI, released 2026-11-04; GPT-Image-2.6 Flare / Sunburst in the API) by creators on X: **132** works, **51** with the prompt the creator shared. Updated daily (last update: 2026-11-29).
+Images and GIFs made with **ChatGPT Images 2.6** (OpenAI, released 2026-11-04; GPT-Image-2.6 Flare / Sunburst in the API) by creators on X: **135** works, **54** with the prompt the creator shared. Updated daily (last update: 2026-11-30).
 
 Browse with playable GIFs and one-click copy: **[jasonzhu.ai/en/prompts/chatgpt-images-2-6](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6)**
 
@@ -24,10 +24,10 @@ Browse with playable GIFs and one-click copy: **[jasonzhu.ai/en/prompts/chatgpt-
 ## Categories
 
 - [GIFs & animation](cases/gif.md) (30)
-- [Portraits & photo](cases/portrait.md) (5)
+- [Portraits & photo](cases/portrait.md) (7)
 - [Illustration & anime](cases/illustration.md) (19)
 - [Product shots & ads](cases/product.md) (2)
-- [Posters, typography & design](cases/design.md) (32)
+- [Posters, typography & design](cases/design.md) (33)
 - [Photo edits & reference images](cases/edit.md) (14)
 - [Stickers & memes](cases/sticker.md) (6)
 - [Model comparisons](cases/comparison.md) (24)

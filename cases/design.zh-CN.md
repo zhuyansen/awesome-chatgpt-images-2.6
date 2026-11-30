@@ -1,6 +1,6 @@
 # 海报排版
 
-共 32 个作品，其中 19 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 33 个作品，其中 20 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -25,6 +25,7 @@
 | [颜料、水花、泡泡与蜂蜜冒险海报组](https://x.com/MrLarus/status/2120183974912036870) | image | [@MrLarus](https://x.com/MrLarus) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2120183974912036870) |
 | [互动黑胶唱片商店网页](https://x.com/AmirMushich/status/2119859995248312662) | video | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [深色创意作品集网站首页](https://x.com/viktoroddy/status/2119985044542705916) | video | [@viktoroddy](https://x.com/viktoroddy) | — |
+| [亚洲四城三色丝网印刷秋日旅行海报](https://x.com/kingofdairyque/status/2126555220906062282) | image | [@kingofdairyque](https://x.com/kingofdairyque) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2126555220906062282) |
 | [纽约、东京、巴黎与罗马复古手绘旅行海报](https://x.com/Aiwithkami/status/2124401464932184540) | image | [@Aiwithkami](https://x.com/Aiwithkami) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124401464932184540) |
 | [书本展开式游戏菜单](https://x.com/Stefan_3D_AI/status/2121647529750311377) | video | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | — |
 | [嵌套拱门中的超现实地标旅行海报](https://x.com/Naiknelofar788/status/2122546769049624715) | image | [@Naiknelofar788](https://x.com/Naiknelofar788) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2122546769049624715) |

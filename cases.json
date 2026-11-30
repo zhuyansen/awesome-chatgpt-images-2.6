@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-11-29T01:27:35.414Z",
- "updated_at": "2026-11-29T01:27:35.414Z",
+ "stats_checked_at": "2026-11-30T01:30:31.278Z",
+ "updated_at": "2026-11-30T01:30:31.278Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -4432,6 +4432,61 @@
    "resources": []
   },
   {
+   "id": "2126555220906062282",
+   "category": "design",
+   "title": {
+    "zh": "亚洲四城三色丝网印刷秋日旅行海报",
+    "en": "Three-ink silkscreen autumn posters of four Asian cities"
+   },
+   "creator": {
+    "handle": "kingofdairyque",
+    "name": "Simply Ray"
+   },
+   "original_post_url": "https://x.com/kingofdairyque/status/2126555220906062282",
+   "posted_at": "2026-11-28T05:54:08.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 720,
+     "height": 900,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYMKq2dacAAUJNJ?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 720,
+     "height": 900,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYMKrZnasAAP8ZR?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 720,
+     "height": 900,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYMKr85aQAALbLe?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 720,
+     "height": 900,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYMKskAa8AACvRL?format=jpg&name=small"
+    }
+   ],
+   "views": 9214,
+   "likes": 271,
+   "bookmarks": 192,
+   "views_checked_at": "2026-11-30T01:30:31.278Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/kingofdairyque/status/2126555220906062282",
+    "length": 1357,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126555220906062282"
+   },
+   "resources": []
+  },
+  {
    "id": "2121082378047086863",
    "category": "illustration",
    "title": {
@@ -5223,6 +5278,61 @@
    "resources": []
   },
   {
+   "id": "2126508537883037710",
+   "category": "portrait",
+   "title": {
+    "zh": "华夏历代女性传统内衣国风人像海报",
+    "en": "Historical Chinese women's innerwear portrait posters"
+   },
+   "creator": {
+    "handle": "DeepBlueX0",
+    "name": "DeepBlue深藍"
+   },
+   "original_post_url": "https://x.com/DeepBlueX0/status/2126508537883037710",
+   "posted_at": "2026-11-28T02:48:38.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYLgPOWbsAAmUcT?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYLgPOZaQAAA7qm?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYLgPOcbwAAHrRl?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYLgPOZaQAEjuVK?format=jpg&name=small"
+    }
+   ],
+   "views": 6505,
+   "likes": 116,
+   "bookmarks": 88,
+   "views_checked_at": "2026-11-30T01:30:31.278Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/DeepBlueX0/status/2126508537883037710",
+    "length": 1010,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126508537883037710"
+   },
+   "resources": []
+  },
+  {
    "id": "2119302158936146170",
    "category": "design",
    "title": {
@@ -5303,6 +5413,61 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126705700353331674",
+   "category": "portrait",
+   "title": {
+    "zh": "阳光穿透蕾丝头纱的新娘特写人像",
+    "en": "Sunlit close-up portraits of a bride under a lace veil"
+   },
+   "creator": {
+    "handle": "sereinworld",
+    "name": "serein"
+   },
+   "original_post_url": "https://x.com/sereinworld/status/2126705700353331674",
+   "posted_at": "2026-11-28T15:52:05.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYOTjLDbgAAn82E?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYOTjLAb0AA2L2g?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYOTjK8asAElwIP?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYOTjK4bMAAUnsd?format=jpg&name=small"
+    }
+   ],
+   "views": 6242,
+   "likes": 664,
+   "bookmarks": 159,
+   "views_checked_at": "2026-11-30T01:30:31.278Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/sereinworld/status/2126705706099425616",
+    "length": 957,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126705700353331674"
+   },
    "resources": []
   },
   {

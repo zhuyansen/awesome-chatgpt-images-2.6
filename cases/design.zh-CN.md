@@ -1,12 +1,13 @@
 # 海报排版
 
-共 33 个作品，其中 20 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 35 个作品，其中 22 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
 | [中文书法与大字排版的风景海报](https://x.com/Leviwoyun/status/2120469968060043639) | image | [@Leviwoyun](https://x.com/Leviwoyun) | — |
 | [特拉维夫-雅法等距插画地图](https://x.com/DmytroKrasun/status/2119841736679686222) | video | [@DmytroKrasun](https://x.com/DmytroKrasun) | — |
 | [展示穿搭模特与商品标签的时尚购物界面](https://x.com/viktoroddy/status/2119741442012893369) | video | [@viktoroddy](https://x.com/viktoroddy) | — |
+| [三张摄影与极简插画拼接海报](https://x.com/Maercihh/status/2127394792141476137) | image | [@Maercihh](https://x.com/Maercihh) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2127394792141476137) |
 | [“Money Moves” 金融科技落地页](https://x.com/bogdan_qclay/status/2122244915946225682) | video | [@bogdan_qclay](https://x.com/bogdan_qclay) | — |
 | [喜庆红色插画微信红包封面](https://x.com/VaneAILab/status/2123039101318255047) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [手账拼贴风植物养护图文排版合集](https://x.com/VaneAILab/status/2124407558916169814) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
@@ -20,6 +21,7 @@
 | [四位经典虚构女性角色极简负空间海报](https://x.com/DeepBlueX0/status/2125797925695684995) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2125797925695684995) |
 | [地标建筑摄影与几何抽象分屏海报系列](https://x.com/ZaraIrahh/status/2124087683983257695) | image | [@ZaraIrahh](https://x.com/ZaraIrahh) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124087683983257695) |
 | [区块化排版与文字融合艺术海报系列](https://x.com/MrLarus/status/2125257923131773007) | image | [@MrLarus](https://x.com/MrLarus) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2125257923131773007) |
+| [摄影与蓝色图解对照的编辑风双联海报三张](https://x.com/sipteaandcoffee/status/2127108231008850187) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2127108231008850187) |
 | [文具变成四幅微缩城市插画](https://x.com/MrLarus/status/2119426684848107773) | image | [@MrLarus](https://x.com/MrLarus) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2119426684848107773) |
 | [复古怀表知识卡片](https://x.com/Leviwoyun/status/2120682994029727756) | video | [@Leviwoyun](https://x.com/Leviwoyun) | — |
 | [颜料、水花、泡泡与蜂蜜冒险海报组](https://x.com/MrLarus/status/2120183974912036870) | image | [@MrLarus](https://x.com/MrLarus) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2120183974912036870) |

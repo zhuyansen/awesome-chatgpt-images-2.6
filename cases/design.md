@@ -1,12 +1,13 @@
 # Posters, typography & design
 
-33 works, 20 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+35 works, 22 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
 | [Scenic Chinese calligraphy posters with bold typography](https://x.com/Leviwoyun/status/2120469968060043639) | image | [@Leviwoyun](https://x.com/Leviwoyun) | — |
 | [Isometric illustrated map of Tel Aviv-Yafo](https://x.com/DmytroKrasun/status/2119841736679686222) | video | [@DmytroKrasun](https://x.com/DmytroKrasun) | — |
 | [Fashion storefront UI with styled models and product labels](https://x.com/viktoroddy/status/2119741442012893369) | video | [@viktoroddy](https://x.com/viktoroddy) | — |
+| [Split-layout photo and minimalist print poster trio](https://x.com/Maercihh/status/2127394792141476137) | image | [@Maercihh](https://x.com/Maercihh) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127394792141476137) |
 | [Money Moves fintech landing page](https://x.com/bogdan_qclay/status/2122244915946225682) | video | [@bogdan_qclay](https://x.com/bogdan_qclay) | — |
 | [Festive red illustrated WeChat envelope cover](https://x.com/VaneAILab/status/2123039101318255047) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [Scrapbook-style plant care social post layouts](https://x.com/VaneAILab/status/2124407558916169814) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
@@ -20,6 +21,7 @@
 | [Minimalist negative-space posters of four iconic heroines](https://x.com/DeepBlueX0/status/2125797925695684995) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2125797925695684995) |
 | [Landmarks in split photo and geometric poster series](https://x.com/ZaraIrahh/status/2124087683983257695) | image | [@ZaraIrahh](https://x.com/ZaraIrahh) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124087683983257695) |
 | [Artistic typography and graphic design poster series](https://x.com/MrLarus/status/2125257923131773007) | image | [@MrLarus](https://x.com/MrLarus) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2125257923131773007) |
+| [Three editorial diptych posters pairing photos and diagrams](https://x.com/sipteaandcoffee/status/2127108231008850187) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127108231008850187) |
 | [Stationery turned into a four-part miniature city](https://x.com/MrLarus/status/2119426684848107773) | image | [@MrLarus](https://x.com/MrLarus) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2119426684848107773) |
 | [Vintage pocket watch knowledge card](https://x.com/Leviwoyun/status/2120682994029727756) | video | [@Leviwoyun](https://x.com/Leviwoyun) | — |
 | [Paint, water, bubbles and honey adventure posters](https://x.com/MrLarus/status/2120183974912036870) | image | [@MrLarus](https://x.com/MrLarus) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2120183974912036870) |

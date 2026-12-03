@@ -1,10 +1,11 @@
 # 模型对比
 
-共 24 个作品，其中 3 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 26 个作品，其中 4 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
 | [护肤沙龙网页：ChatGPT 与 Gemini 对比](https://x.com/hinakira_ai/status/2118213172943577144) | image | [@hinakira_ai](https://x.com/hinakira_ai) | — |
+| [对半切开汉堡特写：GPT Image 2 与 2.6 对比](https://x.com/Angaisb_/status/2127505872947400930) | image | [@Angaisb_](https://x.com/Angaisb_) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2127505872947400930) |
 | [电梯镜自拍：GPT Image 2.6 与 Seedream 5.5 对比](https://x.com/simonecanciello/status/2120189335194706023) | image | [@simonecanciello](https://x.com/simonecanciello) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2120189335194706023) |
 | [四种图像模型生成的香港夜景自拍](https://x.com/VibeEverything/status/2120470049672826952) | image | [@VibeEverything](https://x.com/VibeEverything) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2120470049672826952) |
 | [五种模型对同一人像进行 15 次编辑的对比](https://x.com/VORTEX_Promos/status/2119928374235701452) | video | [@VORTEX_Promos](https://x.com/VORTEX_Promos) | — |
@@ -25,6 +26,7 @@
 | [四页图解式图像创作指南](https://x.com/gufutokuku999/status/2118946557319856526) | image | [@gufutokuku999](https://x.com/gufutokuku999) | — |
 | [四种模型的女性日常人像对比](https://x.com/EEJ_OOXO/status/2120772387348300055) | image | [@EEJ_OOXO](https://x.com/EEJ_OOXO) | — |
 | [同一时尚场景中的两张不同面孔](https://x.com/SOPHIA_AIART/status/2118685698056483227) | image | [@SOPHIA_AIART](https://x.com/SOPHIA_AIART) | — |
+| [冷萃咖啡馆微缩模型：DALL-E 3 与 ChatGPT Images 2.6 对比](https://x.com/flowersslop/status/2127594548557959534) | image | [@flowersslop](https://x.com/flowersslop) | — |
 | [街头四人抓拍对比：Kling Image 4.0 与 GPT Image 2.6](https://x.com/VermaAakash3/status/2124542401171820720) | image | [@VermaAakash3](https://x.com/VermaAakash3) | — |
 | [MiniMax H3-Image 与 GPT Image 2.6 人像对比](https://x.com/kentdhani/status/2122504273963761736) | image | [@kentdhani](https://x.com/kentdhani) | — |
 | [GPT Image 2.6 与 Seedream 5.5 的动漫角色对比](https://x.com/Mayz1169/status/2120147921069019473) | image | [@Mayz1169](https://x.com/Mayz1169) | — |

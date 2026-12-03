@@ -1,6 +1,6 @@
 # Illustration & anime
 
-19 works, 6 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+21 works, 6 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -16,7 +16,9 @@
 | [Walking heroine on an autumn New York street](https://x.com/ZaraIrahh/status/2118655272050663653) | video | [@ZaraIrahh](https://x.com/ZaraIrahh) | — |
 | [Hand-drawn seaside stories with a dog](https://x.com/MrLarus/status/2122349313770856909) | image | [@MrLarus](https://x.com/MrLarus) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2122349313770856909) |
 | [Painted lakeside view with cat and mountains](https://x.com/DeryaTR_/status/2121591769347612821) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |
+| [Anime wrestler confronting man in bar, animation](https://x.com/SFYakuzaWars/status/2127534406256746786) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
 | [Snowy village lane with purple blossoms, palette-knife painting](https://x.com/DeryaTR_/status/2121082378047086863) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |
+| [Anime maid singing at school festival, animation](https://x.com/a0mUYucgm3JTJp9/status/2127519287619260828) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [Repair workers on giant mechanical parts](https://x.com/MrLarus/status/2119822756347036091) | image | [@MrLarus](https://x.com/MrLarus) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2119822756347036091) |
 | [Autumn village rooftops among maple trees](https://x.com/DeryaTR_/status/2122068315690692778) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [Final Fantasy VII characters in cinematic anime style](https://x.com/AIna_artmusic/status/2121765678382252363) | image | [@AIna_artmusic](https://x.com/AIna_artmusic) | — |

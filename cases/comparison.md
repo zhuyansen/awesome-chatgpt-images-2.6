@@ -1,10 +1,11 @@
 # Model comparisons
 
-24 works, 3 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+26 works, 4 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
 | [Skincare salon landing pages: ChatGPT vs Gemini](https://x.com/hinakira_ai/status/2118213172943577144) | image | [@hinakira_ai](https://x.com/hinakira_ai) | — |
+| [Halved cheeseburger close-up: GPT Image 2 vs 2.6](https://x.com/Angaisb_/status/2127505872947400930) | image | [@Angaisb_](https://x.com/Angaisb_) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127505872947400930) |
 | [Elevator mirror portraits: GPT Image 2.6 vs Seedream 5.5](https://x.com/simonecanciello/status/2120189335194706023) | image | [@simonecanciello](https://x.com/simonecanciello) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2120189335194706023) |
 | [Hong Kong night selfies across four image models](https://x.com/VibeEverything/status/2120470049672826952) | image | [@VibeEverything](https://x.com/VibeEverything) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2120470049672826952) |
 | [Five-model comparison of 15 edits to one portrait](https://x.com/VORTEX_Promos/status/2119928374235701452) | video | [@VORTEX_Promos](https://x.com/VORTEX_Promos) | — |
@@ -25,6 +26,7 @@
 | [Four-page illustrated guide to image prompting](https://x.com/gufutokuku999/status/2118946557319856526) | image | [@gufutokuku999](https://x.com/gufutokuku999) | — |
 | [Four-model comparison of a woman's everyday portraits](https://x.com/EEJ_OOXO/status/2120772387348300055) | image | [@EEJ_OOXO](https://x.com/EEJ_OOXO) | — |
 | [Same fashion scene, two different faces](https://x.com/SOPHIA_AIART/status/2118685698056483227) | image | [@SOPHIA_AIART](https://x.com/SOPHIA_AIART) | — |
+| [Cold-brew cafe diorama: DALL-E 3 vs ChatGPT Images 2.6](https://x.com/flowersslop/status/2127594548557959534) | image | [@flowersslop](https://x.com/flowersslop) | — |
 | [Candid street group walk: Kling Image 4.0 vs GPT Image 2.6](https://x.com/VermaAakash3/status/2124542401171820720) | image | [@VermaAakash3](https://x.com/VermaAakash3) | — |
 | [MiniMax H3-Image vs GPT Image 2.6 portrait comparison](https://x.com/kentdhani/status/2122504273963761736) | image | [@kentdhani](https://x.com/kentdhani) | — |
 | [Same anime character across GPT Image 2.6 and Seedream 5.5](https://x.com/Mayz1169/status/2120147921069019473) | image | [@Mayz1169](https://x.com/Mayz1169) | — |

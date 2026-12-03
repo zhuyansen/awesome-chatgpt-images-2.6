@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-01T17:28:02.713Z",
- "updated_at": "2026-12-01T17:28:02.713Z",
+ "stats_checked_at": "2026-12-02T22:52:27.754Z",
+ "updated_at": "2026-12-02T22:52:27.754Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -40,6 +40,52 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127505872947400930",
+   "category": "comparison",
+   "title": {
+    "zh": "对半切开汉堡特写：GPT Image 2 与 2.6 对比",
+    "en": "Halved cheeseburger close-up: GPT Image 2 vs 2.6"
+   },
+   "creator": {
+    "handle": "Angaisb_",
+    "name": "Angel 🎄"
+   },
+   "original_post_url": "https://x.com/Angaisb_/status/2127505872947400930",
+   "posted_at": "2026-11-30T20:51:41.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1024,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYZqkz-XAAACN9V?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1024,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYZqlGZWQAAKAaO?format=jpg&name=small"
+    }
+   ],
+   "views": 175865,
+   "likes": 404,
+   "bookmarks": 65,
+   "views_checked_at": "2026-12-02T01:18:38.343Z",
+   "tools_reported": [
+    "Nano Banana 2",
+    "Nano Banana Pro"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/Angaisb_/status/2127505872947400930",
+    "length": 49,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127505872947400930"
+   },
    "resources": []
   },
   {
@@ -2203,6 +2249,61 @@
    "resources": []
   },
   {
+   "id": "2127585252004806717",
+   "category": "portrait",
+   "title": {
+    "zh": "古镇中的魏晋风露肩汉服旅拍人像",
+    "en": "Candid Wei-Jin hanfu portraits in an ancient water town"
+   },
+   "creator": {
+    "handle": "DeepBlueX0",
+    "name": "DeepBlue深藍"
+   },
+   "original_post_url": "https://x.com/DeepBlueX0/status/2127585252004806717",
+   "posted_at": "2026-12-01T02:07:07.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYazfJabQAAXjq0?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYazfJSbUAABKt3?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYazfKSacAAvDgN?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYazfJOb0AAhGBr?format=jpg&name=small"
+    }
+   ],
+   "views": 22652,
+   "likes": 451,
+   "bookmarks": 277,
+   "views_checked_at": "2026-12-02T22:52:27.754Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/DeepBlueX0/status/2127585252004806717",
+    "length": 476,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127585252004806717"
+   },
+   "resources": []
+  },
+  {
    "id": "2123822959085412744",
    "category": "illustration",
    "title": {
@@ -2753,6 +2854,63 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127748910110404659",
+   "category": "edit",
+   "title": {
+    "zh": "实景摄影与 3D 积木微缩对照海报",
+    "en": "Split-screen posters pairing photos with 3D block dioramas"
+   },
+   "creator": {
+    "handle": "sipteaandcoffee",
+    "name": "kold Coffee"
+   },
+   "original_post_url": "https://x.com/sipteaandcoffee/status/2127748910110404659",
+   "posted_at": "2026-12-01T12:57:26.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYdIS9UW4AAJP4l?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYdIS9UXYAAMHax?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYdIS9TXoAAaY6A?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYdIS9WWcAAuqGj?format=jpg&name=small"
+    }
+   ],
+   "views": 17588,
+   "likes": 174,
+   "bookmarks": 54,
+   "views_checked_at": "2026-12-02T22:52:27.754Z",
+   "tools_reported": [
+    "TapNow"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/sipteaandcoffee/status/2127748910110404659",
+    "length": 5610,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127748910110404659"
+   },
    "resources": []
   },
   {
@@ -4280,6 +4438,40 @@
    "resources": []
   },
   {
+   "id": "2127534406256746786",
+   "category": "illustration",
+   "title": {
+    "zh": "酒吧里制伏男子的动画风女摔角手短片",
+    "en": "Anime wrestler confronting man in bar, animation"
+   },
+   "creator": {
+    "handle": "SFYakuzaWars",
+    "name": "Street Fighter: Yakuza Wars"
+   },
+   "original_post_url": "https://x.com/SFYakuzaWars/status/2127534406256746786",
+   "posted_at": "2026-11-30T22:45:04.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127533319998844929/img/7VlyXBbj_nl1NqaX.jpg"
+    }
+   ],
+   "views": 10706,
+   "likes": 109,
+   "bookmarks": 60,
+   "views_checked_at": "2026-12-02T01:18:38.343Z",
+   "tools_reported": [
+    "Seedance 2.0",
+    "Dreamina"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2122336282093469990",
    "category": "edit",
    "title": {
@@ -4587,6 +4779,45 @@
    "resources": []
   },
   {
+   "id": "2127594548557959534",
+   "category": "comparison",
+   "title": {
+    "zh": "冷萃咖啡馆微缩模型：DALL-E 3 与 ChatGPT Images 2.6 对比",
+    "en": "Cold-brew cafe diorama: DALL-E 3 vs ChatGPT Images 2.6"
+   },
+   "creator": {
+    "handle": "flowersslop",
+    "name": "Flowers ☾"
+   },
+   "original_post_url": "https://x.com/flowersslop/status/2127594548557959534",
+   "posted_at": "2026-12-01T02:44:03.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1792,
+     "height": 1024,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYa6lyMXoAAiMwJ?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1536,
+     "height": 1024,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYa6y1IWsAA4B5x?format=jpg&name=small"
+    }
+   ],
+   "views": 9050,
+   "likes": 116,
+   "bookmarks": 18,
+   "views_checked_at": "2026-12-02T22:52:27.754Z",
+   "tools_reported": [
+    "DALL-E 3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2121082378047086863",
    "category": "illustration",
    "title": {
@@ -4703,6 +4934,39 @@
     "Claude Fable 5.2",
     "Tripo P2.0",
     "Higgsfield MCP"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127519287619260828",
+   "category": "illustration",
+   "title": {
+    "zh": "学园祭上比心唱歌的二次元女仆动画",
+    "en": "Anime maid singing at school festival, animation"
+   },
+   "creator": {
+    "handle": "a0mUYucgm3JTJp9",
+    "name": "izumi"
+   },
+   "original_post_url": "https://x.com/a0mUYucgm3JTJp9/status/2127519287619260828",
+   "posted_at": "2026-11-30T21:45:00.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1120,
+     "height": 1504,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYYjPSLb0AAe78q.jpg"
+    }
+   ],
+   "views": 8263,
+   "likes": 255,
+   "bookmarks": 55,
+   "views_checked_at": "2026-12-02T01:18:38.343Z",
+   "tools_reported": [
+    "Seedance 2.5"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -5290,6 +5554,37 @@
    "resources": []
   },
   {
+   "id": "2127761128508039677",
+   "category": "portrait",
+   "title": {
+    "zh": "泳池边穿碎花比基尼微笑的短发女生视频",
+    "en": "Smiling woman in floral bikini by a pool, video"
+   },
+   "creator": {
+    "handle": "XeroMETAL",
+    "name": "ぽんこつん＠レッチリになりたいマン"
+   },
+   "original_post_url": "https://x.com/XeroMETAL/status/2127761128508039677",
+   "posted_at": "2026-12-01T13:45:59.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 448,
+     "height": 672,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127761107209355264/img/Du3IH6kC6o2n2_EH.jpg"
+    }
+   ],
+   "views": 6769,
+   "likes": 212,
+   "bookmarks": 62,
+   "views_checked_at": "2026-12-02T22:52:27.754Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2120147921069019473",
    "category": "comparison",
    "title": {
@@ -5374,6 +5669,61 @@
     "source_url": "https://x.com/Naiknelofar788/status/2124723328414048351",
     "length": 1551,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124723328414048351"
+   },
+   "resources": []
+  },
+  {
+   "id": "2127654112305218038",
+   "category": "edit",
+   "title": {
+    "zh": "四组照片人物抠图搭配手绘涂鸦卡片前后对比",
+    "en": "Four before-and-after photo cutouts on doodle cards"
+   },
+   "creator": {
+    "handle": "Ziha_ai",
+    "name": "Ziha"
+   },
+   "original_post_url": "https://x.com/Ziha_ai/status/2127654112305218038",
+   "posted_at": "2026-12-01T06:40:44.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYbyHJxboAE7Km2?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYbyHJ8aYAAsxry?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYbyHJsbEAAWkD6?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYbyHJ-bwAA-6Qd?format=jpg&name=small"
+    }
+   ],
+   "views": 6509,
+   "likes": 166,
+   "bookmarks": 116,
+   "views_checked_at": "2026-12-02T22:52:27.754Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Ziha_ai/status/2127654112305218038",
+    "length": 2927,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127654112305218038"
    },
    "resources": []
   },

@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-02T22:52:27.754Z",
- "updated_at": "2026-12-02T22:52:27.754Z",
+ "stats_checked_at": "2026-12-04T01:28:17.691Z",
+ "updated_at": "2026-12-04T01:28:17.691Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -6063,6 +6063,55 @@
    ],
    "reference_assets": true,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128117483643252890",
+   "category": "product",
+   "title": {
+    "zh": "水果冰茶系列生活方式商业广告海报",
+    "en": "Three fruit iced tea ad posters with lifestyle model"
+   },
+   "creator": {
+    "handle": "Maercihh",
+    "name": "Maercih"
+   },
+   "original_post_url": "https://x.com/Maercihh/status/2128117483643252890",
+   "posted_at": "2026-12-02T13:22:01.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYiXca9bgAAYENn?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 736,
+     "height": 1104,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYiXca_aYAAONm_?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYiXca8agAAGJiR?format=jpg&name=small"
+    }
+   ],
+   "views": 5545,
+   "likes": 135,
+   "bookmarks": 37,
+   "views_checked_at": "2026-12-04T01:28:17.691Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Maercihh/status/2128117483643252890",
+    "length": 6192,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128117483643252890"
+   },
    "resources": []
   },
   {

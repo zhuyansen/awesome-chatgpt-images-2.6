@@ -1,6 +1,6 @@
 # Posters, typography & design
 
-35 works, 22 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+36 works, 22 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | [Split-layout photo and minimalist print poster trio](https://x.com/Maercihh/status/2127394792141476137) | image | [@Maercihh](https://x.com/Maercihh) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127394792141476137) |
 | [Money Moves fintech landing page](https://x.com/bogdan_qclay/status/2122244915946225682) | video | [@bogdan_qclay](https://x.com/bogdan_qclay) | — |
 | [Festive red illustrated WeChat envelope cover](https://x.com/VaneAILab/status/2123039101318255047) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
+| [36 editorial magazine cover designs](https://x.com/VaneAILab/status/2128426708592443680) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [Scrapbook-style plant care social post layouts](https://x.com/VaneAILab/status/2124407558916169814) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [Geometric dissection posters of everyday objects](https://x.com/Just_sharon7/status/2124546208442069073) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124546208442069073) |
 | [Scientific infographics on polymers and toxicity](https://x.com/guishou_56/status/2119617631422669200) | image | [@guishou_56](https://x.com/guishou_56) | — |

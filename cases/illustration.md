@@ -1,10 +1,11 @@
 # Illustration & anime
 
-21 works, 6 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+23 works, 6 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
 | [Cozy language-learning farm game interface](https://x.com/alexcooldev/status/2118446768006541800) | video | [@alexcooldev](https://x.com/alexcooldev) | — |
+| [Sakura vs. Karin yakuza anime ending animation](https://x.com/SFYakuzaWars/status/2128495530393149689) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
 | [Dark sci-fi signal-lost music video](https://x.com/studio_yebisu/status/2119963905380536814) | video | [@studio_yebisu](https://x.com/studio_yebisu) | — |
 | [Paper-collage sun and birds animation](https://x.com/kevin_t_ngo/status/2119436039488156158) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [Smiling blob in a pastel paper-cut game landscape](https://x.com/kevin_t_ngo/status/2122969346935017497) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
@@ -17,6 +18,7 @@
 | [Hand-drawn seaside stories with a dog](https://x.com/MrLarus/status/2122349313770856909) | image | [@MrLarus](https://x.com/MrLarus) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2122349313770856909) |
 | [Painted lakeside view with cat and mountains](https://x.com/DeryaTR_/status/2121591769347612821) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [Anime wrestler confronting man in bar, animation](https://x.com/SFYakuzaWars/status/2127534406256746786) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
+| [Animated 2D pixel-art RPG battle sequence](https://x.com/gamemangaanime/status/2128504450230927645) | video | [@gamemangaanime](https://x.com/gamemangaanime) | — |
 | [Snowy village lane with purple blossoms, palette-knife painting](https://x.com/DeryaTR_/status/2121082378047086863) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [Anime maid singing at school festival, animation](https://x.com/a0mUYucgm3JTJp9/status/2127519287619260828) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [Repair workers on giant mechanical parts](https://x.com/MrLarus/status/2119822756347036091) | image | [@MrLarus](https://x.com/MrLarus) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2119822756347036091) |

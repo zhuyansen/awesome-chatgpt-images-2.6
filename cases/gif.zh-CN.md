@@ -1,6 +1,6 @@
 # GIF 动图
 
-共 30 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 31 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -20,6 +20,7 @@
 | [蓝发女仆吃白饭的表情 GIF](https://x.com/Gorden_Sun/status/2118166046175908016) | image | [@Gorden_Sun](https://x.com/Gorden_Sun) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118166046175908016) |
 | [草地视角的阳光公园写实短片](https://x.com/Super_Nius/status/2123073957800898969) | video | [@Super_Nius](https://x.com/Super_Nius) | — |
 | [像素风法师与格斗家动作循环](https://x.com/LerSentAI/status/2118173626424025414) | gif | [@LerSentAI](https://x.com/LerSentAI) | — |
+| [阳光卧室里女仆喊人起床动画](https://x.com/a0mUYucgm3JTJp9/status/2128968839131959413) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [橙色放射背景中的眼镜男肖像循环 GIF](https://x.com/CuiMao/status/2118271313764925886) | gif | [@CuiMao](https://x.com/CuiMao) | — |
 | [角色弹跳登场 GIF](https://x.com/YU_TAI2414/status/2118343700929753503) | gif | [@YU_TAI2414](https://x.com/YU_TAI2414) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118343700929753503) |
 | [战士、宝剑、摩托车与猫的四组动图参考](https://x.com/xikhar/status/2118407355859878352) | gif | [@xikhar](https://x.com/xikhar) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118407355859878352) |

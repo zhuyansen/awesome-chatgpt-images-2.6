@@ -1,6 +1,6 @@
 # GIFs & animation
 
-30 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+31 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -20,6 +20,7 @@
 | [Blue-haired maid eating rice, reaction GIF](https://x.com/Gorden_Sun/status/2118166046175908016) | image | [@Gorden_Sun](https://x.com/Gorden_Sun) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118166046175908016) |
 | [Grass-level journey through a sunlit park, video](https://x.com/Super_Nius/status/2123073957800898969) | video | [@Super_Nius](https://x.com/Super_Nius) | — |
 | [Pixel-art wizard and fighter action loop](https://x.com/LerSentAI/status/2118173626424025414) | gif | [@LerSentAI](https://x.com/LerSentAI) | — |
+| [Anime maid waking someone up on a sunlit bed, animation](https://x.com/a0mUYucgm3JTJp9/status/2128968839131959413) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [Bespectacled man with orange radial backdrop, looping GIF](https://x.com/CuiMao/status/2118271313764925886) | gif | [@CuiMao](https://x.com/CuiMao) | — |
 | [Bouncing character entrance GIF](https://x.com/YU_TAI2414/status/2118343700929753503) | gif | [@YU_TAI2414](https://x.com/YU_TAI2414) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118343700929753503) |
 | [Four animated reference concepts: warrior, sword, bike and cat](https://x.com/xikhar/status/2118407355859878352) | gif | [@xikhar](https://x.com/xikhar) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118407355859878352) |

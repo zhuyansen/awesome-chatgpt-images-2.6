@@ -1,10 +1,11 @@
 # 插画动漫
 
-共 21 个作品，其中 6 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 23 个作品，其中 6 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
 | [温馨语言学习农场游戏界面](https://x.com/alexcooldev/status/2118446768006541800) | video | [@alexcooldev](https://x.com/alexcooldev) | — |
+| [樱与卡琳极道风结局动画](https://x.com/SFYakuzaWars/status/2128495530393149689) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
 | [黑暗科幻风的“信号丢失”音乐视频](https://x.com/studio_yebisu/status/2119963905380536814) | video | [@studio_yebisu](https://x.com/studio_yebisu) | — |
 | [纸张拼贴风太阳与飞鸟动画](https://x.com/kevin_t_ngo/status/2119436039488156158) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [粉彩剪纸风游戏场景中的微笑团子](https://x.com/kevin_t_ngo/status/2122969346935017497) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
@@ -17,6 +18,7 @@
 | [手绘人物与小狗的海边故事组](https://x.com/MrLarus/status/2122349313770856909) | image | [@MrLarus](https://x.com/MrLarus) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2122349313770856909) |
 | [湖畔猫咪与群山的彩绘风景](https://x.com/DeryaTR_/status/2121591769347612821) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [酒吧里制伏男子的动画风女摔角手短片](https://x.com/SFYakuzaWars/status/2127534406256746786) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
+| [2D 像素风奇幻 RPG 战斗动画](https://x.com/gamemangaanime/status/2128504450230927645) | video | [@gamemangaanime](https://x.com/gamemangaanime) | — |
 | [紫花映雪的小镇街巷刮刀油画](https://x.com/DeryaTR_/status/2121082378047086863) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [学园祭上比心唱歌的二次元女仆动画](https://x.com/a0mUYucgm3JTJp9/status/2127519287619260828) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [巨型机械零件上的维修工人组图](https://x.com/MrLarus/status/2119822756347036091) | image | [@MrLarus](https://x.com/MrLarus) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2119822756347036091) |

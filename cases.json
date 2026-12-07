@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-04T01:28:17.691Z",
- "updated_at": "2026-12-04T01:28:17.691Z",
+ "stats_checked_at": "2026-12-07T01:26:37.525Z",
+ "updated_at": "2026-12-07T01:26:37.525Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -674,6 +674,43 @@
    "resources": []
   },
   {
+   "id": "2128425217190150557",
+   "category": "portrait",
+   "title": {
+    "zh": "千禧复古风闪光灯三格人像拼贴",
+    "en": "Three-panel Y2K flash portrait collage"
+   },
+   "creator": {
+    "handle": "MissDelulu9",
+    "name": "Eesha"
+   },
+   "original_post_url": "https://x.com/MissDelulu9/status/2128425217190150557",
+   "posted_at": "2026-12-03T09:44:50.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYmvcsAbgAAPBfC?format=jpg&name=small"
+    }
+   ],
+   "views": 51240,
+   "likes": 448,
+   "bookmarks": 346,
+   "views_checked_at": "2026-12-07T01:24:36.037Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/MissDelulu9/status/2128425217190150557",
+    "length": 1213,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128425217190150557"
+   },
+   "resources": []
+  },
+  {
    "id": "2118360718554894395",
    "category": "gif",
    "title": {
@@ -807,6 +844,55 @@
    "resources": []
   },
   {
+   "id": "2128426708592443680",
+   "category": "design",
+   "title": {
+    "zh": "36 款杂志风排版封面设计合集",
+    "en": "36 editorial magazine cover designs"
+   },
+   "creator": {
+    "handle": "VaneAILab",
+    "name": "不叫韦恩"
+   },
+   "original_post_url": "https://x.com/VaneAILab/status/2128426708592443680",
+   "posted_at": "2026-12-03T09:50:46.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 900,
+     "height": 1200,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYmwzDcb0AAKRYA?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 900,
+     "height": 1200,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYmwzPMboAE5Mx_?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 900,
+     "height": 1200,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYmwzDebYAAoS8S?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 900,
+     "height": 1200,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYmwzDyacAA_cpP?format=jpg&name=small"
+    }
+   ],
+   "views": 44278,
+   "likes": 645,
+   "bookmarks": 839,
+   "views_checked_at": "2026-12-07T01:24:36.037Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124563674811474170",
    "category": "comparison",
    "title": {
@@ -842,6 +928,40 @@
     "Kling"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128495530393149689",
+   "category": "illustration",
+   "title": {
+    "zh": "樱与卡琳极道风结局动画",
+    "en": "Sakura vs. Karin yakuza anime ending animation"
+   },
+   "creator": {
+    "handle": "SFYakuzaWars",
+    "name": "Street Fighter: Yakuza Wars"
+   },
+   "original_post_url": "https://x.com/SFYakuzaWars/status/2128495530393149689",
+   "posted_at": "2026-12-03T14:24:14.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128493126696239104/img/R83NzqJbe1bWJXq4.jpg"
+    }
+   ],
+   "views": 44203,
+   "likes": 1763,
+   "bookmarks": 820,
+   "views_checked_at": "2026-12-07T01:24:36.037Z",
+   "tools_reported": [
+    "Seedance",
+    "Dreamina"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -3614,6 +3734,39 @@
    "resources": []
   },
   {
+   "id": "2128968839131959413",
+   "category": "gif",
+   "title": {
+    "zh": "阳光卧室里女仆喊人起床动画",
+    "en": "Anime maid waking someone up on a sunlit bed, animation"
+   },
+   "creator": {
+    "handle": "a0mUYucgm3JTJp9",
+    "name": "izumi"
+   },
+   "original_post_url": "https://x.com/a0mUYucgm3JTJp9/status/2128968839131959413",
+   "posted_at": "2026-12-04T21:45:00.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1120,
+     "height": 1504,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYszSbmaYAEKmlE.jpg"
+    }
+   ],
+   "views": 14727,
+   "likes": 613,
+   "bookmarks": 162,
+   "views_checked_at": "2026-12-07T01:26:37.525Z",
+   "tools_reported": [
+    "Seedance 2.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118271313764925886",
    "category": "gif",
    "title": {
@@ -4336,6 +4489,61 @@
    "resources": []
   },
   {
+   "id": "2128883527047688598",
+   "category": "portrait",
+   "title": {
+    "zh": "茶室改良短旗袍极简排版随拍四张",
+    "en": "Four teahouse portraits in short qipaos with magazine text"
+   },
+   "creator": {
+    "handle": "DeepBlueX0",
+    "name": "DeepBlue深藍"
+   },
+   "original_post_url": "https://x.com/DeepBlueX0/status/2128883527047688598",
+   "posted_at": "2026-12-04T16:06:00.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYtQRBfbcAA7EVp?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYtQRBiaIAAwWBV?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYtQRBaa4AAn62u?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYtQRBobUAA3TCG?format=jpg&name=small"
+    }
+   ],
+   "views": 11061,
+   "likes": 227,
+   "bookmarks": 143,
+   "views_checked_at": "2026-12-07T01:26:37.525Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/DeepBlueX0/status/2128883527047688598",
+    "length": 229,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128883527047688598"
+   },
+   "resources": []
+  },
+  {
    "id": "2125113263327158332",
    "category": "gif",
    "title": {
@@ -4625,6 +4833,41 @@
    "views_checked_at": "2026-11-09T01:31:37.150Z",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128504450230927645",
+   "category": "illustration",
+   "title": {
+    "zh": "2D 像素风奇幻 RPG 战斗动画",
+    "en": "Animated 2D pixel-art RPG battle sequence"
+   },
+   "creator": {
+    "handle": "gamemangaanime",
+    "name": "ち～ぽん✨🤔"
+   },
+   "original_post_url": "https://x.com/gamemangaanime/status/2128504450230927645",
+   "posted_at": "2026-12-03T14:59:41.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 896,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128502811109605376/img/N3L4LNALKMBwZL2z.jpg"
+    }
+   ],
+   "views": 9514,
+   "likes": 180,
+   "bookmarks": 147,
+   "views_checked_at": "2026-12-07T01:24:36.037Z",
+   "tools_reported": [
+    "Claude Sonnet 5.5",
+    "Claude Sonnet 5.6",
+    "Claude Code"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -5828,6 +6071,43 @@
     "source_url": "https://x.com/Diplomeme/status/2119302245233926342",
     "length": 6105,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2119302158936146170"
+   },
+   "resources": []
+  },
+  {
+   "id": "2128496854652654044",
+   "category": "portrait",
+   "title": {
+    "zh": "千禧风白衬衫女性三格棚拍人像拼贴",
+    "en": "Three-panel Y2K studio portrait collage of a woman"
+   },
+   "creator": {
+    "handle": "mehvishs25",
+    "name": "Meem"
+   },
+   "original_post_url": "https://x.com/mehvishs25/status/2128496854652654044",
+   "posted_at": "2026-12-03T14:29:30.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 900,
+     "height": 1600,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYnwmT-bwAAM8Ig?format=jpg&name=small"
+    }
+   ],
+   "views": 6407,
+   "likes": 133,
+   "bookmarks": 96,
+   "views_checked_at": "2026-12-07T01:24:36.037Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/mehvishs25/status/2128496854652654044",
+    "length": 1855,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128496854652654044"
    },
    "resources": []
   },

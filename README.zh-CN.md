@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-X 上用 **ChatGPT Images 2.6**（OpenAI 2026-11-04 发布，API 名 GPT-Image-2.6 Flare / Sunburst）做的图片和 GIF 作品，**153** 个，其中 **64** 个附作者公开的提示词。每天自动更新（最近一次：2026-12-07）。
+X 上用 **ChatGPT Images 2.6**（OpenAI 2026-11-04 发布，API 名 GPT-Image-2.6 Flare / Sunburst）做的图片和 GIF 作品，**161** 个，其中 **70** 个附作者公开的提示词。每天自动更新（最近一次：2026-12-08）。
 
 在线浏览（GIF 可直接播放、提示词一键复制）：**[jasonzhu.ai/zh/prompts/chatgpt-images-2-6](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6)**
 
@@ -16,19 +16,19 @@ X 上用 **ChatGPT Images 2.6**（OpenAI 2026-11-04 发布，API 名 GPT-Image-2
   <tr>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118235544459387112"><img src="https://pbs.twimg.com/tweet_video_thumb/HWV7862aEAAFTz1.jpg" width="200" alt="中文 Q 版反应动态表情包"></a><br><sub>中文 Q 版反应动态表情包</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2128425217190150557"><img src="https://pbs.twimg.com/media/HYmvcsAbgAAPBfC?format=jpg&name=small" width="200" alt="千禧复古风闪光灯三格人像拼贴"></a><br><sub>千禧复古风闪光灯三格人像拼贴</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129176345209123215"><img src="https://pbs.twimg.com/media/HYxPWlrWYAA9vR-?format=jpg&name=small" width="200" alt="带原图对照的复古衬线大字海报系列"></a><br><sub>带原图对照的复古衬线大字海报系列</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118135343354720648"><img src="https://pbs.twimg.com/amplify_video_thumb/2118130005637308416/img/k0Px0jbGnj348cBm.jpg" width="200" alt="三种复杂度的站立后空翻 GIF"></a><br><sub>三种复杂度的站立后空翻 GIF</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118150226330734787"><img src="https://pbs.twimg.com/media/HWUs6utbwAAgLxv?format=jpg&name=small" width="200" alt="阳光花园里喷水的女性"></a><br><sub>阳光花园里喷水的女性</sub></td>
   </tr>
 </table>
 
 ## 分类
 
-- [GIF 动图](cases/gif.zh-CN.md)（31）
-- [人像摄影](cases/portrait.zh-CN.md)（12）
-- [插画动漫](cases/illustration.zh-CN.md)（23）
-- [产品广告](cases/product.zh-CN.md)（3）
-- [海报排版](cases/design.zh-CN.md)（36）
-- [改图与参考图](cases/edit.zh-CN.md)（16）
+- [GIF 动图](cases/gif.zh-CN.md)（32）
+- [人像摄影](cases/portrait.zh-CN.md)（14）
+- [插画动漫](cases/illustration.zh-CN.md)（24）
+- [产品广告](cases/product.zh-CN.md)（4）
+- [海报排版](cases/design.zh-CN.md)（38）
+- [改图与参考图](cases/edit.zh-CN.md)（17）
 - [表情包贴纸](cases/sticker.zh-CN.md)（6）
 - [模型对比](cases/comparison.zh-CN.md)（26）
 

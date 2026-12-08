@@ -1,6 +1,6 @@
 # 海报排版
 
-共 36 个作品，其中 22 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 38 个作品，其中 24 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -9,9 +9,11 @@
 | [展示穿搭模特与商品标签的时尚购物界面](https://x.com/viktoroddy/status/2119741442012893369) | video | [@viktoroddy](https://x.com/viktoroddy) | — |
 | [三张摄影与极简插画拼接海报](https://x.com/Maercihh/status/2127394792141476137) | image | [@Maercihh](https://x.com/Maercihh) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2127394792141476137) |
 | [“Money Moves” 金融科技落地页](https://x.com/bogdan_qclay/status/2122244915946225682) | video | [@bogdan_qclay](https://x.com/bogdan_qclay) | — |
+| [带原图对照的复古衬线大字海报系列](https://x.com/Just_sharon7/status/2129176345209123215) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129176345209123215) |
 | [喜庆红色插画微信红包封面](https://x.com/VaneAILab/status/2123039101318255047) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [36 款杂志风排版封面设计合集](https://x.com/VaneAILab/status/2128426708592443680) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [手账拼贴风植物养护图文排版合集](https://x.com/VaneAILab/status/2124407558916169814) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
+| [复古博物风镂空大字拼贴海报系列](https://x.com/sipteaandcoffee/status/2129245249939611938) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129245249939611938) |
 | [几何解构风的日常事物概念海报系列](https://x.com/Just_sharon7/status/2124546208442069073) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124546208442069073) |
 | [聚合物与毒性研究信息图组](https://x.com/guishou_56/status/2119617631422669200) | image | [@guishou_56](https://x.com/guishou_56) | — |
 | [四款弧形镂空纸艺美妆杂志封面设计](https://x.com/sipteaandcoffee/status/2124234296877809889) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124234296877809889) |

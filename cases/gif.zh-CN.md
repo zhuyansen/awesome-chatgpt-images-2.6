@@ -1,6 +1,6 @@
 # GIF 动图
 
-共 31 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 32 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -25,6 +25,7 @@
 | [角色弹跳登场 GIF](https://x.com/YU_TAI2414/status/2118343700929753503) | gif | [@YU_TAI2414](https://x.com/YU_TAI2414) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118343700929753503) |
 | [战士、宝剑、摩托车与猫的四组动图参考](https://x.com/xikhar/status/2118407355859878352) | gif | [@xikhar](https://x.com/xikhar) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118407355859878352) |
 | [绿发 Q 版女学生循环 GIF](https://x.com/midori_tatsuta/status/2118519274482586001) | gif | [@midori_tatsuta](https://x.com/midori_tatsuta) | — |
+| [三组像素风角色动作序列 GIF](https://x.com/gamemangaanime/status/2129338863542063156) | gif | [@gamemangaanime](https://x.com/gamemangaanime) | — |
 | [华丽礼服的 Q 版角角女孩舞蹈 GIF](https://x.com/798145343h/status/2118164732989608405) | gif | [@798145343h](https://x.com/798145343h) | — |
 | [操控悬浮球体的动漫女孩](https://x.com/MiraMusic_AI/status/2118513591490163168) | image | [@MiraMusic_AI](https://x.com/MiraMusic_AI) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118513591490163168) |
 | [含角色状态栏的像素风俯视角 RPG 森林小径动画](https://x.com/gamemangaanime/status/2126053444452757556) | video | [@gamemangaanime](https://x.com/gamemangaanime) | — |

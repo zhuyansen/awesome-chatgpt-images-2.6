@@ -1,6 +1,6 @@
 # 人像摄影
 
-共 12 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 14 个作品，其中 10 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -12,7 +12,9 @@
 | [泳池边身穿泳装的俏皮眨眼肖像](https://x.com/XeroMETAL/status/2119432059760566311) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [茶室改良短旗袍极简排版随拍四张](https://x.com/DeepBlueX0/status/2128883527047688598) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2128883527047688598) |
 | [四张写实日本女性办公室随拍](https://x.com/buusk4/status/2118543259257712714) | image | [@buusk4](https://x.com/buusk4) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118543259257712714) |
+| [双语排版短款针织穿搭时尚抓拍组图](https://x.com/DeepBlueX0/status/2129373255353901487) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129373255353901487) |
 | [泳池边穿碎花比基尼微笑的短发女生视频](https://x.com/XeroMETAL/status/2127761128508039677) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [华夏历代女性传统内衣国风人像海报](https://x.com/DeepBlueX0/status/2126508537883037710) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2126508537883037710) |
 | [千禧风白衬衫女性三格棚拍人像拼贴](https://x.com/mehvishs25/status/2128496854652654044) | image | [@mehvishs25](https://x.com/mehvishs25) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2128496854652654044) |
 | [阳光穿透蕾丝头纱的新娘特写人像](https://x.com/sereinworld/status/2126705700353331674) | image | [@sereinworld](https://x.com/sereinworld) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2126705700353331674) |
+| [暗调卧室 Y2K 闪光灯三连拍人像拼贴](https://x.com/john_my07/status/2129223165868167490) | image | [@john_my07](https://x.com/john_my07) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129223165868167490) |

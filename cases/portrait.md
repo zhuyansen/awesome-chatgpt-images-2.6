@@ -1,6 +1,6 @@
 # Portraits & photo
 
-12 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+14 works, 10 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -12,7 +12,9 @@
 | [Poolside swimsuit portrait with a playful wink](https://x.com/XeroMETAL/status/2119432059760566311) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [Four teahouse portraits in short qipaos with magazine text](https://x.com/DeepBlueX0/status/2128883527047688598) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128883527047688598) |
 | [Four photoreal office snapshots of a Japanese woman](https://x.com/buusk4/status/2118543259257712714) | image | [@buusk4](https://x.com/buusk4) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118543259257712714) |
+| [Cropped knitwear fashion lookbook with editorial text](https://x.com/DeepBlueX0/status/2129373255353901487) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129373255353901487) |
 | [Smiling woman in floral bikini by a pool, video](https://x.com/XeroMETAL/status/2127761128508039677) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [Historical Chinese women's innerwear portrait posters](https://x.com/DeepBlueX0/status/2126508537883037710) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126508537883037710) |
 | [Three-panel Y2K studio portrait collage of a woman](https://x.com/mehvishs25/status/2128496854652654044) | image | [@mehvishs25](https://x.com/mehvishs25) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128496854652654044) |
 | [Sunlit close-up portraits of a bride under a lace veil](https://x.com/sereinworld/status/2126705700353331674) | image | [@sereinworld](https://x.com/sereinworld) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126705700353331674) |
+| [Three-panel Y2K flash portrait collage in dim bedroom](https://x.com/john_my07/status/2129223165868167490) | image | [@john_my07](https://x.com/john_my07) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129223165868167490) |

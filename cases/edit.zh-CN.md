@@ -1,6 +1,6 @@
 # 改图与参考图
 
-共 16 个作品，其中 12 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 17 个作品，其中 13 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -19,4 +19,5 @@
 | [两种视觉风格呈现历史布宜诺斯艾利斯广场](https://x.com/mormonnegro/status/2122336282093469990) | image | [@mormonnegro](https://x.com/mormonnegro) | — |
 | [四张 GTA VI 罪恶都市风格角色海报](https://x.com/Goodmanprotocol/status/2123829307579785405) | image | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2123829307579785405) |
 | [四组照片人物抠图搭配手绘涂鸦卡片前后对比](https://x.com/Ziha_ai/status/2127654112305218038) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2127654112305218038) |
+| [白衬衫女子与淡雅花卉水彩人像插画](https://x.com/mehvishs25/status/2129234535674191932) | image | [@mehvishs25](https://x.com/mehvishs25) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129234535674191932) |
 | [生活照转复古波普风波点双联海报系列](https://x.com/Ziha_ai/status/2125972504040943855) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2125972504040943855) |

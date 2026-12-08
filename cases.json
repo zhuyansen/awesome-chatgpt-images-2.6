@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-07T01:26:37.525Z",
- "updated_at": "2026-12-07T01:26:37.525Z",
+ "stats_checked_at": "2026-12-08T01:27:43.688Z",
+ "updated_at": "2026-12-08T01:27:43.688Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -707,6 +707,57 @@
     "source_url": "https://x.com/MissDelulu9/status/2128425217190150557",
     "length": 1213,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128425217190150557"
+   },
+   "resources": []
+  },
+  {
+   "id": "2129176345209123215",
+   "category": "design",
+   "title": {
+    "zh": "带原图对照的复古衬线大字海报系列",
+    "en": "Vintage print posters with serif titles and photo insets"
+   },
+   "creator": {
+    "handle": "Just_sharon7",
+    "name": "Sharon Riley"
+   },
+   "original_post_url": "https://x.com/Just_sharon7/status/2129176345209123215",
+   "posted_at": "2026-12-05T11:29:33.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYxPWlrWYAA9vR-?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYxPWllXUAADv4d?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYxPWlqXMAAwTKk?format=jpg&name=small"
+    }
+   ],
+   "views": 50644,
+   "likes": 340,
+   "bookmarks": 163,
+   "views_checked_at": "2026-12-08T01:27:43.688Z",
+   "tools_reported": [
+    "TapNow"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Just_sharon7/status/2129176345209123215",
+    "length": 3417,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129176345209123215"
    },
    "resources": []
   },
@@ -1525,6 +1576,63 @@
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129245249939611938",
+   "category": "design",
+   "title": {
+    "zh": "复古博物风镂空大字拼贴海报系列",
+    "en": "Vintage collage posters with photo-filled giant typography"
+   },
+   "creator": {
+    "handle": "sipteaandcoffee",
+    "name": "kold Coffee"
+   },
+   "original_post_url": "https://x.com/sipteaandcoffee/status/2129245249939611938",
+   "posted_at": "2026-12-05T16:03:21.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYyZBl1WMAAz4e2?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYyZBliWoAA6uyV?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYyZBm0W4AA8lYL?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYyZBlpXUAABU6w?format=jpg&name=small"
+    }
+   ],
+   "views": 32784,
+   "likes": 268,
+   "bookmarks": 195,
+   "views_checked_at": "2026-12-08T01:27:43.688Z",
+   "tools_reported": [
+    "Higgsfield"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/sipteaandcoffee/status/2129245249939611938",
+    "length": 5430,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129245249939611938"
+   },
    "resources": []
   },
   {
@@ -3798,6 +3906,39 @@
    "resources": []
   },
   {
+   "id": "2129331226846621908",
+   "category": "illustration",
+   "title": {
+    "zh": "海滩上坏笑的双马尾二次元少女动画",
+    "en": "Mischievous twin-tailed anime girl on beach, animation"
+   },
+   "creator": {
+    "handle": "a0mUYucgm3JTJp9",
+    "name": "izumi"
+   },
+   "original_post_url": "https://x.com/a0mUYucgm3JTJp9/status/2129331226846621908",
+   "posted_at": "2026-12-05T21:45:00.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1120,
+     "height": 1504,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYyLGZ1aEAAhbls.jpg"
+    }
+   ],
+   "views": 14669,
+   "likes": 680,
+   "bookmarks": 167,
+   "views_checked_at": "2026-12-08T01:27:43.688Z",
+   "tools_reported": [
+    "Seedance 2.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2127108231008850187",
    "category": "design",
    "title": {
@@ -3937,6 +4078,61 @@
    "resources": []
   },
   {
+   "id": "2129059175481372718",
+   "category": "product",
+   "title": {
+    "zh": "四款动漫游戏女角色主题掐丝珐琅珠宝",
+    "en": "Cloisonné jewelry inspired by anime and game heroines"
+   },
+   "creator": {
+    "handle": "DeepBlueX0",
+    "name": "DeepBlue深藍"
+   },
+   "original_post_url": "https://x.com/DeepBlueX0/status/2129059175481372718",
+   "posted_at": "2026-12-05T03:43:58.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYvwB7wagAACQp4?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYvwB7sbUAEA2Yh?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYvwB71bcAEYW6a?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYvwB7rbYAAoUFK?format=jpg&name=small"
+    }
+   ],
+   "views": 13601,
+   "likes": 128,
+   "bookmarks": 69,
+   "views_checked_at": "2026-12-08T01:27:43.688Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/DeepBlueX0/status/2129059175481372718",
+    "length": 383,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129059175481372718"
+   },
+   "resources": []
+  },
+  {
    "id": "2118343700929753503",
    "category": "gif",
    "title": {
@@ -4062,6 +4258,51 @@
    "views_checked_at": "2026-11-07T07:43:33.410Z",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129338863542063156",
+   "category": "gif",
+   "title": {
+    "zh": "三组像素风角色动作序列 GIF",
+    "en": "Animated pixel-art sprite sheets for three characters"
+   },
+   "creator": {
+    "handle": "gamemangaanime",
+    "name": "ち～ぽん✨🤔"
+   },
+   "original_post_url": "https://x.com/gamemangaanime/status/2129338863542063156",
+   "posted_at": "2026-12-05T22:15:20.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "gif",
+     "width": 1356,
+     "height": 1320,
+     "thumbnail_url": "https://pbs.twimg.com/tweet_video_thumb/HYztyVkaYAEToIA.jpg"
+    },
+    {
+     "type": "gif",
+     "width": 744,
+     "height": 1176,
+     "thumbnail_url": "https://pbs.twimg.com/tweet_video_thumb/HYzuDrIboAAHYVh.jpg"
+    },
+    {
+     "type": "gif",
+     "width": 1010,
+     "height": 1330,
+     "thumbnail_url": "https://pbs.twimg.com/tweet_video_thumb/HYzuESpakAEWGif.jpg"
+    }
+   ],
+   "views": 13166,
+   "likes": 287,
+   "bookmarks": 212,
+   "views_checked_at": "2026-12-08T01:27:43.688Z",
+   "tools_reported": [
+    "Sonnet 5.5"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -5568,6 +5809,61 @@
    "resources": []
   },
   {
+   "id": "2129373255353901487",
+   "category": "portrait",
+   "title": {
+    "zh": "双语排版短款针织穿搭时尚抓拍组图",
+    "en": "Cropped knitwear fashion lookbook with editorial text"
+   },
+   "creator": {
+    "handle": "DeepBlueX0",
+    "name": "DeepBlue深藍"
+   },
+   "original_post_url": "https://x.com/DeepBlueX0/status/2129373255353901487",
+   "posted_at": "2026-12-06T00:32:00.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYzJadmbEAAMPnF?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYzJadhaMAEdQZp?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYzJadla4AAgn_3?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYzJadfa8AAS89A?format=jpg&name=small"
+    }
+   ],
+   "views": 7341,
+   "likes": 137,
+   "bookmarks": 95,
+   "views_checked_at": "2026-12-08T01:27:43.688Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/DeepBlueX0/status/2129373255353901487",
+    "length": 510,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129373255353901487"
+   },
+   "resources": []
+  },
+  {
    "id": "2122504273963761736",
    "category": "comparison",
    "title": {
@@ -6346,6 +6642,43 @@
    "resources": []
   },
   {
+   "id": "2129223165868167490",
+   "category": "portrait",
+   "title": {
+    "zh": "暗调卧室 Y2K 闪光灯三连拍人像拼贴",
+    "en": "Three-panel Y2K flash portrait collage in dim bedroom"
+   },
+   "creator": {
+    "handle": "john_my07",
+    "name": "Johnn"
+   },
+   "original_post_url": "https://x.com/john_my07/status/2129223165868167490",
+   "posted_at": "2026-12-05T14:35:36.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYyFLZvbgAARaET?format=jpg&name=small"
+    }
+   ],
+   "views": 5581,
+   "likes": 108,
+   "bookmarks": 107,
+   "views_checked_at": "2026-12-08T01:27:43.688Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/john_my07/status/2129223165868167490",
+    "length": 2444,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129223165868167490"
+   },
+   "resources": []
+  },
+  {
    "id": "2128117483643252890",
    "category": "product",
    "title": {
@@ -6391,6 +6724,43 @@
     "source_url": "https://x.com/Maercihh/status/2128117483643252890",
     "length": 6192,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128117483643252890"
+   },
+   "resources": []
+  },
+  {
+   "id": "2129234535674191932",
+   "category": "edit",
+   "title": {
+    "zh": "白衬衫女子与淡雅花卉水彩人像插画",
+    "en": "Watercolor portrait of woman in white shirt with florals"
+   },
+   "creator": {
+    "handle": "mehvishs25",
+    "name": "Meem"
+   },
+   "original_post_url": "https://x.com/mehvishs25/status/2129234535674191932",
+   "posted_at": "2026-12-05T15:20:47.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYyPhJKbcAA9zY5?format=jpg&name=small"
+    }
+   ],
+   "views": 5267,
+   "likes": 121,
+   "bookmarks": 58,
+   "views_checked_at": "2026-12-08T01:27:43.688Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/mehvishs25/status/2129234535674191932",
+    "length": 2420,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129234535674191932"
    },
    "resources": []
   },

@@ -1,6 +1,6 @@
 # GIFs & animation
 
-31 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+32 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -25,6 +25,7 @@
 | [Bouncing character entrance GIF](https://x.com/YU_TAI2414/status/2118343700929753503) | gif | [@YU_TAI2414](https://x.com/YU_TAI2414) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118343700929753503) |
 | [Four animated reference concepts: warrior, sword, bike and cat](https://x.com/xikhar/status/2118407355859878352) | gif | [@xikhar](https://x.com/xikhar) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118407355859878352) |
 | [Green-haired chibi schoolgirl loop GIF](https://x.com/midori_tatsuta/status/2118519274482586001) | gif | [@midori_tatsuta](https://x.com/midori_tatsuta) | — |
+| [Animated pixel-art sprite sheets for three characters](https://x.com/gamemangaanime/status/2129338863542063156) | gif | [@gamemangaanime](https://x.com/gamemangaanime) | — |
 | [Chibi horned girls in ornate dresses, dancing GIFs](https://x.com/798145343h/status/2118164732989608405) | gif | [@798145343h](https://x.com/798145343h) | — |
 | [Anime girl controlling a floating sphere](https://x.com/MiraMusic_AI/status/2118513591490163168) | image | [@MiraMusic_AI](https://x.com/MiraMusic_AI) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118513591490163168) |
 | [Animated pixel-art RPG forest path with character HUD](https://x.com/gamemangaanime/status/2126053444452757556) | video | [@gamemangaanime](https://x.com/gamemangaanime) | — |

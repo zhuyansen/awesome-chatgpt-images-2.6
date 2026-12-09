@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-08T01:27:43.688Z",
- "updated_at": "2026-12-08T01:27:43.688Z",
+ "stats_checked_at": "2026-12-09T01:38:02.904Z",
+ "updated_at": "2026-12-09T01:38:02.904Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -85,6 +85,63 @@
     "source_url": "https://x.com/Angaisb_/status/2127505872947400930",
     "length": 49,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127505872947400930"
+   },
+   "resources": []
+  },
+  {
+   "id": "2129546275297132827",
+   "category": "design",
+   "title": {
+    "zh": "四张透明玻璃雕塑主题艺术海报",
+    "en": "Four fine-art editorial posters with glass sculptures"
+   },
+   "creator": {
+    "handle": "Just_sharon7",
+    "name": "Sharon Riley"
+   },
+   "original_post_url": "https://x.com/Just_sharon7/status/2129546275297132827",
+   "posted_at": "2026-12-06T11:59:31.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1088,
+     "height": 1445,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY2oxl5bcAEJZqn?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY2o1oSaYAEkheZ?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY2o59La8AA1NxL?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY2o-dqbkAAbO-b?format=jpg&name=small"
+    }
+   ],
+   "views": 130958,
+   "likes": 371,
+   "bookmarks": 57,
+   "views_checked_at": "2026-12-09T01:31:40.886Z",
+   "tools_reported": [
+    "ElevenLabs"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Just_sharon7/status/2129546275297132827",
+    "length": 7321,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129546275297132827"
    },
    "resources": []
   },
@@ -180,6 +237,43 @@
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129563862693474520",
+   "category": "portrait",
+   "title": {
+    "zh": "戴墨镜穿粉色比基尼的户外高角度自拍",
+    "en": "High-angle outdoor selfie in pink bikini and sunglasses"
+   },
+   "creator": {
+    "handle": "filipugc",
+    "name": "filip"
+   },
+   "original_post_url": "https://x.com/filipugc/status/2129563862693474520",
+   "posted_at": "2026-12-06T13:09:24.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY2Lk6RbIAA9C8N?format=jpg&name=small"
+    }
+   ],
+   "views": 109922,
+   "likes": 523,
+   "bookmarks": 871,
+   "views_checked_at": "2026-12-09T01:31:40.886Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/filipugc/status/2129563862693474520",
+    "length": 23404,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129563862693474520"
+   },
    "resources": []
   },
   {
@@ -566,6 +660,80 @@
    "resources": []
   },
   {
+   "id": "2129855856632291786",
+   "category": "portrait",
+   "title": {
+    "zh": "棕榈树下的条纹比基尼度假自拍",
+    "en": "Tropical resort selfie in striped bikini under palms"
+   },
+   "creator": {
+    "handle": "filipugc",
+    "name": "filip"
+   },
+   "original_post_url": "https://x.com/filipugc/status/2129855856632291786",
+   "posted_at": "2026-12-07T08:29:41.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1125,
+     "height": 1398,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY7El-hacAAosRv?format=jpg&name=small"
+    }
+   ],
+   "views": 55914,
+   "likes": 736,
+   "bookmarks": 1148,
+   "views_checked_at": "2026-12-09T01:38:02.904Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/filipugc/status/2129855856632291786",
+    "length": 23073,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129855856632291786"
+   },
+   "resources": []
+  },
+  {
+   "id": "2129509352398889350",
+   "category": "portrait",
+   "title": {
+    "zh": "飞机商务舱内敷眼膜比耶自拍",
+    "en": "Airplane cabin selfie with eye patches and peace sign"
+   },
+   "creator": {
+    "handle": "filipugc",
+    "name": "filip"
+   },
+   "original_post_url": "https://x.com/filipugc/status/2129509352398889350",
+   "posted_at": "2026-12-06T09:32:48.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1098,
+     "height": 1433,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY2Ja7TbQAAQifT?format=jpg&name=small"
+    }
+   ],
+   "views": 54491,
+   "likes": 159,
+   "bookmarks": 222,
+   "views_checked_at": "2026-12-09T01:31:40.886Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/filipugc/status/2129509352398889350",
+    "length": 18154,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129509352398889350"
+   },
+   "resources": []
+  },
+  {
    "id": "2122244915946225682",
    "category": "design",
    "title": {
@@ -864,6 +1032,61 @@
    "resources": []
   },
   {
+   "id": "2129772558069506105",
+   "category": "illustration",
+   "title": {
+    "zh": "东方玄幻风四位动漫游戏女角 3D 海报",
+    "en": "Oriental fantasy 3D posters of four anime heroines"
+   },
+   "creator": {
+    "handle": "DeepBlueX0",
+    "name": "DeepBlue深藍"
+   },
+   "original_post_url": "https://x.com/DeepBlueX0/status/2129772558069506105",
+   "posted_at": "2026-12-07T02:58:41.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY542RtbUAAobzh?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY542PQbEAAdsPa?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY542POa8AAS68L?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY542PRa4AARrpq?format=jpg&name=small"
+    }
+   ],
+   "views": 49186,
+   "likes": 707,
+   "bookmarks": 375,
+   "views_checked_at": "2026-12-09T01:38:02.904Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/DeepBlueX0/status/2129772558069506105",
+    "length": 796,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129772558069506105"
+   },
+   "resources": []
+  },
+  {
    "id": "2123039101318255047",
    "category": "design",
    "title": {
@@ -1043,6 +1266,40 @@
    "bookmarks": 115,
    "views_checked_at": "2026-11-05T16:32:09.076Z",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129451326665073092",
+   "category": "portrait",
+   "title": {
+    "zh": "“妈妈休假”新年客厅场景短片",
+    "en": "Living room New Year scene, \"Mom Is Off Duty\" video"
+   },
+   "creator": {
+    "handle": "PriskaDr",
+    "name": "dr.Priska Natalia"
+   },
+   "original_post_url": "https://x.com/PriskaDr/status/2129451326665073092",
+   "posted_at": "2026-12-06T05:42:14.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129451176425078784/img/f4d2EU8XnW-cPbgL.jpg"
+    }
+   ],
+   "views": 43660,
+   "likes": 117,
+   "bookmarks": 58,
+   "views_checked_at": "2026-12-09T01:31:40.886Z",
+   "tools_reported": [
+    "Seedance",
+    "PixVerse"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -1882,6 +2139,63 @@
    "resources": []
   },
   {
+   "id": "2129602487602872478",
+   "category": "design",
+   "title": {
+    "zh": "四张超现实巨物比例杂志风双联海报",
+    "en": "Four surreal giant-scale editorial diptych posters"
+   },
+   "creator": {
+    "handle": "Just_sharon7",
+    "name": "Sharon Riley"
+   },
+   "original_post_url": "https://x.com/Just_sharon7/status/2129602487602872478",
+   "posted_at": "2026-12-06T15:42:53.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY3clD7awAAW_GS?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY3clEAb0AE09P4?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1744,
+     "height": 2336,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY3dcNDakAEhErY?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1744,
+     "height": 2336,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY3dcNFa0AA1lwZ?format=jpg&name=small"
+    }
+   ],
+   "views": 26530,
+   "likes": 258,
+   "bookmarks": 41,
+   "views_checked_at": "2026-12-09T01:31:40.886Z",
+   "tools_reported": [
+    "TapNow"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Just_sharon7/status/2129602487602872478",
+    "length": 7460,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129602487602872478"
+   },
+   "resources": []
+  },
+  {
    "id": "2126295921642397833",
    "category": "edit",
    "title": {
@@ -1973,6 +2287,57 @@
    "tools_reported": [],
    "reference_assets": true,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129472697986089275",
+   "category": "design",
+   "title": {
+    "zh": "三张长虹玻璃折射杂志风双联海报",
+    "en": "Three fluted-glass refraction editorial diptych posters"
+   },
+   "creator": {
+    "handle": "sipteaandcoffee",
+    "name": "kold Coffee"
+   },
+   "original_post_url": "https://x.com/sipteaandcoffee/status/2129472697986089275",
+   "posted_at": "2026-12-06T07:07:09.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1nYxVboAA69EX?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1nYxKaEAAkn2w?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1nYxKbsAAApNJ?format=jpg&name=small"
+    }
+   ],
+   "views": 26112,
+   "likes": 321,
+   "bookmarks": 241,
+   "views_checked_at": "2026-12-09T01:31:40.886Z",
+   "tools_reported": [
+    "Higgsfield"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/sipteaandcoffee/status/2129472697986089275",
+    "length": 4504,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129472697986089275"
+   },
    "resources": []
   },
   {
@@ -2693,6 +3058,61 @@
     "source_url": "https://x.com/op7418/status/2118181972451438662",
     "length": 538,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118181775688241456"
+   },
+   "resources": []
+  },
+  {
+   "id": "2129816542179443076",
+   "category": "design",
+   "title": {
+    "zh": "摄影与几何徽章上下分屏海报系列",
+    "en": "Split-screen photo and geometric emblem poster series"
+   },
+   "creator": {
+    "handle": "Ziha_ai",
+    "name": "Ziha"
+   },
+   "original_post_url": "https://x.com/Ziha_ai/status/2129816542179443076",
+   "posted_at": "2026-12-07T05:53:28.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY6g1raasAAHAyt?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY6g1tzakAAMYX_?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY6g1ribcAAB2J_?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY6g1rea8AAj1iR?format=jpg&name=small"
+    }
+   ],
+   "views": 19963,
+   "likes": 447,
+   "bookmarks": 400,
+   "views_checked_at": "2026-12-09T01:38:02.904Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Ziha_ai/status/2129816542179443076",
+    "length": 2393,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129816542179443076"
    },
    "resources": []
   },
@@ -4362,6 +4782,43 @@
    "resources": []
   },
   {
+   "id": "2129829698389823912",
+   "category": "portrait",
+   "title": {
+    "zh": "阳光海滩上的绿色印花比基尼人像",
+    "en": "Sunlit beach portrait in green patterned bikini"
+   },
+   "creator": {
+    "handle": "sammgrowth",
+    "name": "Sam"
+   },
+   "original_post_url": "https://x.com/sammgrowth/status/2129829698389823912",
+   "posted_at": "2026-12-07T06:45:45.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 2160,
+     "height": 3840,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY6sy4UawAAdFN8?format=jpg&name=small"
+    }
+   ],
+   "views": 12143,
+   "likes": 175,
+   "bookmarks": 190,
+   "views_checked_at": "2026-12-09T01:38:02.904Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/sammgrowth/status/2129829698389823912",
+    "length": 12547,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129829698389823912"
+   },
+   "resources": []
+  },
+  {
    "id": "2120682994029727756",
    "category": "design",
    "title": {
@@ -5302,6 +5759,61 @@
    "resources": []
   },
   {
+   "id": "2129456256448692273",
+   "category": "design",
+   "title": {
+    "zh": "自然微距与人像的四张注解风杂志海报",
+    "en": "Four annotated editorial posters of nature and a portrait"
+   },
+   "creator": {
+    "handle": "Just_sharon7",
+    "name": "Sharon Riley"
+   },
+   "original_post_url": "https://x.com/Just_sharon7/status/2129456256448692273",
+   "posted_at": "2026-12-06T06:01:49.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1YxHCbAAE5xir?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1YxHCbQAAa1eD?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1YxHEaMAA07-O?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1YxHCawAAedEj?format=jpg&name=small"
+    }
+   ],
+   "views": 8914,
+   "likes": 154,
+   "bookmarks": 58,
+   "views_checked_at": "2026-12-09T01:31:40.886Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Just_sharon7/status/2129456256448692273",
+    "length": 8224,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129456256448692273"
+   },
+   "resources": []
+  },
+  {
    "id": "2121082378047086863",
    "category": "illustration",
    "title": {
@@ -6124,6 +6636,39 @@
    "resources": []
   },
   {
+   "id": "2130056002888253791",
+   "category": "illustration",
+   "title": {
+    "zh": "山间露营帐篷口的双马尾动漫少女动画",
+    "en": "Twin-tailed anime girl at camping tent, short animation"
+   },
+   "creator": {
+    "handle": "a0mUYucgm3JTJp9",
+    "name": "izumi"
+   },
+   "original_post_url": "https://x.com/a0mUYucgm3JTJp9/status/2130056002888253791",
+   "posted_at": "2026-12-07T21:45:00.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1120,
+     "height": 1504,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY8X6tCa8AAYqqB.jpg"
+    }
+   ],
+   "views": 6650,
+   "likes": 309,
+   "bookmarks": 55,
+   "views_checked_at": "2026-12-09T01:38:02.904Z",
+   "tools_reported": [
+    "Seedance 2.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2120147921069019473",
    "category": "comparison",
    "title": {
@@ -6209,6 +6754,39 @@
     "length": 1551,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124723328414048351"
    },
+   "resources": []
+  },
+  {
+   "id": "2129693615039324600",
+   "category": "illustration",
+   "title": {
+    "zh": "比心魔法少女的动漫风动画",
+    "en": "Anime magical girl making a heart gesture, animation"
+   },
+   "creator": {
+    "handle": "a0mUYucgm3JTJp9",
+    "name": "izumi"
+   },
+   "original_post_url": "https://x.com/a0mUYucgm3JTJp9/status/2129693615039324600",
+   "posted_at": "2026-12-06T21:45:00.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1120,
+     "height": 1504,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY3BryKa4AAKada.jpg"
+    }
+   ],
+   "views": 6631,
+   "likes": 315,
+   "bookmarks": 58,
+   "views_checked_at": "2026-12-09T01:31:40.886Z",
+   "tools_reported": [
+    "Seedance"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -6724,6 +7302,61 @@
     "source_url": "https://x.com/Maercihh/status/2128117483643252890",
     "length": 6192,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128117483643252890"
+   },
+   "resources": []
+  },
+  {
+   "id": "2129466819824202110",
+   "category": "illustration",
+   "title": {
+    "zh": "东京赏花园林线性植物风旅行插画四幅",
+    "en": "Four linear botanical illustrations of Tokyo gardens"
+   },
+   "creator": {
+    "handle": "Ziha_ai",
+    "name": "Ziha"
+   },
+   "original_post_url": "https://x.com/Ziha_ai/status/2129466819824202110",
+   "posted_at": "2026-12-06T06:43:48.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1122,
+     "height": 1402,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1ixPybgAA57QC?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1122,
+     "height": 1402,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1ixS6aUAAgPOT?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1122,
+     "height": 1402,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1ixQEbgAALerP?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1122,
+     "height": 1402,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1ixP3asAAepkL?format=jpg&name=small"
+    }
+   ],
+   "views": 5331,
+   "likes": 137,
+   "bookmarks": 94,
+   "views_checked_at": "2026-12-09T01:31:40.886Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Ziha_ai/status/2129466819824202110",
+    "length": 1022,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129466819824202110"
    },
    "resources": []
   },

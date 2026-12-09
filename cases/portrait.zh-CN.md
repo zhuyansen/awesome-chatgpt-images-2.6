@@ -1,14 +1,19 @@
 # 人像摄影
 
-共 14 个作品，其中 10 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 19 个作品，其中 14 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
+| [戴墨镜穿粉色比基尼的户外高角度自拍](https://x.com/filipugc/status/2129563862693474520) | image | [@filipugc](https://x.com/filipugc) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129563862693474520) |
+| [棕榈树下的条纹比基尼度假自拍](https://x.com/filipugc/status/2129855856632291786) | image | [@filipugc](https://x.com/filipugc) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129855856632291786) |
+| [飞机商务舱内敷眼膜比耶自拍](https://x.com/filipugc/status/2129509352398889350) | image | [@filipugc](https://x.com/filipugc) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129509352398889350) |
 | [千禧复古风闪光灯三格人像拼贴](https://x.com/MissDelulu9/status/2128425217190150557) | image | [@MissDelulu9](https://x.com/MissDelulu9) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2128425217190150557) |
 | [黑色连体衣女性棚拍时尚人像](https://x.com/aisumeragi/status/2118188273134915596) | video | [@aisumeragi](https://x.com/aisumeragi) | — |
+| [“妈妈休假”新年客厅场景短片](https://x.com/PriskaDr/status/2129451326665073092) | video | [@PriskaDr](https://x.com/PriskaDr) | — |
 | [城市场景中的写实女性时尚肖像](https://x.com/hx831126/status/2118375194507219052) | image | [@hx831126](https://x.com/hx831126) | — |
 | [古镇中的魏晋风露肩汉服旅拍人像](https://x.com/DeepBlueX0/status/2127585252004806717) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2127585252004806717) |
 | [罪恶都市街头系列：敞篷车、快餐店鳄鱼与赛车](https://x.com/Just_sharon7/status/2124175776727658761) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124175776727658761) |
+| [阳光海滩上的绿色印花比基尼人像](https://x.com/sammgrowth/status/2129829698389823912) | image | [@sammgrowth](https://x.com/sammgrowth) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129829698389823912) |
 | [泳池边身穿泳装的俏皮眨眼肖像](https://x.com/XeroMETAL/status/2119432059760566311) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [茶室改良短旗袍极简排版随拍四张](https://x.com/DeepBlueX0/status/2128883527047688598) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2128883527047688598) |
 | [四张写实日本女性办公室随拍](https://x.com/buusk4/status/2118543259257712714) | image | [@buusk4](https://x.com/buusk4) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118543259257712714) |

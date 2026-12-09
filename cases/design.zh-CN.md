@@ -1,9 +1,10 @@
 # 海报排版
 
-共 38 个作品，其中 24 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 43 个作品，其中 29 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
+| [四张透明玻璃雕塑主题艺术海报](https://x.com/Just_sharon7/status/2129546275297132827) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129546275297132827) |
 | [中文书法与大字排版的风景海报](https://x.com/Leviwoyun/status/2120469968060043639) | image | [@Leviwoyun](https://x.com/Leviwoyun) | — |
 | [特拉维夫-雅法等距插画地图](https://x.com/DmytroKrasun/status/2119841736679686222) | video | [@DmytroKrasun](https://x.com/DmytroKrasun) | — |
 | [展示穿搭模特与商品标签的时尚购物界面](https://x.com/viktoroddy/status/2119741442012893369) | video | [@viktoroddy](https://x.com/viktoroddy) | — |
@@ -15,11 +16,14 @@
 | [手账拼贴风植物养护图文排版合集](https://x.com/VaneAILab/status/2124407558916169814) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [复古博物风镂空大字拼贴海报系列](https://x.com/sipteaandcoffee/status/2129245249939611938) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129245249939611938) |
 | [几何解构风的日常事物概念海报系列](https://x.com/Just_sharon7/status/2124546208442069073) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124546208442069073) |
+| [四张超现实巨物比例杂志风双联海报](https://x.com/Just_sharon7/status/2129602487602872478) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129602487602872478) |
 | [聚合物与毒性研究信息图组](https://x.com/guishou_56/status/2119617631422669200) | image | [@guishou_56](https://x.com/guishou_56) | — |
+| [三张长虹玻璃折射杂志风双联海报](https://x.com/sipteaandcoffee/status/2129472697986089275) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129472697986089275) |
 | [四款弧形镂空纸艺美妆杂志封面设计](https://x.com/sipteaandcoffee/status/2124234296877809889) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124234296877809889) |
 | [超大首字母融合世界地标的四联建筑海报](https://x.com/Aiwithkami/status/2125476933056217417) | image | [@Aiwithkami](https://x.com/Aiwithkami) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2125476933056217417) |
 | [亮黑色兔女郎服装设定图](https://x.com/1banana2546/status/2120320609531875716) | image | [@1banana2546](https://x.com/1banana2546) | — |
 | [玻璃物件里的微型世界插画海报系列](https://x.com/MrLarus/status/2119088172433109353) | image | [@MrLarus](https://x.com/MrLarus) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2119088172433109353) |
+| [摄影与几何徽章上下分屏海报系列](https://x.com/Ziha_ai/status/2129816542179443076) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129816542179443076) |
 | [多套服装造型参考板](https://x.com/1banana2546/status/2119627454767829342) | image | [@1banana2546](https://x.com/1banana2546) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2119627454767829342) |
 | [四位经典虚构女性角色极简负空间海报](https://x.com/DeepBlueX0/status/2125797925695684995) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2125797925695684995) |
 | [地标建筑摄影与几何抽象分屏海报系列](https://x.com/ZaraIrahh/status/2124087683983257695) | image | [@ZaraIrahh](https://x.com/ZaraIrahh) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124087683983257695) |
@@ -31,6 +35,7 @@
 | [互动黑胶唱片商店网页](https://x.com/AmirMushich/status/2119859995248312662) | video | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [深色创意作品集网站首页](https://x.com/viktoroddy/status/2119985044542705916) | video | [@viktoroddy](https://x.com/viktoroddy) | — |
 | [亚洲四城三色丝网印刷秋日旅行海报](https://x.com/kingofdairyque/status/2126555220906062282) | image | [@kingofdairyque](https://x.com/kingofdairyque) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2126555220906062282) |
+| [自然微距与人像的四张注解风杂志海报](https://x.com/Just_sharon7/status/2129456256448692273) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129456256448692273) |
 | [纽约、东京、巴黎与罗马复古手绘旅行海报](https://x.com/Aiwithkami/status/2124401464932184540) | image | [@Aiwithkami](https://x.com/Aiwithkami) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124401464932184540) |
 | [书本展开式游戏菜单](https://x.com/Stefan_3D_AI/status/2121647529750311377) | video | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | — |
 | [嵌套拱门中的超现实地标旅行海报](https://x.com/Naiknelofar788/status/2122546769049624715) | image | [@Naiknelofar788](https://x.com/Naiknelofar788) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2122546769049624715) |

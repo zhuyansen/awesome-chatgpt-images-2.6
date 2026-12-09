@@ -1,14 +1,19 @@
 # Portraits & photo
 
-14 works, 10 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+19 works, 14 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
+| [High-angle outdoor selfie in pink bikini and sunglasses](https://x.com/filipugc/status/2129563862693474520) | image | [@filipugc](https://x.com/filipugc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129563862693474520) |
+| [Tropical resort selfie in striped bikini under palms](https://x.com/filipugc/status/2129855856632291786) | image | [@filipugc](https://x.com/filipugc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129855856632291786) |
+| [Airplane cabin selfie with eye patches and peace sign](https://x.com/filipugc/status/2129509352398889350) | image | [@filipugc](https://x.com/filipugc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129509352398889350) |
 | [Three-panel Y2K flash portrait collage](https://x.com/MissDelulu9/status/2128425217190150557) | image | [@MissDelulu9](https://x.com/MissDelulu9) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128425217190150557) |
 | [Black one-piece fashion portrait in a studio](https://x.com/aisumeragi/status/2118188273134915596) | video | [@aisumeragi](https://x.com/aisumeragi) | — |
+| [Living room New Year scene, "Mom Is Off Duty" video](https://x.com/PriskaDr/status/2129451326665073092) | video | [@PriskaDr](https://x.com/PriskaDr) | — |
 | [Realistic female fashion portraits in urban settings](https://x.com/hx831126/status/2118375194507219052) | image | [@hx831126](https://x.com/hx831126) | — |
 | [Candid Wei-Jin hanfu portraits in an ancient water town](https://x.com/DeepBlueX0/status/2127585252004806717) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127585252004806717) |
 | [Vice City scenes: neon convertible, diner gator, race car](https://x.com/Just_sharon7/status/2124175776727658761) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124175776727658761) |
+| [Sunlit beach portrait in green patterned bikini](https://x.com/sammgrowth/status/2129829698389823912) | image | [@sammgrowth](https://x.com/sammgrowth) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129829698389823912) |
 | [Poolside swimsuit portrait with a playful wink](https://x.com/XeroMETAL/status/2119432059760566311) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [Four teahouse portraits in short qipaos with magazine text](https://x.com/DeepBlueX0/status/2128883527047688598) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128883527047688598) |
 | [Four photoreal office snapshots of a Japanese woman](https://x.com/buusk4/status/2118543259257712714) | image | [@buusk4](https://x.com/buusk4) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118543259257712714) |

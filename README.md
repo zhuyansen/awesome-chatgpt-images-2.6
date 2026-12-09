@@ -2,32 +2,32 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Images and GIFs made with **ChatGPT Images 2.6** (OpenAI, released 2026-11-04; GPT-Image-2.6 Flare / Sunburst in the API) by creators on X: **161** works, **70** with the prompt the creator shared. Updated daily (last update: 2026-12-08).
+Images and GIFs made with **ChatGPT Images 2.6** (OpenAI, released 2026-11-04; GPT-Image-2.6 Flare / Sunburst in the API) by creators on X: **175** works, **81** with the prompt the creator shared. Updated daily (last update: 2026-12-09).
 
 Browse with playable GIFs and one-click copy: **[jasonzhu.ai/en/prompts/chatgpt-images-2-6](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6)**
 
 <table>
   <tr>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127505872947400930"><img src="https://pbs.twimg.com/media/HYZqkz-XAAACN9V?format=jpg&name=small" width="200" alt="Halved cheeseburger close-up: GPT Image 2 vs 2.6"></a><br><sub>Halved cheeseburger close-up: GPT Image 2 vs 2.6</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129546275297132827"><img src="https://pbs.twimg.com/media/HY2oxl5bcAEJZqn?format=jpg&name=small" width="200" alt="Four fine-art editorial posters with glass sculptures"></a><br><sub>Four fine-art editorial posters with glass sculptures</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2120189335194706023"><img src="https://pbs.twimg.com/media/HWxs9f0WoAACu7U?format=jpg&name=small" width="200" alt="Elevator mirror portraits: GPT Image 2.6 vs Seedream 5.5"></a><br><sub>Elevator mirror portraits: GPT Image 2.6 vs Seedream 5.5</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127394792141476137"><img src="https://pbs.twimg.com/media/HYYGNGNbQAADM0y?format=jpg&name=small" width="200" alt="Split-layout photo and minimalist print poster trio"></a><br><sub>Split-layout photo and minimalist print poster trio</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2120470049672826952"><img src="https://pbs.twimg.com/media/HW1o5d1aUAAD7bb?format=jpg&name=small" width="200" alt="Hong Kong night selfies across four image models"></a><br><sub>Hong Kong night selfies across four image models</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129563862693474520"><img src="https://pbs.twimg.com/media/HY2Lk6RbIAA9C8N?format=jpg&name=small" width="200" alt="High-angle outdoor selfie in pink bikini and sunglasses"></a><br><sub>High-angle outdoor selfie in pink bikini and sunglasses</sub></td>
   </tr>
   <tr>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127394792141476137"><img src="https://pbs.twimg.com/media/HYYGNGNbQAADM0y?format=jpg&name=small" width="200" alt="Split-layout photo and minimalist print poster trio"></a><br><sub>Split-layout photo and minimalist print poster trio</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2120470049672826952"><img src="https://pbs.twimg.com/media/HW1o5d1aUAAD7bb?format=jpg&name=small" width="200" alt="Hong Kong night selfies across four image models"></a><br><sub>Hong Kong night selfies across four image models</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118235544459387112"><img src="https://pbs.twimg.com/tweet_video_thumb/HWV7862aEAAFTz1.jpg" width="200" alt="Chibi Chinese reaction stickers, animated set"></a><br><sub>Chibi Chinese reaction stickers, animated set</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128425217190150557"><img src="https://pbs.twimg.com/media/HYmvcsAbgAAPBfC?format=jpg&name=small" width="200" alt="Three-panel Y2K flash portrait collage"></a><br><sub>Three-panel Y2K flash portrait collage</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129176345209123215"><img src="https://pbs.twimg.com/media/HYxPWlrWYAA9vR-?format=jpg&name=small" width="200" alt="Vintage print posters with serif titles and photo insets"></a><br><sub>Vintage print posters with serif titles and photo insets</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118135343354720648"><img src="https://pbs.twimg.com/amplify_video_thumb/2118130005637308416/img/k0Px0jbGnj348cBm.jpg" width="200" alt="Standing backflip GIF at three complexity levels"></a><br><sub>Standing backflip GIF at three complexity levels</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129855856632291786"><img src="https://pbs.twimg.com/media/HY7El-hacAAosRv?format=jpg&name=small" width="200" alt="Tropical resort selfie in striped bikini under palms"></a><br><sub>Tropical resort selfie in striped bikini under palms</sub></td>
   </tr>
 </table>
 
 ## Categories
 
 - [GIFs & animation](cases/gif.md) (32)
-- [Portraits & photo](cases/portrait.md) (14)
-- [Illustration & anime](cases/illustration.md) (24)
+- [Portraits & photo](cases/portrait.md) (19)
+- [Illustration & anime](cases/illustration.md) (28)
 - [Product shots & ads](cases/product.md) (4)
-- [Posters, typography & design](cases/design.md) (38)
+- [Posters, typography & design](cases/design.md) (43)
 - [Photo edits & reference images](cases/edit.md) (17)
 - [Stickers & memes](cases/sticker.md) (6)
 - [Model comparisons](cases/comparison.md) (26)

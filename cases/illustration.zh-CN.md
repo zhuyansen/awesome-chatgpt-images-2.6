@@ -1,10 +1,11 @@
 # 插画动漫
 
-共 24 个作品，其中 6 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 28 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
 | [温馨语言学习农场游戏界面](https://x.com/alexcooldev/status/2118446768006541800) | video | [@alexcooldev](https://x.com/alexcooldev) | — |
+| [东方玄幻风四位动漫游戏女角 3D 海报](https://x.com/DeepBlueX0/status/2129772558069506105) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129772558069506105) |
 | [樱与卡琳极道风结局动画](https://x.com/SFYakuzaWars/status/2128495530393149689) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
 | [黑暗科幻风的“信号丢失”音乐视频](https://x.com/studio_yebisu/status/2119963905380536814) | video | [@studio_yebisu](https://x.com/studio_yebisu) | — |
 | [纸张拼贴风太阳与飞鸟动画](https://x.com/kevin_t_ngo/status/2119436039488156158) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
@@ -25,6 +26,9 @@
 | [巨型机械零件上的维修工人组图](https://x.com/MrLarus/status/2119822756347036091) | image | [@MrLarus](https://x.com/MrLarus) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2119822756347036091) |
 | [枫树间的秋日村庄屋顶](https://x.com/DeryaTR_/status/2122068315690692778) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [电影感动漫风的《最终幻想 VII》角色群像](https://x.com/AIna_artmusic/status/2121765678382252363) | image | [@AIna_artmusic](https://x.com/AIna_artmusic) | — |
+| [山间露营帐篷口的双马尾动漫少女动画](https://x.com/a0mUYucgm3JTJp9/status/2130056002888253791) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [四座世界名城的粉彩水彩手绘旅行明信片](https://x.com/Naiknelofar788/status/2124723328414048351) | image | [@Naiknelofar788](https://x.com/Naiknelofar788) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124723328414048351) |
+| [比心魔法少女的动漫风动画](https://x.com/a0mUYucgm3JTJp9/status/2129693615039324600) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [棱镜虹彩光影与残像风动漫角色肖像](https://x.com/DeepBlueX0/status/2126253744048554148) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2126253744048554148) |
 | [风格化动画短片《The Last Court》与角色设定](https://x.com/itsPixieVerse/status/2125586355124306111) | video | [@itsPixieVerse](https://x.com/itsPixieVerse) | — |
+| [东京赏花园林线性植物风旅行插画四幅](https://x.com/Ziha_ai/status/2129466819824202110) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129466819824202110) |

@@ -1,10 +1,11 @@
 # Illustration & anime
 
-24 works, 6 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+28 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
 | [Cozy language-learning farm game interface](https://x.com/alexcooldev/status/2118446768006541800) | video | [@alexcooldev](https://x.com/alexcooldev) | — |
+| [Oriental fantasy 3D posters of four anime heroines](https://x.com/DeepBlueX0/status/2129772558069506105) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129772558069506105) |
 | [Sakura vs. Karin yakuza anime ending animation](https://x.com/SFYakuzaWars/status/2128495530393149689) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
 | [Dark sci-fi signal-lost music video](https://x.com/studio_yebisu/status/2119963905380536814) | video | [@studio_yebisu](https://x.com/studio_yebisu) | — |
 | [Paper-collage sun and birds animation](https://x.com/kevin_t_ngo/status/2119436039488156158) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
@@ -25,6 +26,9 @@
 | [Repair workers on giant mechanical parts](https://x.com/MrLarus/status/2119822756347036091) | image | [@MrLarus](https://x.com/MrLarus) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2119822756347036091) |
 | [Autumn village rooftops among maple trees](https://x.com/DeryaTR_/status/2122068315690692778) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [Final Fantasy VII characters in cinematic anime style](https://x.com/AIna_artmusic/status/2121765678382252363) | image | [@AIna_artmusic](https://x.com/AIna_artmusic) | — |
+| [Twin-tailed anime girl at camping tent, short animation](https://x.com/a0mUYucgm3JTJp9/status/2130056002888253791) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [Four watercolor travel postcards of famous world cities](https://x.com/Naiknelofar788/status/2124723328414048351) | image | [@Naiknelofar788](https://x.com/Naiknelofar788) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124723328414048351) |
+| [Anime magical girl making a heart gesture, animation](https://x.com/a0mUYucgm3JTJp9/status/2129693615039324600) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [Anime heroines in prismatic rainbow light and afterimages](https://x.com/DeepBlueX0/status/2126253744048554148) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126253744048554148) |
 | [Stylized animation "The Last Court" and character sheets](https://x.com/itsPixieVerse/status/2125586355124306111) | video | [@itsPixieVerse](https://x.com/itsPixieVerse) | — |
+| [Four linear botanical illustrations of Tokyo gardens](https://x.com/Ziha_ai/status/2129466819824202110) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129466819824202110) |

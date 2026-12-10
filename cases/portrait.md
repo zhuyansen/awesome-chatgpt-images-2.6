@@ -1,10 +1,11 @@
 # Portraits & photo
 
-19 works, 14 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+20 works, 15 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
 | [High-angle outdoor selfie in pink bikini and sunglasses](https://x.com/filipugc/status/2129563862693474520) | image | [@filipugc](https://x.com/filipugc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129563862693474520) |
+| [Beachside cosplayers in swimwear using chaotic powers](https://x.com/DeepBlueX0/status/2130130226726547661) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130130226726547661) |
 | [Tropical resort selfie in striped bikini under palms](https://x.com/filipugc/status/2129855856632291786) | image | [@filipugc](https://x.com/filipugc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129855856632291786) |
 | [Airplane cabin selfie with eye patches and peace sign](https://x.com/filipugc/status/2129509352398889350) | image | [@filipugc](https://x.com/filipugc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129509352398889350) |
 | [Three-panel Y2K flash portrait collage](https://x.com/MissDelulu9/status/2128425217190150557) | image | [@MissDelulu9](https://x.com/MissDelulu9) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128425217190150557) |

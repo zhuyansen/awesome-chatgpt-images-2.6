@@ -1,9 +1,11 @@
 # Photo edits & reference images
 
-17 works, 13 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+20 works, 16 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
+| [Yellow bikini portrait on a boat swim ladder](https://x.com/sammgrowth/status/2130289560726946163) | image | [@sammgrowth](https://x.com/sammgrowth) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130289560726946163) |
+| [Poolside portrait in black-and-white striped bikini](https://x.com/sammgrowth/status/2130212662076424472) | image | [@sammgrowth](https://x.com/sammgrowth) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130212662076424472) |
 | [White cat in Chinese New Year studio portrait grids](https://x.com/VaneAILab/status/2123691270187196559) | image | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [De Armas and Pattinson in GTA VI-style character posters](https://x.com/Just_sharon7/status/2123499286222741652) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2123499286222741652) |
 | [Three diptych posters pairing photos with 3x3 sketch grids](https://x.com/Just_sharon7/status/2126295921642397833) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126295921642397833) |
@@ -17,6 +19,7 @@
 | [Animated watercolor flipbook of Tokyo scenes](https://x.com/ann_nnng/status/2118332327902470228) | video | [@ann_nnng](https://x.com/ann_nnng) | — |
 | [Four GTA VI-style character loading screens](https://x.com/Goodmanprotocol/status/2123104862523306337) | image | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2123104862523306337) |
 | [Historic Buenos Aires plaza in two visual styles](https://x.com/mormonnegro/status/2122336282093469990) | image | [@mormonnegro](https://x.com/mormonnegro) | — |
+| [Chinese landmarks as retro flat vector illustrations](https://x.com/Ziha_ai/status/2130169918880674250) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130169918880674250) |
 | [Four GTA VI Vice City style character posters](https://x.com/Goodmanprotocol/status/2123829307579785405) | image | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2123829307579785405) |
 | [Four before-and-after photo cutouts on doodle cards](https://x.com/Ziha_ai/status/2127654112305218038) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127654112305218038) |
 | [Watercolor portrait of woman in white shirt with florals](https://x.com/mehvishs25/status/2129234535674191932) | image | [@mehvishs25](https://x.com/mehvishs25) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129234535674191932) |

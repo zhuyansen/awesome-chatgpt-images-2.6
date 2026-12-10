@@ -1,10 +1,11 @@
 # 人像摄影
 
-共 19 个作品，其中 14 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 20 个作品，其中 15 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
 | [戴墨镜穿粉色比基尼的户外高角度自拍](https://x.com/filipugc/status/2129563862693474520) | image | [@filipugc](https://x.com/filipugc) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129563862693474520) |
+| [海滩泳装 Coser 误用超能力搞怪抓拍](https://x.com/DeepBlueX0/status/2130130226726547661) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130130226726547661) |
 | [棕榈树下的条纹比基尼度假自拍](https://x.com/filipugc/status/2129855856632291786) | image | [@filipugc](https://x.com/filipugc) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129855856632291786) |
 | [飞机商务舱内敷眼膜比耶自拍](https://x.com/filipugc/status/2129509352398889350) | image | [@filipugc](https://x.com/filipugc) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129509352398889350) |
 | [千禧复古风闪光灯三格人像拼贴](https://x.com/MissDelulu9/status/2128425217190150557) | image | [@MissDelulu9](https://x.com/MissDelulu9) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2128425217190150557) |

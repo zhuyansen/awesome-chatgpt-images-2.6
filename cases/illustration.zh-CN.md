@@ -1,6 +1,6 @@
 # 插画动漫
 
-共 28 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 29 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -16,6 +16,7 @@
 | [生活方式拼贴与圣诞老人熊猫节日手绘](https://x.com/mmmiyama_D/status/2118462563331735755) | image | [@mmmiyama_D](https://x.com/mmmiyama_D) | — |
 | [四种水果的复古博物志植物学手绘图鉴](https://x.com/sipteaandcoffee/status/2123882892279349442) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2123882892279349442) |
 | [海滩上坏笑的双马尾二次元少女动画](https://x.com/a0mUYucgm3JTJp9/status/2129331226846621908) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
+| [蓝色管道内玩捉迷藏的动漫少女动画](https://x.com/a0mUYucgm3JTJp9/status/2130418390863098154) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [秋日纽约街头行走的女英雄动画](https://x.com/ZaraIrahh/status/2118655272050663653) | video | [@ZaraIrahh](https://x.com/ZaraIrahh) | — |
 | [手绘人物与小狗的海边故事组](https://x.com/MrLarus/status/2122349313770856909) | image | [@MrLarus](https://x.com/MrLarus) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2122349313770856909) |
 | [湖畔猫咪与群山的彩绘风景](https://x.com/DeryaTR_/status/2121591769347612821) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |

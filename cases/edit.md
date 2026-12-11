@@ -1,6 +1,6 @@
 # Photo edits & reference images
 
-20 works, 16 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+21 works, 17 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -22,5 +22,6 @@
 | [Chinese landmarks as retro flat vector illustrations](https://x.com/Ziha_ai/status/2130169918880674250) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130169918880674250) |
 | [Four GTA VI Vice City style character posters](https://x.com/Goodmanprotocol/status/2123829307579785405) | image | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2123829307579785405) |
 | [Four before-and-after photo cutouts on doodle cards](https://x.com/Ziha_ai/status/2127654112305218038) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127654112305218038) |
+| [Four photos paired with matching enamel pins](https://x.com/Ziha_ai/status/2131052806853611969) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2131052806853611969) |
 | [Watercolor portrait of woman in white shirt with florals](https://x.com/mehvishs25/status/2129234535674191932) | image | [@mehvishs25](https://x.com/mehvishs25) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129234535674191932) |
 | [Candid photos turned into retro pop-art diptych posters](https://x.com/Ziha_ai/status/2125972504040943855) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2125972504040943855) |

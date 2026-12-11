@@ -1,6 +1,6 @@
 # Portraits & photo
 
-20 works, 15 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+22 works, 17 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -14,11 +14,13 @@
 | [Realistic female fashion portraits in urban settings](https://x.com/hx831126/status/2118375194507219052) | image | [@hx831126](https://x.com/hx831126) | — |
 | [Candid Wei-Jin hanfu portraits in an ancient water town](https://x.com/DeepBlueX0/status/2127585252004806717) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127585252004806717) |
 | [Vice City scenes: neon convertible, diner gator, race car](https://x.com/Just_sharon7/status/2124175776727658761) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124175776727658761) |
+| [Midnight masquerade fashion portrait with hard flash](https://x.com/iamdomprompt/status/2130935872350466549) | image | [@iamdomprompt](https://x.com/iamdomprompt) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130935872350466549) |
 | [Sunlit beach portrait in green patterned bikini](https://x.com/sammgrowth/status/2129829698389823912) | image | [@sammgrowth](https://x.com/sammgrowth) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129829698389823912) |
 | [Poolside swimsuit portrait with a playful wink](https://x.com/XeroMETAL/status/2119432059760566311) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [Four teahouse portraits in short qipaos with magazine text](https://x.com/DeepBlueX0/status/2128883527047688598) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128883527047688598) |
 | [Four photoreal office snapshots of a Japanese woman](https://x.com/buusk4/status/2118543259257712714) | image | [@buusk4](https://x.com/buusk4) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118543259257712714) |
 | [Cropped knitwear fashion lookbook with editorial text](https://x.com/DeepBlueX0/status/2129373255353901487) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129373255353901487) |
+| [Coastal resort terrace mirror selfie in white bikini](https://x.com/filipugc/status/2130645057682464876) | image | [@filipugc](https://x.com/filipugc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130645057682464876) |
 | [Smiling woman in floral bikini by a pool, video](https://x.com/XeroMETAL/status/2127761128508039677) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [Historical Chinese women's innerwear portrait posters](https://x.com/DeepBlueX0/status/2126508537883037710) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126508537883037710) |
 | [Three-panel Y2K studio portrait collage of a woman](https://x.com/mehvishs25/status/2128496854652654044) | image | [@mehvishs25](https://x.com/mehvishs25) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128496854652654044) |

@@ -1,6 +1,6 @@
 # Illustration & anime
 
-29 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+33 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -11,6 +11,7 @@
 | [Paper-collage sun and birds animation](https://x.com/kevin_t_ngo/status/2119436039488156158) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [Smiling blob in a pastel paper-cut game landscape](https://x.com/kevin_t_ngo/status/2122969346935017497) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [GTA characters as vintage natural history study plates](https://x.com/Just_sharon7/status/2123822959085412744) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2123822959085412744) |
+| [Dark mossy forest scene from animated short "The Hollow"](https://x.com/prayz_dev/status/2130972294755598733) | video | [@prayz_dev](https://x.com/prayz_dev) | — |
 | [Cozy language-learning farming game](https://x.com/alexcooldev/status/2119154946969133308) | image | [@alexcooldev](https://x.com/alexcooldev) | — |
 | [Hand-painted snowy city romance, animated video](https://x.com/ZaraIrahh/status/2119293619282567471) | video | [@ZaraIrahh](https://x.com/ZaraIrahh) | — |
 | [Lifestyle collage and Santa-Panda holiday drawing](https://x.com/mmmiyama_D/status/2118462563331735755) | image | [@mmmiyama_D](https://x.com/mmmiyama_D) | — |
@@ -27,9 +28,12 @@
 | [Repair workers on giant mechanical parts](https://x.com/MrLarus/status/2119822756347036091) | image | [@MrLarus](https://x.com/MrLarus) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2119822756347036091) |
 | [Autumn village rooftops among maple trees](https://x.com/DeryaTR_/status/2122068315690692778) | image | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [Final Fantasy VII characters in cinematic anime style](https://x.com/AIna_artmusic/status/2121765678382252363) | image | [@AIna_artmusic](https://x.com/AIna_artmusic) | — |
+| [Winking twin-tailed anime girl in cozy room, animation](https://x.com/a0mUYucgm3JTJp9/status/2130780778313203889) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [Twin-tailed anime girl at camping tent, short animation](https://x.com/a0mUYucgm3JTJp9/status/2130056002888253791) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [Four watercolor travel postcards of famous world cities](https://x.com/Naiknelofar788/status/2124723328414048351) | image | [@Naiknelofar788](https://x.com/Naiknelofar788) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124723328414048351) |
 | [Anime magical girl making a heart gesture, animation](https://x.com/a0mUYucgm3JTJp9/status/2129693615039324600) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
+| [Bigfoot hunting conspiracies, animated short](https://x.com/ethoma87/status/2131058088371179999) | video | [@ethoma87](https://x.com/ethoma87) | — |
 | [Anime heroines in prismatic rainbow light and afterimages](https://x.com/DeepBlueX0/status/2126253744048554148) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126253744048554148) |
 | [Stylized animation "The Last Court" and character sheets](https://x.com/itsPixieVerse/status/2125586355124306111) | video | [@itsPixieVerse](https://x.com/itsPixieVerse) | — |
 | [Four linear botanical illustrations of Tokyo gardens](https://x.com/Ziha_ai/status/2129466819824202110) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129466819824202110) |
+| [3D-animated romantic short film of two men embracing](https://x.com/littlepulse4/status/2130809655219704239) | video | [@littlepulse4](https://x.com/littlepulse4) | — |

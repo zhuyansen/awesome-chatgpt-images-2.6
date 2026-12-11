@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-10T01:22:36.313Z",
- "updated_at": "2026-12-10T01:22:36.313Z",
+ "stats_checked_at": "2026-12-11T16:27:02.665Z",
+ "updated_at": "2026-12-11T16:27:02.665Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -326,6 +326,58 @@
    "resources": []
   },
   {
+   "id": "2130985831766933942",
+   "category": "comparison",
+   "title": {
+    "zh": "Midjourney V9、Nano Banana 3 与 GPT Image 2.6 日常写实对比",
+    "en": "Midjourney V9, Nano Banana 3, GPT Image 2.6 candid scenes"
+   },
+   "creator": {
+    "handle": "ozansihay",
+    "name": "Ozan Sihay"
+   },
+   "original_post_url": "https://x.com/ozansihay/status/2130985831766933942",
+   "posted_at": "2026-12-10T11:19:48.000Z",
+   "language": "tr",
+   "media": [
+    {
+     "type": "photo",
+     "width": 3728,
+     "height": 1750,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZLIClpX0AATptv?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 3728,
+     "height": 1750,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZLIEzrXIAA0AKN?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 3728,
+     "height": 1750,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZLIGSBXEAAc_JX?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 3728,
+     "height": 1750,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZLIIo2WwAAool2?format=jpg&name=small"
+    }
+   ],
+   "views": 124916,
+   "likes": 690,
+   "bookmarks": 407,
+   "views_checked_at": "2026-12-11T16:27:02.665Z",
+   "tools_reported": [
+    "Midjourney",
+    "Nano Banana"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2130289560726946163",
    "category": "edit",
    "title": {
@@ -482,6 +534,45 @@
     "source_url": "https://x.com/filipugc/status/2129563862693474520",
     "length": 23404,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129563862693474520"
+   },
+   "resources": []
+  },
+  {
+   "id": "2130486265703465150",
+   "category": "comparison",
+   "title": {
+    "zh": "Nano Banana 3 与 GPT Image 2.6 的街头早点摊对比",
+    "en": "Street breakfast stall in Nano Banana 3 vs GPT Image 2.6"
+   },
+   "creator": {
+    "handle": "xxuln1",
+    "name": "光年外的Ping"
+   },
+   "original_post_url": "https://x.com/xxuln1/status/2130486265703465150",
+   "posted_at": "2026-12-09T02:14:42.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1496,
+     "height": 2244,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZEARYEaIAEb86D?format=jpg&name=small"
+    }
+   ],
+   "views": 104232,
+   "likes": 154,
+   "bookmarks": 41,
+   "views_checked_at": "2026-12-11T01:23:24.519Z",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/xxuln1/status/2130486485891833895",
+    "length": 164,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130486265703465150"
    },
    "resources": []
   },
@@ -765,6 +856,45 @@
    "resources": []
   },
   {
+   "id": "2130490543255998889",
+   "category": "comparison",
+   "title": {
+    "zh": "Nano Banana 3 与 GPT Image 2.6 的烧杯土豆对比",
+    "en": "Potato in beaker: Nano Banana 3 vs GPT Image 2.6"
+   },
+   "creator": {
+    "handle": "argofowl",
+    "name": "🥔🥔🥔"
+   },
+   "original_post_url": "https://x.com/argofowl/status/2130490543255998889",
+   "posted_at": "2026-12-09T02:31:42.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 2508,
+     "height": 1254,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZED4kXbgAAYhmu?format=jpg&name=small"
+    }
+   ],
+   "views": 83672,
+   "likes": 645,
+   "bookmarks": 152,
+   "views_checked_at": "2026-12-11T01:23:24.519Z",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/argofowl/status/2130490543255998889",
+    "length": 114,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130490543255998889"
+   },
+   "resources": []
+  },
+  {
    "id": "2118263296520519786",
    "category": "gif",
    "title": {
@@ -793,6 +923,51 @@
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130494258587328866",
+   "category": "comparison",
+   "title": {
+    "zh": "Nano Banana 3 与 GPT-image 2.6 的秋日古寺人像对比",
+    "en": "Autumn temple portrait: Nano Banana 3 vs GPT-image 2.6"
+   },
+   "creator": {
+    "handle": "masahirochaen",
+    "name": "チャエン | デジライズ CEO《重要AIニュースを毎日最速で発信⚡️》"
+   },
+   "original_post_url": "https://x.com/masahirochaen/status/2130494258587328866",
+   "posted_at": "2026-12-09T02:46:28.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "photo",
+     "width": 3000,
+     "height": 4000,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZEJOxIbAAEuB9s?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 2480,
+     "height": 3312,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZEJPIWacAAhZDz?format=jpg&name=small"
+    }
+   ],
+   "views": 77237,
+   "likes": 173,
+   "bookmarks": 91,
+   "views_checked_at": "2026-12-11T01:23:24.519Z",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "brief",
+    "source": "author_reply",
+    "source_url": "https://x.com/masahirochaen/status/2130494281156866164",
+    "length": 28,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130494258587328866"
+   },
    "resources": []
   },
   {
@@ -1195,6 +1370,39 @@
    "resources": []
   },
   {
+   "id": "2130862567299911832",
+   "category": "comparison",
+   "title": {
+    "zh": "Nano Banana 3 与 GPT Image 2.6 桌面场景 40 次连续编辑对比视频",
+    "en": "40-edit desk scene video: Nano Banana 3 vs GPT Image 2.6"
+   },
+   "creator": {
+    "handle": "argofowl",
+    "name": "🥔🥔🥔"
+   },
+   "original_post_url": "https://x.com/argofowl/status/2130862567299911832",
+   "posted_at": "2026-12-10T03:10:00.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130831115628023808/img/X6bswKU8uS7YRiEG.jpg"
+    }
+   ],
+   "views": 53005,
+   "likes": 486,
+   "bookmarks": 114,
+   "views_checked_at": "2026-12-11T16:27:02.665Z",
+   "tools_reported": [
+    "Nano Banana"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124144021392232613",
    "category": "product",
    "title": {
@@ -1563,6 +1771,39 @@
     "length": 452,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130335900798222386"
    },
+   "resources": []
+  },
+  {
+   "id": "2130586604322402698",
+   "category": "comparison",
+   "title": {
+    "zh": "GPT 2.6 与 Nano Banana 3 连续十次人像编辑对比",
+    "en": "Ten sequential portrait edits: GPT 2.6 vs Nano Banana 3"
+   },
+   "creator": {
+    "handle": "mark_k",
+    "name": "Mark Kretschmann"
+   },
+   "original_post_url": "https://x.com/mark_k/status/2130586604322402698",
+   "posted_at": "2026-12-09T08:53:25.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1066,
+     "height": 850,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130435803482349569/img/yafonmu24ALzrcp-.jpg"
+    }
+   ],
+   "views": 47560,
+   "likes": 654,
+   "bookmarks": 156,
+   "views_checked_at": "2026-12-11T01:23:24.519Z",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -2445,6 +2686,65 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130939138467913828",
+   "category": "comparison",
+   "title": {
+    "zh": "四款图像模型四组创意与风光场景同题对比",
+    "en": "Four scenes compared across four image models"
+   },
+   "creator": {
+    "handle": "Hlivliver",
+    "name": "DoAot"
+   },
+   "original_post_url": "https://x.com/Hlivliver/status/2130939138467913828",
+   "posted_at": "2026-12-10T08:14:16.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1500,
+     "height": 2000,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZKdq5laUAADyUW?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1500,
+     "height": 2000,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZKdsdWbcAA-DES?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1500,
+     "height": 2000,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZKdtdOacAAKTPV?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1500,
+     "height": 2000,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZKdufaawAAdlP-?format=jpg&name=small"
+    }
+   ],
+   "views": 37262,
+   "likes": 363,
+   "bookmarks": 308,
+   "views_checked_at": "2026-12-11T16:27:02.665Z",
+   "tools_reported": [
+    "Midjourney",
+    "Nano Banana",
+    "Seedream"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/Hlivliver/status/2130941619151249842",
+    "length": 756,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130939138467913828"
+   },
    "resources": []
   },
   {
@@ -3367,6 +3667,40 @@
    "resources": []
   },
   {
+   "id": "2130769724485386253",
+   "category": "comparison",
+   "title": {
+    "zh": "25 次连续人像编辑：GPT 2.6、NB3 与 Ideogram 4.6 对比",
+    "en": "25 sequential portrait edits: GPT 2.6, NB3, Ideogram 4.6"
+   },
+   "creator": {
+    "handle": "altryne",
+    "name": "Alex Volkov"
+   },
+   "original_post_url": "https://x.com/altryne/status/2130769724485386253",
+   "posted_at": "2026-12-09T21:01:04.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1338,
+     "height": 938,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130768545889898496/img/Mgycp6LkUADTsyqs.jpg"
+    }
+   ],
+   "views": 25341,
+   "likes": 114,
+   "bookmarks": 58,
+   "views_checked_at": "2026-12-11T01:23:24.519Z",
+   "tools_reported": [
+    "Nano Banana 3",
+    "Ideogram 4.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2122497368625184947",
    "category": "product",
    "title": {
@@ -3704,6 +4038,40 @@
    "resources": []
   },
   {
+   "id": "2131061166743093650",
+   "category": "comparison",
+   "title": {
+    "zh": "GPT Image 2.6 与 Nano Banana 3 的 3D 动画细节对比",
+    "en": "3D animation comparison: GPT Image 2.6 vs. Nano Banana 3"
+   },
+   "creator": {
+    "handle": "maxxmalist",
+    "name": "MAX"
+   },
+   "original_post_url": "https://x.com/maxxmalist/status/2131061166743093650",
+   "posted_at": "2026-12-10T16:19:10.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131061132567658496/img/Dcszsqq-fi_htOMc.jpg"
+    }
+   ],
+   "views": 23580,
+   "likes": 336,
+   "bookmarks": 46,
+   "views_checked_at": "2026-12-11T16:27:02.665Z",
+   "tools_reported": [
+    "Nano Banana",
+    "Higgsfield"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2130352934609437093",
    "category": "comparison",
    "title": {
@@ -3943,6 +4311,86 @@
     "source_url": "https://x.com/Just_sharon7/status/2123822959085412744",
     "length": 7844,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2123822959085412744"
+   },
+   "resources": []
+  },
+  {
+   "id": "2130972294755598733",
+   "category": "illustration",
+   "title": {
+    "zh": "《The Hollow》暗黑奇幻动画短片的幽暗森林场景",
+    "en": "Dark mossy forest scene from animated short \"The Hollow\""
+   },
+   "creator": {
+    "handle": "prayz_dev",
+    "name": "ᑭᖇᗩY乙"
+   },
+   "original_post_url": "https://x.com/prayz_dev/status/2130972294755598733",
+   "posted_at": "2026-12-10T10:26:01.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130971861966049280/img/rTHjjpJ-oongooIc.jpg"
+    }
+   ],
+   "views": 21924,
+   "likes": 205,
+   "bookmarks": 8,
+   "views_checked_at": "2026-12-11T16:27:02.665Z",
+   "tools_reported": [
+    "Higgsfield",
+    "Seedance"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130676710354059674",
+   "category": "comparison",
+   "title": {
+    "zh": "日式精华液电商详情页：GPT-Image-2.6 与 NanoBanana3 对比",
+    "en": "Japanese serum LP ad: GPT-Image-2.6 vs NanoBanana3"
+   },
+   "creator": {
+    "handle": "tas_buppan",
+    "name": "Tas"
+   },
+   "original_post_url": "https://x.com/tas_buppan/status/2130676710354059674",
+   "posted_at": "2026-12-09T14:51:28.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZGuEqeaoAEeQDL?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1530,
+     "height": 2720,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZGuF4bbkAAiye0?format=jpg&name=small"
+    }
+   ],
+   "views": 21342,
+   "likes": 144,
+   "bookmarks": 162,
+   "views_checked_at": "2026-12-11T01:23:24.519Z",
+   "tools_reported": [
+    "Nano Banana 3",
+    "Gemini"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/tas_buppan/status/2130676714183516202",
+    "length": 3357,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130676710354059674"
    },
    "resources": []
   },
@@ -6017,6 +6465,45 @@
    "resources": []
   },
   {
+   "id": "2130935872350466549",
+   "category": "portrait",
+   "title": {
+    "zh": "硬闪光灯下的午夜假面时尚人像",
+    "en": "Midnight masquerade fashion portrait with hard flash"
+   },
+   "creator": {
+    "handle": "iamdomprompt",
+    "name": "Dominus Pellissier"
+   },
+   "original_post_url": "https://x.com/iamdomprompt/status/2130935872350466549",
+   "posted_at": "2026-12-10T08:01:17.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 720,
+     "height": 960,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZKa4YsXYAAGXTH?format=jpg&name=small"
+    }
+   ],
+   "views": 12225,
+   "likes": 263,
+   "bookmarks": 272,
+   "views_checked_at": "2026-12-11T16:27:02.665Z",
+   "tools_reported": [
+    "Nano Banana Pro"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/iamdomprompt/status/2130935872350466549",
+    "length": 1659,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130935872350466549"
+   },
+   "resources": []
+  },
+  {
    "id": "2129829698389823912",
    "category": "portrait",
    "title": {
@@ -7049,6 +7536,58 @@
    "resources": []
   },
   {
+   "id": "2130514411542696435",
+   "category": "comparison",
+   "title": {
+    "zh": "三款模型对比：红墨镜青年棚拍时尚肖像",
+    "en": "Red-tinted sunglasses portrait across three image models"
+   },
+   "creator": {
+    "handle": "rovvmut_",
+    "name": "Heisenberg"
+   },
+   "original_post_url": "https://x.com/rovvmut_/status/2130514411542696435",
+   "posted_at": "2026-12-09T04:06:33.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 3072,
+     "height": 4096,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZEbb2AaAAAYzRu?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 3058,
+     "height": 4096,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZEbcsXb0AAAayz?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 2480,
+     "height": 3312,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZEbjyGaUAADIRl?format=jpg&name=small"
+    }
+   ],
+   "views": 8881,
+   "likes": 150,
+   "bookmarks": 88,
+   "views_checked_at": "2026-12-11T01:23:24.519Z",
+   "tools_reported": [
+    "Nano Banana 3",
+    "Nano Banana Pro"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/rovvmut_/status/2130514411542696435",
+    "length": 1355,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130514411542696435"
+   },
+   "resources": []
+  },
+  {
    "id": "2121082378047086863",
    "category": "illustration",
    "title": {
@@ -7707,6 +8246,43 @@
    "resources": []
   },
   {
+   "id": "2130645057682464876",
+   "category": "portrait",
+   "title": {
+    "zh": "海滨度假露台白比基尼女子对镜自拍",
+    "en": "Coastal resort terrace mirror selfie in white bikini"
+   },
+   "creator": {
+    "handle": "filipugc",
+    "name": "filip"
+   },
+   "original_post_url": "https://x.com/filipugc/status/2130645057682464876",
+   "posted_at": "2026-12-09T12:45:41.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1203,
+     "height": 1308,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZGSVsUbsAACWyQ?format=jpg&name=small"
+    }
+   ],
+   "views": 7263,
+   "likes": 178,
+   "bookmarks": 228,
+   "views_checked_at": "2026-12-11T01:23:24.519Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/filipugc/status/2130645057682464876",
+    "length": 23282,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130645057682464876"
+   },
+   "resources": []
+  },
+  {
    "id": "2121765678382252363",
    "category": "illustration",
    "title": {
@@ -7892,6 +8468,39 @@
     "length": 2834,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2125520256022216961"
    },
+   "resources": []
+  },
+  {
+   "id": "2130780778313203889",
+   "category": "illustration",
+   "title": {
+    "zh": "双马尾蓝蝴蝶结少女卧室比耶眨眼动画",
+    "en": "Winking twin-tailed anime girl in cozy room, animation"
+   },
+   "creator": {
+    "handle": "a0mUYucgm3JTJp9",
+    "name": "izumi"
+   },
+   "original_post_url": "https://x.com/a0mUYucgm3JTJp9/status/2130780778313203889",
+   "posted_at": "2026-12-09T21:45:00.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1668,
+     "height": 2224,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZGqDbGaYAAANrZ.jpg"
+    }
+   ],
+   "views": 6949,
+   "likes": 406,
+   "bookmarks": 95,
+   "views_checked_at": "2026-12-11T01:23:24.519Z",
+   "tools_reported": [
+    "HappyWan"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -8276,6 +8885,44 @@
    "resources": []
   },
   {
+   "id": "2131058088371179999",
+   "category": "illustration",
+   "title": {
+    "zh": "大脚怪追查阴谋论的动画短片",
+    "en": "Bigfoot hunting conspiracies, animated short"
+   },
+   "creator": {
+    "handle": "ethoma87",
+    "name": "Eric"
+   },
+   "original_post_url": "https://x.com/ethoma87/status/2131058088371179999",
+   "posted_at": "2026-12-10T16:06:56.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131057808044867584/img/zjEJdKG--Qetp9Ym.jpg"
+    }
+   ],
+   "views": 6353,
+   "likes": 157,
+   "bookmarks": 32,
+   "views_checked_at": "2026-12-11T16:27:02.665Z",
+   "tools_reported": [
+    "Higgsfield",
+    "Wan 2.7",
+    "Kling 4.0",
+    "Seed Audio 1.5",
+    "ElevenLabs Music v2.5",
+    "Mirelo"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2125194893853122823",
    "category": "gif",
    "title": {
@@ -8651,6 +9298,61 @@
    "resources": []
   },
   {
+   "id": "2131052806853611969",
+   "category": "edit",
+   "title": {
+    "zh": "四组照片与定制珐琅徽章上下对比图",
+    "en": "Four photos paired with matching enamel pins"
+   },
+   "creator": {
+    "handle": "Ziha_ai",
+    "name": "Ziha"
+   },
+   "original_post_url": "https://x.com/Ziha_ai/status/2131052806853611969",
+   "posted_at": "2026-12-10T15:45:56.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZMFAgYaAAA-kSG?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZMFOMCakAAxXWD?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZMFOO3bQAAY8XC?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZMFOMDaEAAG1md?format=jpg&name=small"
+    }
+   ],
+   "views": 5356,
+   "likes": 143,
+   "bookmarks": 90,
+   "views_checked_at": "2026-12-11T16:27:02.665Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Ziha_ai/status/2131052806853611969",
+    "length": 2397,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2131052806853611969"
+   },
+   "resources": []
+  },
+  {
    "id": "2129466819824202110",
    "category": "illustration",
    "title": {
@@ -8785,6 +9487,41 @@
     "length": 10636,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124201696830386391"
    },
+   "resources": []
+  },
+  {
+   "id": "2130809655219704239",
+   "category": "illustration",
+   "title": {
+    "zh": "3D 动画爱情短片：两名男子温柔相拥",
+    "en": "3D-animated romantic short film of two men embracing"
+   },
+   "creator": {
+    "handle": "littlepulse4",
+    "name": "Little Pulse"
+   },
+   "original_post_url": "https://x.com/littlepulse4/status/2130809655219704239",
+   "posted_at": "2026-12-09T23:39:44.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130809321281765376/img/maVyOpAK5XVJm7tS.jpg"
+    }
+   ],
+   "views": 5044,
+   "likes": 232,
+   "bookmarks": 46,
+   "views_checked_at": "2026-12-11T01:23:24.519Z",
+   "tools_reported": [
+    "Higgsfield",
+    "MAGI-2",
+    "ElevenLabs Music v2.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {

@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Images and GIFs made with **ChatGPT Images 2.6** (OpenAI, released 2026-11-04; GPT-Image-2.6 Flare / Sunburst in the API) by creators on X: **206** works, **96** with the prompt the creator shared. Updated daily (last update: 2026-12-10).
+Images and GIFs made with **ChatGPT Images 2.6** (OpenAI, released 2026-11-04; GPT-Image-2.6 Flare / Sunburst in the API) by creators on X: **224** works, **105** with the prompt the creator shared. Updated daily (last update: 2026-12-11).
 
 Browse with playable GIFs and one-click copy: **[jasonzhu.ai/en/prompts/chatgpt-images-2-6](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6)**
 
@@ -17,20 +17,20 @@ Browse with playable GIFs and one-click copy: **[jasonzhu.ai/en/prompts/chatgpt-
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130289560726946163"><img src="https://pbs.twimg.com/media/HZBPCa2bQAEVpDQ?format=jpg&name=small" width="200" alt="Yellow bikini portrait on a boat swim ladder"></a><br><sub>Yellow bikini portrait on a boat swim ladder</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130212662076424472"><img src="https://pbs.twimg.com/media/HZAJCkBaIAAQFRT?format=jpg&name=small" width="200" alt="Poolside portrait in black-and-white striped bikini"></a><br><sub>Poolside portrait in black-and-white striped bikini</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129563862693474520"><img src="https://pbs.twimg.com/media/HY2Lk6RbIAA9C8N?format=jpg&name=small" width="200" alt="High-angle outdoor selfie in pink bikini and sunglasses"></a><br><sub>High-angle outdoor selfie in pink bikini and sunglasses</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127394792141476137"><img src="https://pbs.twimg.com/media/HYYGNGNbQAADM0y?format=jpg&name=small" width="200" alt="Split-layout photo and minimalist print poster trio"></a><br><sub>Split-layout photo and minimalist print poster trio</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130486265703465150"><img src="https://pbs.twimg.com/media/HZEARYEaIAEb86D?format=jpg&name=small" width="200" alt="Street breakfast stall in Nano Banana 3 vs GPT Image 2.6"></a><br><sub>Street breakfast stall in Nano Banana 3 vs GPT Image 2.6</sub></td>
   </tr>
 </table>
 
 ## Categories
 
 - [GIFs & animation](cases/gif.md) (32)
-- [Portraits & photo](cases/portrait.md) (20)
-- [Illustration & anime](cases/illustration.md) (29)
+- [Portraits & photo](cases/portrait.md) (22)
+- [Illustration & anime](cases/illustration.md) (33)
 - [Product shots & ads](cases/product.md) (4)
 - [Posters, typography & design](cases/design.md) (44)
-- [Photo edits & reference images](cases/edit.md) (20)
+- [Photo edits & reference images](cases/edit.md) (21)
 - [Stickers & memes](cases/sticker.md) (6)
-- [Model comparisons](cases/comparison.md) (51)
+- [Model comparisons](cases/comparison.md) (62)
 
 ## What gets included
 

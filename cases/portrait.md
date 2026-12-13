@@ -1,6 +1,6 @@
 # Portraits & photo
 
-22 works, 17 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+23 works, 17 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -12,6 +12,7 @@
 | [Black one-piece fashion portrait in a studio](https://x.com/aisumeragi/status/2118188273134915596) | video | [@aisumeragi](https://x.com/aisumeragi) | — |
 | [Living room New Year scene, "Mom Is Off Duty" video](https://x.com/PriskaDr/status/2129451326665073092) | video | [@PriskaDr](https://x.com/PriskaDr) | — |
 | [Realistic female fashion portraits in urban settings](https://x.com/hx831126/status/2118375194507219052) | image | [@hx831126](https://x.com/hx831126) | — |
+| [Baby monkey and plush orangutan, cinematic short film](https://x.com/ar_portuga/status/2131559070179971165) | video | [@ar_portuga](https://x.com/ar_portuga) | — |
 | [Candid Wei-Jin hanfu portraits in an ancient water town](https://x.com/DeepBlueX0/status/2127585252004806717) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127585252004806717) |
 | [Vice City scenes: neon convertible, diner gator, race car](https://x.com/Just_sharon7/status/2124175776727658761) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124175776727658761) |
 | [Midnight masquerade fashion portrait with hard flash](https://x.com/iamdomprompt/status/2130935872350466549) | image | [@iamdomprompt](https://x.com/iamdomprompt) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130935872350466549) |

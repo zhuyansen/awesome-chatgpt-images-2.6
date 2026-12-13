@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-11T16:27:02.665Z",
- "updated_at": "2026-12-11T16:27:02.665Z",
+ "stats_checked_at": "2026-12-13T01:23:47.704Z",
+ "updated_at": "2026-12-13T01:23:47.704Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -3695,6 +3695,40 @@
    "tools_reported": [
     "Nano Banana 3",
     "Ideogram 4.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131559070179971165",
+   "category": "portrait",
+   "title": {
+    "zh": "小猕猴与毛绒猩猩相伴的写实风短片",
+    "en": "Baby monkey and plush orangutan, cinematic short film"
+   },
+   "creator": {
+    "handle": "ar_portuga",
+    "name": "André Rocha"
+   },
+   "original_post_url": "https://x.com/ar_portuga/status/2131559070179971165",
+   "posted_at": "2026-12-12T01:17:39.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131558044131573760/img/0psWWoXAihu-DHMA.jpg"
+    }
+   ],
+   "views": 25270,
+   "likes": 1188,
+   "bookmarks": 338,
+   "views_checked_at": "2026-12-13T01:23:47.704Z",
+   "tools_reported": [
+    "Higgsfield",
+    "HappyWan"
    ],
    "reference_assets": false,
    "prompt": null,

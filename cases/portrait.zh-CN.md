@@ -1,6 +1,6 @@
 # 人像摄影
 
-共 22 个作品，其中 17 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 23 个作品，其中 17 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -12,6 +12,7 @@
 | [黑色连体衣女性棚拍时尚人像](https://x.com/aisumeragi/status/2118188273134915596) | video | [@aisumeragi](https://x.com/aisumeragi) | — |
 | [“妈妈休假”新年客厅场景短片](https://x.com/PriskaDr/status/2129451326665073092) | video | [@PriskaDr](https://x.com/PriskaDr) | — |
 | [城市场景中的写实女性时尚肖像](https://x.com/hx831126/status/2118375194507219052) | image | [@hx831126](https://x.com/hx831126) | — |
+| [小猕猴与毛绒猩猩相伴的写实风短片](https://x.com/ar_portuga/status/2131559070179971165) | video | [@ar_portuga](https://x.com/ar_portuga) | — |
 | [古镇中的魏晋风露肩汉服旅拍人像](https://x.com/DeepBlueX0/status/2127585252004806717) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2127585252004806717) |
 | [罪恶都市街头系列：敞篷车、快餐店鳄鱼与赛车](https://x.com/Just_sharon7/status/2124175776727658761) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124175776727658761) |
 | [硬闪光灯下的午夜假面时尚人像](https://x.com/iamdomprompt/status/2130935872350466549) | image | [@iamdomprompt](https://x.com/iamdomprompt) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130935872350466549) |

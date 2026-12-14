@@ -1,6 +1,6 @@
 # Posters, typography & design
 
-44 works, 30 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+45 works, 31 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -22,6 +22,7 @@
 | [Four crescent paper-cutout beauty magazine covers](https://x.com/sipteaandcoffee/status/2124234296877809889) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124234296877809889) |
 | [Four landmark posters with oversized initials](https://x.com/Aiwithkami/status/2125476933056217417) | image | [@Aiwithkami](https://x.com/Aiwithkami) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2125476933056217417) |
 | [Glossy black bunny-girl costume reference sheet](https://x.com/1banana2546/status/2120320609531875716) | image | [@1banana2546](https://x.com/1banana2546) | — |
+| [Four split-panel photo and paper-cut diorama posters](https://x.com/Just_sharon7/status/2131602577074577627) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2131602577074577627) |
 | [Glass-object micro worlds, illustrated poster series](https://x.com/MrLarus/status/2119088172433109353) | image | [@MrLarus](https://x.com/MrLarus) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2119088172433109353) |
 | [Split-screen photo and geometric emblem poster series](https://x.com/Ziha_ai/status/2129816542179443076) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129816542179443076) |
 | [Multi-outfit costume reference board](https://x.com/1banana2546/status/2119627454767829342) | image | [@1banana2546](https://x.com/1banana2546) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2119627454767829342) |

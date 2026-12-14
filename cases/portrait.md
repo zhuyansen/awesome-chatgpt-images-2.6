@@ -1,6 +1,6 @@
 # Portraits & photo
 
-23 works, 17 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+24 works, 17 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -27,3 +27,4 @@
 | [Three-panel Y2K studio portrait collage of a woman](https://x.com/mehvishs25/status/2128496854652654044) | image | [@mehvishs25](https://x.com/mehvishs25) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128496854652654044) |
 | [Sunlit close-up portraits of a bride under a lace veil](https://x.com/sereinworld/status/2126705700353331674) | image | [@sereinworld](https://x.com/sereinworld) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126705700353331674) |
 | [Three-panel Y2K flash portrait collage in dim bedroom](https://x.com/john_my07/status/2129223165868167490) | image | [@john_my07](https://x.com/john_my07) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129223165868167490) |
+| [The Outbreak, apocalyptic city street short film](https://x.com/faveeexd/status/2131645536147308906) | video | [@faveeexd](https://x.com/faveeexd) | — |

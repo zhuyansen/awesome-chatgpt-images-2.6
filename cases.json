@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-13T01:23:47.704Z",
- "updated_at": "2026-12-13T01:23:47.704Z",
+ "stats_checked_at": "2026-12-14T01:25:29.186Z",
+ "updated_at": "2026-12-14T01:25:29.186Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -221,6 +221,57 @@
     "length": 49,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127505872947400930"
    },
+   "resources": []
+  },
+  {
+   "id": "2131728199205986533",
+   "category": "illustration",
+   "title": {
+    "zh": "四张浓烈日漫风《海贼王》船员角色特写",
+    "en": "Four One Piece crew portraits in vivid anime style"
+   },
+   "creator": {
+    "handle": "celsi_art",
+    "name": "Celsia~"
+   },
+   "original_post_url": "https://x.com/celsi_art/status/2131728199205986533",
+   "posted_at": "2026-12-12T12:29:42.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZVqAA7bcAA_lTR?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZVqABEasAAKyRF?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZVqChUb0AA_z9d?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1024,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZVqABbacAEPaFe?format=jpg&name=small"
+    }
+   ],
+   "views": 166535,
+   "likes": 395,
+   "bookmarks": 122,
+   "views_checked_at": "2026-12-14T01:25:29.186Z",
+   "tools_reported": [
+    "6.3 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -3885,6 +3936,63 @@
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131602577074577627",
+   "category": "design",
+   "title": {
+    "zh": "四张摄影与立体剪纸结合的复古风艺术海报",
+    "en": "Four split-panel photo and paper-cut diorama posters"
+   },
+   "creator": {
+    "handle": "Just_sharon7",
+    "name": "Sharon Riley"
+   },
+   "original_post_url": "https://x.com/Just_sharon7/status/2131602577074577627",
+   "posted_at": "2026-12-12T04:10:32.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZT5Ey1XYAEiFQy?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZT5Ey8XgAAjTMN?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZT5Ey7WYAECTak?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZT5IkbW8AA5OPi?format=jpg&name=small"
+    }
+   ],
+   "views": 24432,
+   "likes": 190,
+   "bookmarks": 15,
+   "views_checked_at": "2026-12-14T01:25:29.186Z",
+   "tools_reported": [
+    "TapNow"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/Just_sharon7/status/2131602625934041570",
+    "length": 1555,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2131602577074577627"
+   },
    "resources": []
   },
   {
@@ -9329,6 +9437,42 @@
     "length": 6192,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128117483643252890"
    },
+   "resources": []
+  },
+  {
+   "id": "2131645536147308906",
+   "category": "portrait",
+   "title": {
+    "zh": "《爆发》末日荒废城市街道灾难短片",
+    "en": "The Outbreak, apocalyptic city street short film"
+   },
+   "creator": {
+    "handle": "faveeexd",
+    "name": "fave.xd"
+   },
+   "original_post_url": "https://x.com/faveeexd/status/2131645536147308906",
+   "posted_at": "2026-12-12T07:01:14.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZUf3BMX0AA222V.jpg"
+    }
+   ],
+   "views": 5411,
+   "likes": 175,
+   "bookmarks": 30,
+   "views_checked_at": "2026-12-14T01:25:29.186Z",
+   "tools_reported": [
+    "Seedance 2.5",
+    "Seed Audio 1.5",
+    "ElevenLabs",
+    "Higgsfield"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {

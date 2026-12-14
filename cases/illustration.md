@@ -1,9 +1,10 @@
 # Illustration & anime
 
-33 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+34 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
+| [Four One Piece crew portraits in vivid anime style](https://x.com/celsi_art/status/2131728199205986533) | image | [@celsi_art](https://x.com/celsi_art) | — |
 | [Cozy language-learning farm game interface](https://x.com/alexcooldev/status/2118446768006541800) | video | [@alexcooldev](https://x.com/alexcooldev) | — |
 | [Oriental fantasy 3D posters of four anime heroines](https://x.com/DeepBlueX0/status/2129772558069506105) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129772558069506105) |
 | [Sakura vs. Karin yakuza anime ending animation](https://x.com/SFYakuzaWars/status/2128495530393149689) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |

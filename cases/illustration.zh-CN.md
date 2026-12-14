@@ -1,9 +1,10 @@
 # 插画动漫
 
-共 33 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 34 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
+| [四张浓烈日漫风《海贼王》船员角色特写](https://x.com/celsi_art/status/2131728199205986533) | image | [@celsi_art](https://x.com/celsi_art) | — |
 | [温馨语言学习农场游戏界面](https://x.com/alexcooldev/status/2118446768006541800) | video | [@alexcooldev](https://x.com/alexcooldev) | — |
 | [东方玄幻风四位动漫游戏女角 3D 海报](https://x.com/DeepBlueX0/status/2129772558069506105) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129772558069506105) |
 | [樱与卡琳极道风结局动画](https://x.com/SFYakuzaWars/status/2128495530393149689) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |

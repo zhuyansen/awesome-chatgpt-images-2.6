@@ -1,6 +1,6 @@
 # 海报排版
 
-共 44 个作品，其中 30 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 45 个作品，其中 31 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -22,6 +22,7 @@
 | [四款弧形镂空纸艺美妆杂志封面设计](https://x.com/sipteaandcoffee/status/2124234296877809889) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124234296877809889) |
 | [超大首字母融合世界地标的四联建筑海报](https://x.com/Aiwithkami/status/2125476933056217417) | image | [@Aiwithkami](https://x.com/Aiwithkami) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2125476933056217417) |
 | [亮黑色兔女郎服装设定图](https://x.com/1banana2546/status/2120320609531875716) | image | [@1banana2546](https://x.com/1banana2546) | — |
+| [四张摄影与立体剪纸结合的复古风艺术海报](https://x.com/Just_sharon7/status/2131602577074577627) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2131602577074577627) |
 | [玻璃物件里的微型世界插画海报系列](https://x.com/MrLarus/status/2119088172433109353) | image | [@MrLarus](https://x.com/MrLarus) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2119088172433109353) |
 | [摄影与几何徽章上下分屏海报系列](https://x.com/Ziha_ai/status/2129816542179443076) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129816542179443076) |
 | [多套服装造型参考板](https://x.com/1banana2546/status/2119627454767829342) | image | [@1banana2546](https://x.com/1banana2546) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2119627454767829342) |

@@ -2,22 +2,22 @@
 
 [English](README.md) | 简体中文
 
-X 上用 **ChatGPT Images 2.6**（OpenAI 2026-11-04 发布，API 名 GPT-Image-2.6 Flare / Sunburst）做的图片和 GIF 作品，**228** 个，其中 **106** 个附作者公开的提示词。每天自动更新（最近一次：2026-12-14）。
+X 上用 **ChatGPT Images 2.6**（OpenAI 2026-11-04 发布，API 名 GPT-Image-2.6 Flare / Sunburst）做的图片和 GIF 作品，**235** 个，其中 **108** 个附作者公开的提示词。每天自动更新（最近一次：2026-12-15）。
 
 在线浏览（GIF 可直接播放、提示词一键复制）：**[jasonzhu.ai/zh/prompts/chatgpt-images-2-6](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6)**
 
 <table>
   <tr>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2132040258556694547"><img src="https://pbs.twimg.com/media/HZaGCwRbUAA2Q_4?format=jpg&name=small" width="200" alt="仰拍女子与跃起猫咪的闪光灯自拍多模型对比"></a><br><sub>仰拍女子与跃起猫咪的闪光灯自拍多模型对比</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130381504899666001"><img src="https://pbs.twimg.com/media/HZCfOxvaQAA-LwS?format=jpg&name=small" width="200" alt="四组科幻奇观场景对比：Nano Banana 3 与 GPT-Image 2.6"></a><br><sub>四组科幻奇观场景对比：Nano Banana 3 与 GPT-Image 2.6</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2127505872947400930"><img src="https://pbs.twimg.com/media/HYZqkz-XAAACN9V?format=jpg&name=small" width="200" alt="对半切开汉堡特写：GPT Image 2 与 2.6 对比"></a><br><sub>对半切开汉堡特写：GPT Image 2 与 2.6 对比</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129546275297132827"><img src="https://pbs.twimg.com/media/HY2oxl5bcAEJZqn?format=jpg&name=small" width="200" alt="四张透明玻璃雕塑主题艺术海报"></a><br><sub>四张透明玻璃雕塑主题艺术海报</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2120189335194706023"><img src="https://pbs.twimg.com/media/HWxs9f0WoAACu7U?format=jpg&name=small" width="200" alt="电梯镜自拍：GPT Image 2.6 与 Seedream 5.5 对比"></a><br><sub>电梯镜自拍：GPT Image 2.6 与 Seedream 5.5 对比</sub></td>
   </tr>
   <tr>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2120189335194706023"><img src="https://pbs.twimg.com/media/HWxs9f0WoAACu7U?format=jpg&name=small" width="200" alt="电梯镜自拍：GPT Image 2.6 与 Seedream 5.5 对比"></a><br><sub>电梯镜自拍：GPT Image 2.6 与 Seedream 5.5 对比</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130289560726946163"><img src="https://pbs.twimg.com/media/HZBPCa2bQAEVpDQ?format=jpg&name=small" width="200" alt="游艇扶梯上的黄色比基尼女子人像"></a><br><sub>游艇扶梯上的黄色比基尼女子人像</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130212662076424472"><img src="https://pbs.twimg.com/media/HZAJCkBaIAAQFRT?format=jpg&name=small" width="200" alt="泳池边黑白条纹比基尼女子人像"></a><br><sub>泳池边黑白条纹比基尼女子人像</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129563862693474520"><img src="https://pbs.twimg.com/media/HY2Lk6RbIAA9C8N?format=jpg&name=small" width="200" alt="戴墨镜穿粉色比基尼的户外高角度自拍"></a><br><sub>戴墨镜穿粉色比基尼的户外高角度自拍</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130486265703465150"><img src="https://pbs.twimg.com/media/HZEARYEaIAEb86D?format=jpg&name=small" width="200" alt="Nano Banana 3 与 GPT Image 2.6 的街头早点摊对比"></a><br><sub>Nano Banana 3 与 GPT Image 2.6 的街头早点摊对比</sub></td>
   </tr>
 </table>
 
@@ -25,12 +25,12 @@ X 上用 **ChatGPT Images 2.6**（OpenAI 2026-11-04 发布，API 名 GPT-Image-2
 
 - [GIF 动图](cases/gif.zh-CN.md)（32）
 - [人像摄影](cases/portrait.zh-CN.md)（24）
-- [插画动漫](cases/illustration.zh-CN.md)（34）
+- [插画动漫](cases/illustration.zh-CN.md)（38）
 - [产品广告](cases/product.zh-CN.md)（4）
 - [海报排版](cases/design.zh-CN.md)（45）
 - [改图与参考图](cases/edit.zh-CN.md)（21）
 - [表情包贴纸](cases/sticker.zh-CN.md)（6）
-- [模型对比](cases/comparison.zh-CN.md)（62）
+- [模型对比](cases/comparison.zh-CN.md)（65）
 
 ## 收录标准
 

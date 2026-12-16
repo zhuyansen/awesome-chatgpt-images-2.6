@@ -1,11 +1,12 @@
 # Model comparisons
 
-62 works, 20 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+65 works, 22 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
 | [Skincare salon landing pages: ChatGPT vs Gemini](https://x.com/hinakira_ai/status/2118213172943577144) | image | [@hinakira_ai](https://x.com/hinakira_ai) | — |
 | [Restaurant portrait: Nano Banana 3 vs GPT-Image 2.6](https://x.com/maxxmalist/status/2130352597064466925) | image | [@maxxmalist](https://x.com/maxxmalist) | — |
+| [Flash selfie with leaping cat across image models](https://x.com/VibeEverything/status/2132040258556694547) | image | [@VibeEverything](https://x.com/VibeEverything) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2132040258556694547) |
 | [Steak dinner portrait: Nano Banana 3 vs GPT-Image 2.6](https://x.com/sab8a/status/2130400786631066040) | image | [@sab8a](https://x.com/sab8a) | — |
 | [Four sci-fi scenes: Nano Banana 3 vs GPT-Image 2.6](https://x.com/ZondarkAI/status/2130381504899666001) | image | [@ZondarkAI](https://x.com/ZondarkAI) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130381504899666001) |
 | [Halved cheeseburger close-up: GPT Image 2 vs 2.6](https://x.com/Angaisb_/status/2127505872947400930) | image | [@Angaisb_](https://x.com/Angaisb_) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127505872947400930) |
@@ -15,6 +16,7 @@
 | [Skincare cream ad, GPT-Image-2.6 vs Nano Banana 3](https://x.com/bidyut_io/status/2130345489187184975) | image | [@bidyut_io](https://x.com/bidyut_io) | — |
 | [Hong Kong night selfies across four image models](https://x.com/VibeEverything/status/2120470049672826952) | image | [@VibeEverything](https://x.com/VibeEverything) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2120470049672826952) |
 | [Five-model comparison of 15 edits to one portrait](https://x.com/VORTEX_Promos/status/2119928374235701452) | video | [@VORTEX_Promos](https://x.com/VORTEX_Promos) | — |
+| [Interior design tasks: GPT Image 2.6 vs. Nano Banana 3](https://x.com/AriaWestcott/status/2132525711328223244) | image | [@AriaWestcott](https://x.com/AriaWestcott) | — |
 | [Potato in beaker: Nano Banana 3 vs GPT Image 2.6](https://x.com/argofowl/status/2130490543255998889) | image | [@argofowl](https://x.com/argofowl) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130490543255998889) |
 | [Autumn temple portrait: Nano Banana 3 vs GPT-image 2.6](https://x.com/masahirochaen/status/2130494258587328866) | image | [@masahirochaen](https://x.com/masahirochaen) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130494258587328866) |
 | [Snowboarder portrait: Nano Banana 3 vs GPT-Image-2.6](https://x.com/gingerpreneur1/status/2130400129177788587) | image | [@gingerpreneur1](https://x.com/gingerpreneur1) | — |
@@ -48,6 +50,7 @@
 | [3D animation comparison: GPT Image 2.6 vs. Nano Banana 3](https://x.com/maxxmalist/status/2131061166743093650) | video | [@maxxmalist](https://x.com/maxxmalist) | — |
 | [Manga page colorization: GPT Image 2.6 vs Nano Banana 3](https://x.com/amjustadam/status/2130352934609437093) | image | [@amjustadam](https://x.com/amjustadam) | — |
 | [Playful closet selfies across four image models](https://x.com/simonecanciello/status/2120567673482543108) | image | [@simonecanciello](https://x.com/simonecanciello) | — |
+| [Man holding puppy flash portrait across four models](https://x.com/Satori_btc/status/2132432422084243486) | image | [@Satori_btc](https://x.com/Satori_btc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2132432422084243486) |
 | [Minecraft voxel terrain: Nano Banana 3 vs GPT Image 2.6](https://x.com/Angaisb_/status/2130343259314504170) | image | [@Angaisb_](https://x.com/Angaisb_) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130343259314504170) |
 | [Japanese serum LP ad: GPT-Image-2.6 vs NanoBanana3](https://x.com/tas_buppan/status/2130676710354059674) | image | [@tas_buppan](https://x.com/tas_buppan) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130676710354059674) |
 | [Diving kingfisher: Nano Banana 3 vs GPT Image 2.6](https://x.com/Bhavani_00007/status/2130347222781091920) | image | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130347222781091920) |

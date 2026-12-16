@@ -1,11 +1,12 @@
 # 模型对比
 
-共 62 个作品，其中 20 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 65 个作品，其中 22 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
 | [护肤沙龙网页：ChatGPT 与 Gemini 对比](https://x.com/hinakira_ai/status/2118213172943577144) | image | [@hinakira_ai](https://x.com/hinakira_ai) | — |
 | [高档餐厅女性人像对比：Nano Banana 3 与 GPT-Image 2.6](https://x.com/maxxmalist/status/2130352597064466925) | image | [@maxxmalist](https://x.com/maxxmalist) | — |
+| [仰拍女子与跃起猫咪的闪光灯自拍多模型对比](https://x.com/VibeEverything/status/2132040258556694547) | image | [@VibeEverything](https://x.com/VibeEverything) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2132040258556694547) |
 | [西餐厅牛排晚餐人像对比：Nano Banana 3 与 GPT-Image 2.6](https://x.com/sab8a/status/2130400786631066040) | image | [@sab8a](https://x.com/sab8a) | — |
 | [四组科幻奇观场景对比：Nano Banana 3 与 GPT-Image 2.6](https://x.com/ZondarkAI/status/2130381504899666001) | image | [@ZondarkAI](https://x.com/ZondarkAI) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130381504899666001) |
 | [对半切开汉堡特写：GPT Image 2 与 2.6 对比](https://x.com/Angaisb_/status/2127505872947400930) | image | [@Angaisb_](https://x.com/Angaisb_) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2127505872947400930) |
@@ -15,6 +16,7 @@
 | [护肤面霜广告：GPT-Image-2.6 与 Nano Banana 3 对比](https://x.com/bidyut_io/status/2130345489187184975) | image | [@bidyut_io](https://x.com/bidyut_io) | — |
 | [四种图像模型生成的香港夜景自拍](https://x.com/VibeEverything/status/2120470049672826952) | image | [@VibeEverything](https://x.com/VibeEverything) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2120470049672826952) |
 | [五种模型对同一人像进行 15 次编辑的对比](https://x.com/VORTEX_Promos/status/2119928374235701452) | video | [@VORTEX_Promos](https://x.com/VORTEX_Promos) | — |
+| [室内设计三项任务：GPT Image 2.6 与 Nano Banana 3 对比](https://x.com/AriaWestcott/status/2132525711328223244) | image | [@AriaWestcott](https://x.com/AriaWestcott) | — |
 | [Nano Banana 3 与 GPT Image 2.6 的烧杯土豆对比](https://x.com/argofowl/status/2130490543255998889) | image | [@argofowl](https://x.com/argofowl) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130490543255998889) |
 | [Nano Banana 3 与 GPT-image 2.6 的秋日古寺人像对比](https://x.com/masahirochaen/status/2130494258587328866) | image | [@masahirochaen](https://x.com/masahirochaen) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130494258587328866) |
 | [雪地滑雪少女肖像：Nano Banana 3 对比 GPT-Image-2.6](https://x.com/gingerpreneur1/status/2130400129177788587) | image | [@gingerpreneur1](https://x.com/gingerpreneur1) | — |
@@ -48,6 +50,7 @@
 | [GPT Image 2.6 与 Nano Banana 3 的 3D 动画细节对比](https://x.com/maxxmalist/status/2131061166743093650) | video | [@maxxmalist](https://x.com/maxxmalist) | — |
 | [GPT Image 2.6 与 Nano Banana 3 的漫画上色对比](https://x.com/amjustadam/status/2130352934609437093) | image | [@amjustadam](https://x.com/amjustadam) | — |
 | [四种图像模型生成的衣帽间趣味自拍](https://x.com/simonecanciello/status/2120567673482543108) | image | [@simonecanciello](https://x.com/simonecanciello) | — |
+| [四款模型下的男子抱小狗闪光灯人像对比](https://x.com/Satori_btc/status/2132432422084243486) | image | [@Satori_btc](https://x.com/Satori_btc) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2132432422084243486) |
 | [Minecraft 方块地形：Nano Banana 3 与 GPT Image 2.6 对比](https://x.com/Angaisb_/status/2130343259314504170) | image | [@Angaisb_](https://x.com/Angaisb_) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130343259314504170) |
 | [日式精华液电商详情页：GPT-Image-2.6 与 NanoBanana3 对比](https://x.com/tas_buppan/status/2130676710354059674) | image | [@tas_buppan](https://x.com/tas_buppan) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130676710354059674) |
 | [翠鸟俯冲点水：Nano Banana 3 与 GPT Image 2.6 对比](https://x.com/Bhavani_00007/status/2130347222781091920) | image | [@Bhavani_00007](https://x.com/Bhavani_00007) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130347222781091920) |

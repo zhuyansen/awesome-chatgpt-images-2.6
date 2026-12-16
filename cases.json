@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-14T01:25:29.186Z",
- "updated_at": "2026-12-14T01:25:29.186Z",
+ "stats_checked_at": "2026-12-15T20:22:35.437Z",
+ "updated_at": "2026-12-15T20:22:35.437Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -79,6 +79,67 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2132040258556694547",
+   "category": "comparison",
+   "title": {
+    "zh": "仰拍女子与跃起猫咪的闪光灯自拍多模型对比",
+    "en": "Flash selfie with leaping cat across image models"
+   },
+   "creator": {
+    "handle": "VibeEverything",
+    "name": "LOOPY"
+   },
+   "original_post_url": "https://x.com/VibeEverything/status/2132040258556694547",
+   "posted_at": "2026-12-13T09:09:43.000Z",
+   "language": "ko",
+   "media": [
+    {
+     "type": "photo",
+     "width": 2304,
+     "height": 4096,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZaGCwRbUAA2Q_4?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1152,
+     "height": 2048,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZaGDIrbMAAYUH7?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1536,
+     "height": 2720,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZaGFF-bsAENXog?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1536,
+     "height": 2720,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZaGIOLbsAADyOU?format=jpg&name=small"
+    }
+   ],
+   "views": 450877,
+   "likes": 1827,
+   "bookmarks": 2348,
+   "views_checked_at": "2026-12-15T01:19:50.829Z",
+   "tools_reported": [
+    "Nano Banana 3",
+    "Seedream 5.0 Pro",
+    "Kling Image 4.0",
+    "Minimax H3 Image",
+    "Ideogram 4.6"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/VibeEverything/status/2132040262440669380",
+    "length": 3225,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2132040258556694547"
+   },
    "resources": []
   },
   {
@@ -552,6 +613,43 @@
    "resources": []
   },
   {
+   "id": "2132032608813093243",
+   "category": "illustration",
+   "title": {
+    "zh": "雨中码头街道的 3D 第一人称游戏视频",
+    "en": "Rainy harbor street in 3D first-person game video"
+   },
+   "creator": {
+    "handle": "chongdashu",
+    "name": "Chong-U"
+   },
+   "original_post_url": "https://x.com/chongdashu/status/2132032608813093243",
+   "posted_at": "2026-12-13T08:39:19.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132031781138567168/img/nkLwjyo53uAIiN2q.jpg"
+    }
+   ],
+   "views": 117685,
+   "likes": 1237,
+   "bookmarks": 176,
+   "views_checked_at": "2026-12-15T01:19:50.829Z",
+   "tools_reported": [
+    "GPT 6.3 Astra",
+    "Unreal Engine 5.9",
+    "Meshy 7.5",
+    "Blender",
+    "ElevenLabs"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2129563862693474520",
    "category": "portrait",
    "title": {
@@ -872,6 +970,40 @@
     "Nano Banana 2.1"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2132525711328223244",
+   "category": "comparison",
+   "title": {
+    "zh": "室内设计三项任务：GPT Image 2.6 与 Nano Banana 3 对比",
+    "en": "Interior design tasks: GPT Image 2.6 vs. Nano Banana 3"
+   },
+   "creator": {
+    "handle": "AriaWestcott",
+    "name": "Aria Westcott"
+   },
+   "original_post_url": "https://x.com/AriaWestcott/status/2132525711328223244",
+   "posted_at": "2026-12-14T17:18:44.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1280,
+     "height": 3409,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZhA0yXWEAECXgp?format=jpg&name=small"
+    }
+   ],
+   "views": 85882,
+   "likes": 311,
+   "bookmarks": 62,
+   "views_checked_at": "2026-12-15T20:22:35.437Z",
+   "tools_reported": [
+    "Nano Banana 3",
+    "CapCut"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -4300,6 +4432,66 @@
    "resources": []
   },
   {
+   "id": "2132432422084243486",
+   "category": "comparison",
+   "title": {
+    "zh": "四款模型下的男子抱小狗闪光灯人像对比",
+    "en": "Man holding puppy flash portrait across four models"
+   },
+   "creator": {
+    "handle": "Satori_btc",
+    "name": "Satori 🎴 💀"
+   },
+   "original_post_url": "https://x.com/Satori_btc/status/2132432422084243486",
+   "posted_at": "2026-12-14T11:08:02.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1402,
+     "height": 1122,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZfry28asAARXqD?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1752,
+     "height": 2336,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZfrzcTaQAAuZxQ?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1288,
+     "height": 1408,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZfrz9paEAAEc7K?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 612,
+     "height": 846,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZfr0gHaYAAvO4r?format=png&name=small"
+    }
+   ],
+   "views": 22729,
+   "likes": 109,
+   "bookmarks": 7,
+   "views_checked_at": "2026-12-15T20:22:35.437Z",
+   "tools_reported": [
+    "Nano Banana 3",
+    "Seedream 5.5",
+    "Kling Image 4.0",
+    "Grok Imagine"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/Satori_btc/status/2132432510147498283",
+    "length": 2843,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2132432422084243486"
+   },
+   "resources": []
+  },
+  {
    "id": "2127585252004806717",
    "category": "portrait",
    "title": {
@@ -4903,6 +5095,41 @@
     "length": 23,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2119627454767829342"
    },
+   "resources": []
+  },
+  {
+   "id": "2131960793017053630",
+   "category": "illustration",
+   "title": {
+    "zh": "科幻短片《AFTER US》：沙漠精灵手捧发光嫩芽",
+    "en": "Desert elf with glowing sprout in AFTER US short video"
+   },
+   "creator": {
+    "handle": "DRPC777",
+    "name": "Dr. PC7 🥷🏽"
+   },
+   "original_post_url": "https://x.com/DRPC777/status/2131960793017053630",
+   "posted_at": "2026-12-13T03:53:57.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2048,
+     "height": 1151,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZY-sRJWcAA3Z51.jpg"
+    }
+   ],
+   "views": 19170,
+   "likes": 404,
+   "bookmarks": 15,
+   "views_checked_at": "2026-12-15T01:19:50.829Z",
+   "tools_reported": [
+    "Cinema Studio 4.0",
+    "ElevenLabs",
+    "Higgsfield"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -7313,6 +7540,44 @@
    "resources": []
   },
   {
+   "id": "2131998661089579110",
+   "category": "illustration",
+   "title": {
+    "zh": "未来飞行汽车飞越海上大坝动画短片",
+    "en": "Flying car over futuristic ocean dam, short animation"
+   },
+   "creator": {
+    "handle": "on3boi_1",
+    "name": "joseph"
+   },
+   "original_post_url": "https://x.com/on3boi_1/status/2131998661089579110",
+   "posted_at": "2026-12-13T06:24:26.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131997778683310080/img/JH8wb9Nrvrx4QIcd.jpg"
+    }
+   ],
+   "views": 10485,
+   "likes": 252,
+   "bookmarks": 20,
+   "views_checked_at": "2026-12-15T01:19:50.829Z",
+   "tools_reported": [
+    "Higgsfield",
+    "Seedance 2.5",
+    "Nano Banana Pro",
+    "Nano Banana 2.1",
+    "Seed Audio 1.5",
+    "Magenta RealTime 2 Small"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118543259257712714",
    "category": "portrait",
    "title": {
@@ -9261,6 +9526,41 @@
     "length": 624,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130295686243713476"
    },
+   "resources": []
+  },
+  {
+   "id": "2132034367551926688",
+   "category": "illustration",
+   "title": {
+    "zh": "机械手指轻触迸出碎屑的 3D 动画",
+    "en": "Robotic fingers touching with debris, 3D animation"
+   },
+   "creator": {
+    "handle": "AdegbemboB",
+    "name": "sweet_coder"
+   },
+   "original_post_url": "https://x.com/AdegbemboB/status/2132034367551926688",
+   "posted_at": "2026-12-13T08:46:19.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132033806886473728/img/opNvfYD20RrS5r8l.jpg"
+    }
+   ],
+   "views": 5703,
+   "likes": 261,
+   "bookmarks": 13,
+   "views_checked_at": "2026-12-15T01:19:50.829Z",
+   "tools_reported": [
+    "Higgsfield",
+    "Seedance 2.5",
+    "ElevenLabs Music"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {

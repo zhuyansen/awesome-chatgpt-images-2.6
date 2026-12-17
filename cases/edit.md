@@ -1,6 +1,6 @@
 # Photo edits & reference images
 
-21 works, 17 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+22 works, 18 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -15,6 +15,7 @@
 | [Split-screen posters pairing photos with 3D block dioramas](https://x.com/sipteaandcoffee/status/2127748910110404659) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127748910110404659) |
 | [Photo and retro flat-illustration diptych poster series](https://x.com/Just_sharon7/status/2125896985832288732) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2125896985832288732) |
 | [Four cute characters mirrored as fluffy sky clouds](https://x.com/Just_sharon7/status/2124744066021925290) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124744066021925290) |
+| [Three vintage photo-and-sketch memory posters](https://x.com/Just_sharon7/status/2132889308520657049) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2132889308520657049) |
 | [Minimalist watercolor fashion sketches, set of three](https://x.com/Maercihh/status/2124501062627598678) | image | [@Maercihh](https://x.com/Maercihh) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124501062627598678) |
 | [Animated watercolor flipbook of Tokyo scenes](https://x.com/ann_nnng/status/2118332327902470228) | video | [@ann_nnng](https://x.com/ann_nnng) | — |
 | [Four GTA VI-style character loading screens](https://x.com/Goodmanprotocol/status/2123104862523306337) | image | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2123104862523306337) |

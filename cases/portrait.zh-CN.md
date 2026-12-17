@@ -1,6 +1,6 @@
 # 人像摄影
 
-共 24 个作品，其中 17 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 25 个作品，其中 18 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -28,3 +28,4 @@
 | [阳光穿透蕾丝头纱的新娘特写人像](https://x.com/sereinworld/status/2126705700353331674) | image | [@sereinworld](https://x.com/sereinworld) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2126705700353331674) |
 | [暗调卧室 Y2K 闪光灯三连拍人像拼贴](https://x.com/john_my07/status/2129223165868167490) | image | [@john_my07](https://x.com/john_my07) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129223165868167490) |
 | [《爆发》末日荒废城市街道灾难短片](https://x.com/faveeexd/status/2131645536147308906) | video | [@faveeexd](https://x.com/faveeexd) | — |
+| [暖光客厅里戴棒球帽穿镂空针织衫的女性人像](https://x.com/johnAGI168/status/2132807176695509460) | image | [@johnAGI168](https://x.com/johnAGI168) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2132807176695509460) |

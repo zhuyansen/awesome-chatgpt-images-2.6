@@ -1,6 +1,6 @@
 # 改图与参考图
 
-共 21 个作品，其中 17 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 22 个作品，其中 18 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -15,6 +15,7 @@
 | [实景摄影与 3D 积木微缩对照海报](https://x.com/sipteaandcoffee/status/2127748910110404659) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2127748910110404659) |
 | [摄影与复古平涂插画双联海报系列](https://x.com/Just_sharon7/status/2125896985832288732) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2125896985832288732) |
 | [四组萌趣卡通形象与天空云朵上下对照](https://x.com/Just_sharon7/status/2124744066021925290) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124744066021925290) |
+| [三张复古照片与手绘结合的记忆海报](https://x.com/Just_sharon7/status/2132889308520657049) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2132889308520657049) |
 | [极简水彩手绘日常人物插画三张](https://x.com/Maercihh/status/2124501062627598678) | image | [@Maercihh](https://x.com/Maercihh) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124501062627598678) |
 | [东京街景水彩翻页动画](https://x.com/ann_nnng/status/2118332327902470228) | video | [@ann_nnng](https://x.com/ann_nnng) | — |
 | [四幅 GTA VI 风格角色加载画面](https://x.com/Goodmanprotocol/status/2123104862523306337) | image | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2123104862523306337) |

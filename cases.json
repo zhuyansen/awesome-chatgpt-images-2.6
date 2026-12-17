@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-15T20:22:35.437Z",
- "updated_at": "2026-12-15T20:22:35.437Z",
+ "stats_checked_at": "2026-12-17T01:19:08.007Z",
+ "updated_at": "2026-12-17T01:19:08.007Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -5809,6 +5809,57 @@
    "resources": []
   },
   {
+   "id": "2132889308520657049",
+   "category": "edit",
+   "title": {
+    "zh": "三张复古照片与手绘结合的记忆海报",
+    "en": "Three vintage photo-and-sketch memory posters"
+   },
+   "creator": {
+    "handle": "Just_sharon7",
+    "name": "Sharon Riley"
+   },
+   "original_post_url": "https://x.com/Just_sharon7/status/2132889308520657049",
+   "posted_at": "2026-12-15T17:23:32.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZmLBFOa8AAAkpP?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZmLHNRbsAA2_Pw?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 880,
+     "height": 1168,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZmLHNsb0AEe8IY?format=jpg&name=small"
+    }
+   ],
+   "views": 16677,
+   "likes": 330,
+   "bookmarks": 7,
+   "views_checked_at": "2026-12-17T01:19:08.007Z",
+   "tools_reported": [
+    "TapNow"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/Just_sharon7/status/2132889354066678167",
+    "length": 2981,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2132889308520657049"
+   },
+   "resources": []
+  },
+  {
    "id": "2123073957800898969",
    "category": "gif",
    "title": {
@@ -9964,6 +10015,43 @@
     "source_url": "https://x.com/Just_sharon7/status/2124201696830386391",
     "length": 10636,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124201696830386391"
+   },
+   "resources": []
+  },
+  {
+   "id": "2132807176695509460",
+   "category": "portrait",
+   "title": {
+    "zh": "暖光客厅里戴棒球帽穿镂空针织衫的女性人像",
+    "en": "Candid living room portrait in sheer knit top and cap"
+   },
+   "creator": {
+    "handle": "johnAGI168",
+    "name": "John"
+   },
+   "original_post_url": "https://x.com/johnAGI168/status/2132807176695509460",
+   "posted_at": "2026-12-15T11:57:11.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZlA0BBWoAEw0Ty?format=jpg&name=small"
+    }
+   ],
+   "views": 5074,
+   "likes": 122,
+   "bookmarks": 88,
+   "views_checked_at": "2026-12-17T01:19:08.007Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/johnAGI168/status/2132807176695509460",
+    "length": 3923,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2132807176695509460"
    },
    "resources": []
   },

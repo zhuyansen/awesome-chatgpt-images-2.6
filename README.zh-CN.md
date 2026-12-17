@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-X 上用 **ChatGPT Images 2.6**（OpenAI 2026-11-04 发布，API 名 GPT-Image-2.6 Flare / Sunburst）做的图片和 GIF 作品，**235** 个，其中 **108** 个附作者公开的提示词。每天自动更新（最近一次：2026-12-15）。
+X 上用 **ChatGPT Images 2.6**（OpenAI 2026-11-04 发布，API 名 GPT-Image-2.6 Flare / Sunburst）做的图片和 GIF 作品，**237** 个，其中 **110** 个附作者公开的提示词。每天自动更新（最近一次：2026-12-17）。
 
 在线浏览（GIF 可直接播放、提示词一键复制）：**[jasonzhu.ai/zh/prompts/chatgpt-images-2-6](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6)**
 
@@ -24,11 +24,11 @@ X 上用 **ChatGPT Images 2.6**（OpenAI 2026-11-04 发布，API 名 GPT-Image-2
 ## 分类
 
 - [GIF 动图](cases/gif.zh-CN.md)（32）
-- [人像摄影](cases/portrait.zh-CN.md)（24）
+- [人像摄影](cases/portrait.zh-CN.md)（25）
 - [插画动漫](cases/illustration.zh-CN.md)（38）
 - [产品广告](cases/product.zh-CN.md)（4）
 - [海报排版](cases/design.zh-CN.md)（45）
-- [改图与参考图](cases/edit.zh-CN.md)（21）
+- [改图与参考图](cases/edit.zh-CN.md)（22）
 - [表情包贴纸](cases/sticker.zh-CN.md)（6）
 - [模型对比](cases/comparison.zh-CN.md)（65）
 

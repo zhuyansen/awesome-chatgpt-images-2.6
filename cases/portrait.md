@@ -1,9 +1,10 @@
 # Portraits & photo
 
-25 works, 18 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+26 works, 18 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
+| [Boy writing at kitchen counter, short film](https://x.com/Wytsekoetse/status/2133273146861953312) | video | [@Wytsekoetse](https://x.com/Wytsekoetse) | — |
 | [High-angle outdoor selfie in pink bikini and sunglasses](https://x.com/filipugc/status/2129563862693474520) | image | [@filipugc](https://x.com/filipugc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129563862693474520) |
 | [Beachside cosplayers in swimwear using chaotic powers](https://x.com/DeepBlueX0/status/2130130226726547661) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130130226726547661) |
 | [Tropical resort selfie in striped bikini under palms](https://x.com/filipugc/status/2129855856632291786) | image | [@filipugc](https://x.com/filipugc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129855856632291786) |

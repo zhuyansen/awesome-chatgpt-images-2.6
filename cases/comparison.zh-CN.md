@@ -1,6 +1,6 @@
 # 模型对比
 
-共 65 个作品，其中 22 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 66 个作品，其中 23 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -24,6 +24,7 @@
 | [《我的世界》游戏画面：Nano Banana 3 对比 GPT-Image-2.6](https://x.com/Angaisb_/status/2130342931278291325) | image | [@Angaisb_](https://x.com/Angaisb_) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130342931278291325) |
 | [Nano Banana 3 与 GPT Image 2.6 桌面场景 40 次连续编辑对比视频](https://x.com/argofowl/status/2130862567299911832) | video | [@argofowl](https://x.com/argofowl) | — |
 | [铁道旁奔跑学生群像：Kling 4.0 与 GPT 2.6 对比](https://x.com/iamfakhrealam/status/2124518666939334736) | image | [@iamfakhrealam](https://x.com/iamfakhrealam) | — |
+| [七款图像模型的角色设定图对比](https://x.com/VibeEverything/status/2133179304234398081) | image | [@VibeEverything](https://x.com/VibeEverything) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2133179304234398081) |
 | [三款图像模型对比：土耳其老茶师倒茶特写](https://x.com/ozansihay/status/2130335900798222386) | image | [@ozansihay](https://x.com/ozansihay) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130335900798222386) |
 | [GPT 2.6 与 Nano Banana 3 连续十次人像编辑对比](https://x.com/mark_k/status/2130586604322402698) | video | [@mark_k](https://x.com/mark_k) | — |
 | [Nano Banana 3 与 GPT Image 2.6 网格像素香蕉对比](https://x.com/Angaisb_/status/2130334067002372222) | image | [@Angaisb_](https://x.com/Angaisb_) | — |

@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-17T01:19:08.007Z",
- "updated_at": "2026-12-17T01:19:08.007Z",
+ "stats_checked_at": "2026-12-18T01:19:56.887Z",
+ "updated_at": "2026-12-18T01:19:56.887Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -330,6 +330,46 @@
    "views_checked_at": "2026-12-14T01:25:29.186Z",
    "tools_reported": [
     "6.3 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133273146861953312",
+   "category": "portrait",
+   "title": {
+    "zh": "男孩在厨房写作业，短片画面",
+    "en": "Boy writing at kitchen counter, short film"
+   },
+   "creator": {
+    "handle": "Wytsekoetse",
+    "name": "Wytse Koetse 🎬"
+   },
+   "original_post_url": "https://x.com/Wytsekoetse/status/2133273146861953312",
+   "posted_at": "2026-12-16T18:48:47.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 1646,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133271629446647808/img/cwXFeR0b_42RvoBj.jpg"
+    }
+   ],
+   "views": 159819,
+   "likes": 1332,
+   "bookmarks": 1001,
+   "views_checked_at": "2026-12-18T01:19:56.887Z",
+   "tools_reported": [
+    "Claude Opus 5.5",
+    "GPT-6.2 Sol",
+    "Claude",
+    "Seedream 5.5",
+    "Seedance 2.5",
+    "Suno",
+    "ElevenLabs",
+    "Adobe Creative Cloud"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -1078,6 +1118,41 @@
    "resources": []
   },
   {
+   "id": "2133155704588632504",
+   "category": "product",
+   "title": {
+    "zh": "Half Day 桃子汽水办公室广告",
+    "en": "Half Day peach soda office commercial"
+   },
+   "creator": {
+    "handle": "mhdfaran",
+    "name": "Farhan"
+   },
+   "original_post_url": "https://x.com/mhdfaran/status/2133155704588632504",
+   "posted_at": "2026-12-16T11:02:06.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133155671722094592/img/ap4aeUPOHtH6gdAh.jpg"
+    }
+   ],
+   "views": 82190,
+   "likes": 191,
+   "bookmarks": 157,
+   "views_checked_at": "2026-12-18T01:19:56.887Z",
+   "tools_reported": [
+    "Nano Banana 3",
+    "HappyWan",
+    "Dreamina AI"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118263296520519786",
    "category": "gif",
    "title": {
@@ -1657,6 +1732,68 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133179304234398081",
+   "category": "comparison",
+   "title": {
+    "zh": "七款图像模型的角色设定图对比",
+    "en": "Character sheet prompt across seven image models"
+   },
+   "creator": {
+    "handle": "VibeEverything",
+    "name": "LOOPY"
+   },
+   "original_post_url": "https://x.com/VibeEverything/status/2133179304234398081",
+   "posted_at": "2026-12-16T12:35:53.000Z",
+   "language": "ko",
+   "media": [
+    {
+     "type": "photo",
+     "width": 4096,
+     "height": 2304,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZqSHIXaoAAHFqd?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 2048,
+     "height": 1152,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZqSIj-asAAqTCe?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 3840,
+     "height": 2160,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZqSKsKboAADXjn?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 2720,
+     "height": 1536,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZqSLtcbEAApXOv?format=jpg&name=small"
+    }
+   ],
+   "views": 51713,
+   "likes": 529,
+   "bookmarks": 700,
+   "views_checked_at": "2026-12-18T01:19:56.887Z",
+   "tools_reported": [
+    "Nano Banana 3",
+    "Seedream 5.5",
+    "Seedream 5.0 Pro",
+    "HY Image 3.5 Preview",
+    "Minimax H3 Image",
+    "Kling Image 4.0"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/VibeEverything/status/2133179308231549399",
+    "length": 2801,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2133179304234398081"
+   },
    "resources": []
   },
   {

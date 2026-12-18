@@ -1,6 +1,6 @@
 # Model comparisons
 
-65 works, 22 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+66 works, 23 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -24,6 +24,7 @@
 | [Minecraft game screen: Nano Banana 3 vs GPT-Image-2.6](https://x.com/Angaisb_/status/2130342931278291325) | image | [@Angaisb_](https://x.com/Angaisb_) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130342931278291325) |
 | [40-edit desk scene video: Nano Banana 3 vs GPT Image 2.6](https://x.com/argofowl/status/2130862567299911832) | video | [@argofowl](https://x.com/argofowl) | — |
 | [Students running by tracks: Kling 4.0 vs GPT Image 2.6](https://x.com/iamfakhrealam/status/2124518666939334736) | image | [@iamfakhrealam](https://x.com/iamfakhrealam) | — |
+| [Character sheet prompt across seven image models](https://x.com/VibeEverything/status/2133179304234398081) | image | [@VibeEverything](https://x.com/VibeEverything) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2133179304234398081) |
 | [Turkish tea-pouring scene across three image models](https://x.com/ozansihay/status/2130335900798222386) | image | [@ozansihay](https://x.com/ozansihay) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130335900798222386) |
 | [Ten sequential portrait edits: GPT 2.6 vs Nano Banana 3](https://x.com/mark_k/status/2130586604322402698) | video | [@mark_k](https://x.com/mark_k) | — |
 | [Pixel-art banana on a grid: Nano Banana 3 vs GPT Image 2.6](https://x.com/Angaisb_/status/2130334067002372222) | image | [@Angaisb_](https://x.com/Angaisb_) | — |

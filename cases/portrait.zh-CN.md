@@ -1,9 +1,10 @@
 # 人像摄影
 
-共 25 个作品，其中 18 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 26 个作品，其中 18 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
+| [男孩在厨房写作业，短片画面](https://x.com/Wytsekoetse/status/2133273146861953312) | video | [@Wytsekoetse](https://x.com/Wytsekoetse) | — |
 | [戴墨镜穿粉色比基尼的户外高角度自拍](https://x.com/filipugc/status/2129563862693474520) | image | [@filipugc](https://x.com/filipugc) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129563862693474520) |
 | [海滩泳装 Coser 误用超能力搞怪抓拍](https://x.com/DeepBlueX0/status/2130130226726547661) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130130226726547661) |
 | [棕榈树下的条纹比基尼度假自拍](https://x.com/filipugc/status/2129855856632291786) | image | [@filipugc](https://x.com/filipugc) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129855856632291786) |

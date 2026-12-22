@@ -1,6 +1,6 @@
 # 插画动漫
 
-共 38 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 39 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -18,6 +18,7 @@
 | [温馨语言学习农场游戏](https://x.com/alexcooldev/status/2119154946969133308) | image | [@alexcooldev](https://x.com/alexcooldev) | — |
 | [手绘风雪夜城市爱情动画视频](https://x.com/ZaraIrahh/status/2119293619282567471) | video | [@ZaraIrahh](https://x.com/ZaraIrahh) | — |
 | [生活方式拼贴与圣诞老人熊猫节日手绘](https://x.com/mmmiyama_D/status/2118462563331735755) | image | [@mmmiyama_D](https://x.com/mmmiyama_D) | — |
+| [毛毡定格动画风：秋日牵手同行的父母与孩子](https://x.com/Uvacha_ai/status/2134418840025223509) | video | [@Uvacha_ai](https://x.com/Uvacha_ai) | — |
 | [四种水果的复古博物志植物学手绘图鉴](https://x.com/sipteaandcoffee/status/2123882892279349442) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2123882892279349442) |
 | [海滩上坏笑的双马尾二次元少女动画](https://x.com/a0mUYucgm3JTJp9/status/2129331226846621908) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [蓝色管道内玩捉迷藏的动漫少女动画](https://x.com/a0mUYucgm3JTJp9/status/2130418390863098154) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |

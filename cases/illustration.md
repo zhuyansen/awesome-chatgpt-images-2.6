@@ -1,6 +1,6 @@
 # Illustration & anime
 
-38 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+39 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -18,6 +18,7 @@
 | [Cozy language-learning farming game](https://x.com/alexcooldev/status/2119154946969133308) | image | [@alexcooldev](https://x.com/alexcooldev) | — |
 | [Hand-painted snowy city romance, animated video](https://x.com/ZaraIrahh/status/2119293619282567471) | video | [@ZaraIrahh](https://x.com/ZaraIrahh) | — |
 | [Lifestyle collage and Santa-Panda holiday drawing](https://x.com/mmmiyama_D/status/2118462563331735755) | image | [@mmmiyama_D](https://x.com/mmmiyama_D) | — |
+| [Felt stop-motion animation of parent and child in autumn](https://x.com/Uvacha_ai/status/2134418840025223509) | video | [@Uvacha_ai](https://x.com/Uvacha_ai) | — |
 | [Vintage botanical illustration plates of four fruits](https://x.com/sipteaandcoffee/status/2123882892279349442) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2123882892279349442) |
 | [Mischievous twin-tailed anime girl on beach, animation](https://x.com/a0mUYucgm3JTJp9/status/2129331226846621908) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |
 | [Anime girl playing tag in a blue tunnel, animation](https://x.com/a0mUYucgm3JTJp9/status/2130418390863098154) | video | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) | — |

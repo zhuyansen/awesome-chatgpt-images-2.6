@@ -1,6 +1,6 @@
 # Portraits & photo
 
-26 works, 18 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+28 works, 18 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -21,9 +21,11 @@
 | [Poolside swimsuit portrait with a playful wink](https://x.com/XeroMETAL/status/2119432059760566311) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [Four teahouse portraits in short qipaos with magazine text](https://x.com/DeepBlueX0/status/2128883527047688598) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128883527047688598) |
 | [Four photoreal office snapshots of a Japanese woman](https://x.com/buusk4/status/2118543259257712714) | image | [@buusk4](https://x.com/buusk4) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118543259257712714) |
+| [Short video of a woman in pink gingham bikini poolside](https://x.com/XeroMETAL/status/2134193752336146592) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [Cropped knitwear fashion lookbook with editorial text](https://x.com/DeepBlueX0/status/2129373255353901487) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129373255353901487) |
 | [Coastal resort terrace mirror selfie in white bikini](https://x.com/filipugc/status/2130645057682464876) | image | [@filipugc](https://x.com/filipugc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130645057682464876) |
 | [Smiling woman in floral bikini by a pool, video](https://x.com/XeroMETAL/status/2127761128508039677) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
+| [Short video of a woman in pale blue bikini by a pool](https://x.com/XeroMETAL/status/2134248720976027899) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
 | [Historical Chinese women's innerwear portrait posters](https://x.com/DeepBlueX0/status/2126508537883037710) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126508537883037710) |
 | [Three-panel Y2K studio portrait collage of a woman](https://x.com/mehvishs25/status/2128496854652654044) | image | [@mehvishs25](https://x.com/mehvishs25) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2128496854652654044) |
 | [Sunlit close-up portraits of a bride under a lace veil](https://x.com/sereinworld/status/2126705700353331674) | image | [@sereinworld](https://x.com/sereinworld) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2126705700353331674) |

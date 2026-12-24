@@ -1,6 +1,6 @@
 # 人像摄影
 
-共 28 个作品，其中 18 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 29 个作品，其中 19 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -22,6 +22,7 @@
 | [茶室改良短旗袍极简排版随拍四张](https://x.com/DeepBlueX0/status/2128883527047688598) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2128883527047688598) |
 | [四张写实日本女性办公室随拍](https://x.com/buusk4/status/2118543259257712714) | image | [@buusk4](https://x.com/buusk4) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2118543259257712714) |
 | [阳光泳池畔穿粉色格纹比基尼的女生短片](https://x.com/XeroMETAL/status/2134193752336146592) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |
+| [日式拉面馆阳光窗边的女子抓拍人像](https://x.com/Goodmanprotocol/status/2135291346781184096) | image | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2135291346781184096) |
 | [双语排版短款针织穿搭时尚抓拍组图](https://x.com/DeepBlueX0/status/2129373255353901487) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129373255353901487) |
 | [海滨度假露台白比基尼女子对镜自拍](https://x.com/filipugc/status/2130645057682464876) | image | [@filipugc](https://x.com/filipugc) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130645057682464876) |
 | [泳池边穿碎花比基尼微笑的短发女生视频](https://x.com/XeroMETAL/status/2127761128508039677) | video | [@XeroMETAL](https://x.com/XeroMETAL) | — |

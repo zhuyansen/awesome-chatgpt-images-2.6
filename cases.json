@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-22T07:45:35.367Z",
- "updated_at": "2026-12-22T07:45:35.367Z",
+ "stats_checked_at": "2026-12-23T17:54:07.419Z",
+ "updated_at": "2026-12-23T17:54:07.419Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -7949,6 +7949,43 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135291346781184096",
+   "category": "portrait",
+   "title": {
+    "zh": "日式拉面馆阳光窗边的女子抓拍人像",
+    "en": "Woman eating ramen by a sunlit window, candid portrait"
+   },
+   "creator": {
+    "handle": "Goodmanprotocol",
+    "name": "Saul Goodman"
+   },
+   "original_post_url": "https://x.com/Goodmanprotocol/status/2135291346781184096",
+   "posted_at": "2026-12-22T08:28:23.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 941,
+     "height": 1672,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaIUKH6bQAAQjNO?format=jpg&name=small"
+    }
+   ],
+   "views": 9422,
+   "likes": 101,
+   "bookmarks": 20,
+   "views_checked_at": "2026-12-23T17:54:07.419Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Goodmanprotocol/status/2135291346781184096",
+    "length": 2371,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2135291346781184096"
+   },
    "resources": []
   },
   {

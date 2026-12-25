@@ -1,6 +1,6 @@
 # 模型对比
 
-共 66 个作品，其中 23 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 67 个作品，其中 23 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -54,6 +54,7 @@
 | [四款模型下的男子抱小狗闪光灯人像对比](https://x.com/Satori_btc/status/2132432422084243486) | image | [@Satori_btc](https://x.com/Satori_btc) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2132432422084243486) |
 | [Minecraft 方块地形：Nano Banana 3 与 GPT Image 2.6 对比](https://x.com/Angaisb_/status/2130343259314504170) | image | [@Angaisb_](https://x.com/Angaisb_) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130343259314504170) |
 | [日式精华液电商详情页：GPT-Image-2.6 与 NanoBanana3 对比](https://x.com/tas_buppan/status/2130676710354059674) | image | [@tas_buppan](https://x.com/tas_buppan) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130676710354059674) |
+| [Atlas 浏览器图标：Nano Banana 3 对比 ChatGPT Images 2.6](https://x.com/voidGPT/status/2135629985696428212) | image | [@voidGPT](https://x.com/voidGPT) | — |
 | [翠鸟俯冲点水：Nano Banana 3 与 GPT Image 2.6 对比](https://x.com/Bhavani_00007/status/2130347222781091920) | image | [@Bhavani_00007](https://x.com/Bhavani_00007) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2130347222781091920) |
 | [两种图像模型的咖啡馆人像对比](https://x.com/ash_twtz/status/2118332926769480091) | image | [@ash_twtz](https://x.com/ash_twtz) | — |
 | [三种图像模型的女性自拍对比](https://x.com/DavidRunsAds/status/2121679564929958152) | image | [@DavidRunsAds](https://x.com/DavidRunsAds) | — |

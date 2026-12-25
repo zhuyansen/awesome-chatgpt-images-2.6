@@ -1,6 +1,6 @@
 # Model comparisons
 
-66 works, 23 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+67 works, 23 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -54,6 +54,7 @@
 | [Man holding puppy flash portrait across four models](https://x.com/Satori_btc/status/2132432422084243486) | image | [@Satori_btc](https://x.com/Satori_btc) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2132432422084243486) |
 | [Minecraft voxel terrain: Nano Banana 3 vs GPT Image 2.6](https://x.com/Angaisb_/status/2130343259314504170) | image | [@Angaisb_](https://x.com/Angaisb_) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130343259314504170) |
 | [Japanese serum LP ad: GPT-Image-2.6 vs NanoBanana3](https://x.com/tas_buppan/status/2130676710354059674) | image | [@tas_buppan](https://x.com/tas_buppan) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130676710354059674) |
+| [Atlas browser logo: Nano Banana 3 vs. ChatGPT Images 2.6](https://x.com/voidGPT/status/2135629985696428212) | image | [@voidGPT](https://x.com/voidGPT) | — |
 | [Diving kingfisher: Nano Banana 3 vs GPT Image 2.6](https://x.com/Bhavani_00007/status/2130347222781091920) | image | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2130347222781091920) |
 | [Café portraits compared across two image models](https://x.com/ash_twtz/status/2118332926769480091) | image | [@ash_twtz](https://x.com/ash_twtz) | — |
 | [Three-model comparison of a beauty selfie](https://x.com/DavidRunsAds/status/2121679564929958152) | image | [@DavidRunsAds](https://x.com/DavidRunsAds) | — |

@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-23T17:54:07.419Z",
- "updated_at": "2026-12-23T17:54:07.419Z",
+ "stats_checked_at": "2026-12-25T01:19:50.873Z",
+ "updated_at": "2026-12-25T01:19:50.873Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -4971,6 +4971,39 @@
     "length": 538,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2118181775688241456"
    },
+   "resources": []
+  },
+  {
+   "id": "2135629985696428212",
+   "category": "comparison",
+   "title": {
+    "zh": "Atlas 浏览器图标：Nano Banana 3 对比 ChatGPT Images 2.6",
+    "en": "Atlas browser logo: Nano Banana 3 vs. ChatGPT Images 2.6"
+   },
+   "creator": {
+    "handle": "voidGPT",
+    "name": "Void ■"
+   },
+   "original_post_url": "https://x.com/voidGPT/status/2135629985696428212",
+   "posted_at": "2026-12-23T06:54:01.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 2916,
+     "height": 1598,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaNHdKEbMAAG6_i?format=jpg&name=small"
+    }
+   ],
+   "views": 20541,
+   "likes": 208,
+   "bookmarks": 37,
+   "views_checked_at": "2026-12-25T01:19:50.873Z",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {

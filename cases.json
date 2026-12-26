@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-25T01:19:50.873Z",
- "updated_at": "2026-12-25T01:19:50.873Z",
+ "stats_checked_at": "2026-12-26T01:19:10.031Z",
+ "updated_at": "2026-12-26T01:19:10.031Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -5976,6 +5976,55 @@
    ],
    "reference_assets": true,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135992252640239775",
+   "category": "design",
+   "title": {
+    "zh": "三座世界地标的拱门风旅行信息海报",
+    "en": "Travel infographic posters for three world landmarks"
+   },
+   "creator": {
+    "handle": "Naiknelofar788",
+    "name": "simeon-sanai"
+   },
+   "original_post_url": "https://x.com/Naiknelofar788/status/2135992252640239775",
+   "posted_at": "2026-12-24T06:53:32.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1122,
+     "height": 1402,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaSRoFpbEAAF48n?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1122,
+     "height": 1402,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaSRoGSa8AAb037?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1122,
+     "height": 1402,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaSRoFpasAAhsfZ?format=jpg&name=small"
+    }
+   ],
+   "views": 16688,
+   "likes": 165,
+   "bookmarks": 23,
+   "views_checked_at": "2026-12-26T01:19:10.031Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/Naiknelofar788/status/2135992252640239775",
+    "length": 2229,
+    "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2135992252640239775"
+   },
    "resources": []
   },
   {

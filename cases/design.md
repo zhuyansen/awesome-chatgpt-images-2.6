@@ -1,6 +1,6 @@
 # Posters, typography & design
 
-45 works, 31 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+46 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -27,6 +27,7 @@
 | [Split-screen photo and geometric emblem poster series](https://x.com/Ziha_ai/status/2129816542179443076) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129816542179443076) |
 | [Multi-outfit costume reference board](https://x.com/1banana2546/status/2119627454767829342) | image | [@1banana2546](https://x.com/1banana2546) | [Brief](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2119627454767829342) |
 | [Minimalist negative-space posters of four iconic heroines](https://x.com/DeepBlueX0/status/2125797925695684995) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2125797925695684995) |
+| [Travel infographic posters for three world landmarks](https://x.com/Naiknelofar788/status/2135992252640239775) | image | [@Naiknelofar788](https://x.com/Naiknelofar788) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2135992252640239775) |
 | [Landmarks in split photo and geometric poster series](https://x.com/ZaraIrahh/status/2124087683983257695) | image | [@ZaraIrahh](https://x.com/ZaraIrahh) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2124087683983257695) |
 | [Artistic typography and graphic design poster series](https://x.com/MrLarus/status/2125257923131773007) | image | [@MrLarus](https://x.com/MrLarus) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2125257923131773007) |
 | [Three editorial diptych posters pairing photos and diagrams](https://x.com/sipteaandcoffee/status/2127108231008850187) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2127108231008850187) |

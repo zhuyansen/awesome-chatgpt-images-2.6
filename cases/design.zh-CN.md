@@ -1,6 +1,6 @@
 # 海报排版
 
-共 45 个作品，其中 31 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 46 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -27,6 +27,7 @@
 | [摄影与几何徽章上下分屏海报系列](https://x.com/Ziha_ai/status/2129816542179443076) | image | [@Ziha_ai](https://x.com/Ziha_ai) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129816542179443076) |
 | [多套服装造型参考板](https://x.com/1banana2546/status/2119627454767829342) | image | [@1banana2546](https://x.com/1banana2546) | [一句话指令](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2119627454767829342) |
 | [四位经典虚构女性角色极简负空间海报](https://x.com/DeepBlueX0/status/2125797925695684995) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2125797925695684995) |
+| [三座世界地标的拱门风旅行信息海报](https://x.com/Naiknelofar788/status/2135992252640239775) | image | [@Naiknelofar788](https://x.com/Naiknelofar788) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2135992252640239775) |
 | [地标建筑摄影与几何抽象分屏海报系列](https://x.com/ZaraIrahh/status/2124087683983257695) | image | [@ZaraIrahh](https://x.com/ZaraIrahh) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2124087683983257695) |
 | [区块化排版与文字融合艺术海报系列](https://x.com/MrLarus/status/2125257923131773007) | image | [@MrLarus](https://x.com/MrLarus) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2125257923131773007) |
 | [摄影与蓝色图解对照的编辑风双联海报三张](https://x.com/sipteaandcoffee/status/2127108231008850187) | image | [@sipteaandcoffee](https://x.com/sipteaandcoffee) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2127108231008850187) |

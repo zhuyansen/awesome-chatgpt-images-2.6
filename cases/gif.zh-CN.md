@@ -1,6 +1,6 @@
 # GIF 动图
 
-共 32 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 33 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -31,6 +31,7 @@
 | [含角色状态栏的像素风俯视角 RPG 森林小径动画](https://x.com/gamemangaanime/status/2126053444452757556) | video | [@gamemangaanime](https://x.com/gamemangaanime) | — |
 | [GTA 风格落日城市景观，AI 动作短片画面](https://x.com/MonetizationDon/status/2125113263327158332) | video | [@MonetizationDon](https://x.com/MonetizationDon) | — |
 | [动漫角色 GIF 海报合集](https://x.com/Leviwoyun/status/2118991862564262140) | video | [@Leviwoyun](https://x.com/Leviwoyun) | — |
+| [Ostrelle 复古 GT 跑车网站交互界面动画](https://x.com/its_theoux/status/2136826430722134336) | video | [@its_theoux](https://x.com/its_theoux) | — |
 | [像素风女巫施放魔法循环 GIF](https://x.com/Mayz1169/status/2119108577927548944) | gif | [@Mayz1169](https://x.com/Mayz1169) | — |
 | [戴大帽子的绿色角色阅读报纸循环 GIF](https://x.com/testingcatalog/status/2118138826212385225) | gif | [@testingcatalog](https://x.com/testingcatalog) | — |
 | [卡特曼角色循环 GIF](https://x.com/DeryaTR_/status/2118135257618657778) | gif | [@DeryaTR_](https://x.com/DeryaTR_) | — |

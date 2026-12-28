@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-26T01:19:10.031Z",
- "updated_at": "2026-12-26T01:19:10.031Z",
+ "stats_checked_at": "2026-12-28T01:19:14.942Z",
+ "updated_at": "2026-12-28T01:19:14.942Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -7876,6 +7876,39 @@
     "Nano Banana 2.1",
     "Seed Audio 1.5",
     "Magenta RealTime 2 Small"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136826430722134336",
+   "category": "gif",
+   "title": {
+    "zh": "Ostrelle 复古 GT 跑车网站交互界面动画",
+    "en": "Ostrelle GT vintage car website UI animation"
+   },
+   "creator": {
+    "handle": "its_theoux",
+    "name": "Theo"
+   },
+   "original_post_url": "https://x.com/its_theoux/status/2136826430722134336",
+   "posted_at": "2026-12-26T14:08:16.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1658,
+     "height": 1080,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136826374229008385/img/1IpjsxCFrz4wGF83.jpg"
+    }
+   ],
+   "views": 10384,
+   "likes": 253,
+   "bookmarks": 168,
+   "views_checked_at": "2026-12-28T01:19:14.942Z",
+   "tools_reported": [
+    "Opus 5.6"
    ],
    "reference_assets": false,
    "prompt": null,

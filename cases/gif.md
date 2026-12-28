@@ -1,6 +1,6 @@
 # GIFs & animation
 
-32 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+33 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -31,6 +31,7 @@
 | [Animated pixel-art RPG forest path with character HUD](https://x.com/gamemangaanime/status/2126053444452757556) | video | [@gamemangaanime](https://x.com/gamemangaanime) | — |
 | [GTA-inspired sunset cityscape, AI short film frame](https://x.com/MonetizationDon/status/2125113263327158332) | video | [@MonetizationDon](https://x.com/MonetizationDon) | — |
 | [Anime character GIF poster collection](https://x.com/Leviwoyun/status/2118991862564262140) | video | [@Leviwoyun](https://x.com/Leviwoyun) | — |
+| [Ostrelle GT vintage car website UI animation](https://x.com/its_theoux/status/2136826430722134336) | video | [@its_theoux](https://x.com/its_theoux) | — |
 | [Pixel-art witch casting spells, looping GIF](https://x.com/Mayz1169/status/2119108577927548944) | gif | [@Mayz1169](https://x.com/Mayz1169) | — |
 | [Green sombrero characters reading newspapers, looping GIF](https://x.com/testingcatalog/status/2118138826212385225) | gif | [@testingcatalog](https://x.com/testingcatalog) | — |
 | [Cartman character loop GIF](https://x.com/DeryaTR_/status/2118135257618657778) | gif | [@DeryaTR_](https://x.com/DeryaTR_) | — |

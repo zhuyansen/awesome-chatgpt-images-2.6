@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-28T01:19:14.942Z",
- "updated_at": "2026-12-28T01:19:14.942Z",
+ "stats_checked_at": "2026-12-29T01:18:46.257Z",
+ "updated_at": "2026-12-29T01:18:46.257Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -3780,6 +3780,40 @@
    "resources": []
   },
   {
+   "id": "2137228353966866753",
+   "category": "illustration",
+   "title": {
+    "zh": "3D 动画风嘉米与七川美华厨房对决",
+    "en": "3D animated Cammy vs Rainbow Mika kitchen fight"
+   },
+   "creator": {
+    "handle": "SFYakuzaWars",
+    "name": "Street Fighter: Yakuza Wars"
+   },
+   "original_post_url": "https://x.com/SFYakuzaWars/status/2137228353966866753",
+   "posted_at": "2026-12-27T16:45:22.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137227546026455040/img/SVkHwqfMmCzIoJMU.jpg"
+    }
+   ],
+   "views": 26178,
+   "likes": 464,
+   "bookmarks": 339,
+   "views_checked_at": "2026-12-29T01:18:46.257Z",
+   "tools_reported": [
+    "Seedance 2.6",
+    "Dreamina"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2129472697986089275",
    "category": "design",
    "title": {
@@ -5140,6 +5174,39 @@
    "views_checked_at": "2026-11-07T07:43:33.410Z",
    "tools_reported": [
     "Nano Banana"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2137008731388874814",
+   "category": "illustration",
+   "title": {
+    "zh": "90 年代日漫风悟空救爷爷 16 格分镜图",
+    "en": "90s anime 4x4 storyboard of Goku saving Grandpa Gohan"
+   },
+   "creator": {
+    "handle": "pabloprompt",
+    "name": "Pablo Prompt"
+   },
+   "original_post_url": "https://x.com/pabloprompt/status/2137008731388874814",
+   "posted_at": "2026-12-27T02:12:39.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1920,
+     "height": 1072,
+     "thumbnail_url": "https://pbs.twimg.com/media/HagtEphWEAACrlf?format=jpg&name=small"
+    }
+   ],
+   "views": 19849,
+   "likes": 328,
+   "bookmarks": 421,
+   "views_checked_at": "2026-12-29T01:18:46.257Z",
+   "tools_reported": [
+    "Kling 4.5 Preview"
    ],
    "reference_assets": false,
    "prompt": null,

@@ -1,6 +1,6 @@
 # 插画动漫
 
-共 39 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 41 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -10,10 +10,12 @@
 | [东方玄幻风四位动漫游戏女角 3D 海报](https://x.com/DeepBlueX0/status/2129772558069506105) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2129772558069506105) |
 | [樱与卡琳极道风结局动画](https://x.com/SFYakuzaWars/status/2128495530393149689) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
 | [黑暗科幻风的“信号丢失”音乐视频](https://x.com/studio_yebisu/status/2119963905380536814) | video | [@studio_yebisu](https://x.com/studio_yebisu) | — |
+| [3D 动画风嘉米与七川美华厨房对决](https://x.com/SFYakuzaWars/status/2137228353966866753) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
 | [纸张拼贴风太阳与飞鸟动画](https://x.com/kevin_t_ngo/status/2119436039488156158) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [粉彩剪纸风游戏场景中的微笑团子](https://x.com/kevin_t_ngo/status/2122969346935017497) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [复古博物志手绘风 GTA 角色研究图鉴](https://x.com/Just_sharon7/status/2123822959085412744) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [完整提示词](https://jasonzhu.ai/zh/prompts/chatgpt-images-2-6/2123822959085412744) |
 | [《The Hollow》暗黑奇幻动画短片的幽暗森林场景](https://x.com/prayz_dev/status/2130972294755598733) | video | [@prayz_dev](https://x.com/prayz_dev) | — |
+| [90 年代日漫风悟空救爷爷 16 格分镜图](https://x.com/pabloprompt/status/2137008731388874814) | image | [@pabloprompt](https://x.com/pabloprompt) | — |
 | [科幻短片《AFTER US》：沙漠精灵手捧发光嫩芽](https://x.com/DRPC777/status/2131960793017053630) | video | [@DRPC777](https://x.com/DRPC777) | — |
 | [温馨语言学习农场游戏](https://x.com/alexcooldev/status/2119154946969133308) | image | [@alexcooldev](https://x.com/alexcooldev) | — |
 | [手绘风雪夜城市爱情动画视频](https://x.com/ZaraIrahh/status/2119293619282567471) | video | [@ZaraIrahh](https://x.com/ZaraIrahh) | — |

@@ -1,6 +1,6 @@
 # Illustration & anime
 
-39 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+41 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -10,10 +10,12 @@
 | [Oriental fantasy 3D posters of four anime heroines](https://x.com/DeepBlueX0/status/2129772558069506105) | image | [@DeepBlueX0](https://x.com/DeepBlueX0) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2129772558069506105) |
 | [Sakura vs. Karin yakuza anime ending animation](https://x.com/SFYakuzaWars/status/2128495530393149689) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
 | [Dark sci-fi signal-lost music video](https://x.com/studio_yebisu/status/2119963905380536814) | video | [@studio_yebisu](https://x.com/studio_yebisu) | — |
+| [3D animated Cammy vs Rainbow Mika kitchen fight](https://x.com/SFYakuzaWars/status/2137228353966866753) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
 | [Paper-collage sun and birds animation](https://x.com/kevin_t_ngo/status/2119436039488156158) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [Smiling blob in a pastel paper-cut game landscape](https://x.com/kevin_t_ngo/status/2122969346935017497) | video | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [GTA characters as vintage natural history study plates](https://x.com/Just_sharon7/status/2123822959085412744) | image | [@Just_sharon7](https://x.com/Just_sharon7) | [Full prompt](https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2123822959085412744) |
 | [Dark mossy forest scene from animated short "The Hollow"](https://x.com/prayz_dev/status/2130972294755598733) | video | [@prayz_dev](https://x.com/prayz_dev) | — |
+| [90s anime 4x4 storyboard of Goku saving Grandpa Gohan](https://x.com/pabloprompt/status/2137008731388874814) | image | [@pabloprompt](https://x.com/pabloprompt) | — |
 | [Desert elf with glowing sprout in AFTER US short video](https://x.com/DRPC777/status/2131960793017053630) | video | [@DRPC777](https://x.com/DRPC777) | — |
 | [Cozy language-learning farming game](https://x.com/alexcooldev/status/2119154946969133308) | image | [@alexcooldev](https://x.com/alexcooldev) | — |
 | [Hand-painted snowy city romance, animated video](https://x.com/ZaraIrahh/status/2119293619282567471) | video | [@ZaraIrahh](https://x.com/ZaraIrahh) | — |

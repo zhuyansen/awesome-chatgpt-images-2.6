@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-29T01:18:46.257Z",
- "updated_at": "2026-12-29T01:18:46.257Z",
+ "stats_checked_at": "2026-12-31T01:18:48.903Z",
+ "updated_at": "2026-12-31T01:18:48.903Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -178,6 +178,42 @@
     "Nano Banana 3"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2138038177134776327",
+   "category": "illustration",
+   "title": {
+    "zh": "油画风 3D 格斗动画：嘉米对战七川美华",
+    "en": "Cammy vs. Rainbow Mika, stylized 3D fight animation"
+   },
+   "creator": {
+    "handle": "SFYakuzaWars",
+    "name": "Street Fighter: Yakuza Wars"
+   },
+   "original_post_url": "https://x.com/SFYakuzaWars/status/2138038177134776327",
+   "posted_at": "2026-12-29T22:23:18.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138036421071966208/img/0XyW1Xl76PXJq045.jpg"
+    }
+   ],
+   "views": 206988,
+   "likes": 2648,
+   "bookmarks": 1774,
+   "views_checked_at": "2026-12-31T01:18:48.903Z",
+   "tools_reported": [
+    "Seedance 2.6",
+    "Dreamina",
+    "GPT-6.3 Astra",
+    "Suno"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },

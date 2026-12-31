@@ -1,9 +1,10 @@
 # 插画动漫
 
-共 41 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 42 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
+| [油画风 3D 格斗动画：嘉米对战七川美华](https://x.com/SFYakuzaWars/status/2138038177134776327) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
 | [四张浓烈日漫风《海贼王》船员角色特写](https://x.com/celsi_art/status/2131728199205986533) | image | [@celsi_art](https://x.com/celsi_art) | — |
 | [雨中码头街道的 3D 第一人称游戏视频](https://x.com/chongdashu/status/2132032608813093243) | video | [@chongdashu](https://x.com/chongdashu) | — |
 | [温馨语言学习农场游戏界面](https://x.com/alexcooldev/status/2118446768006541800) | video | [@alexcooldev](https://x.com/alexcooldev) | — |

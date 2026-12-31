@@ -1,9 +1,10 @@
 # Illustration & anime
 
-41 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+42 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
+| [Cammy vs. Rainbow Mika, stylized 3D fight animation](https://x.com/SFYakuzaWars/status/2138038177134776327) | video | [@SFYakuzaWars](https://x.com/SFYakuzaWars) | — |
 | [Four One Piece crew portraits in vivid anime style](https://x.com/celsi_art/status/2131728199205986533) | image | [@celsi_art](https://x.com/celsi_art) | — |
 | [Rainy harbor street in 3D first-person game video](https://x.com/chongdashu/status/2132032608813093243) | video | [@chongdashu](https://x.com/chongdashu) | — |
 | [Cozy language-learning farm game interface](https://x.com/alexcooldev/status/2118446768006541800) | video | [@alexcooldev](https://x.com/alexcooldev) | — |

@@ -4,8 +4,8 @@
  "released": "2026-11-04T23:35:14Z",
  "inclusion_rule": "Original post by the creator, images / GIF / video attached, >= 5000 views on that post, creator states it was made with ChatGPT Images 2.6 (GPT-Image-2.6). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-31T01:18:48.903Z",
- "updated_at": "2026-12-31T01:18:48.903Z",
+ "stats_checked_at": "2027-01-01T01:17:49.771Z",
+ "updated_at": "2027-01-01T01:17:49.771Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -8749,6 +8749,39 @@
     "length": 1727,
     "page_url": "https://jasonzhu.ai/en/prompts/chatgpt-images-2-6/2122546769049624715"
    },
+   "resources": []
+  },
+  {
+   "id": "2138148880634335711",
+   "category": "gif",
+   "title": {
+    "zh": "复古跑车品牌网页界面动画",
+    "en": "Classic sports car website UI animation"
+   },
+   "creator": {
+    "handle": "its_theoux",
+    "name": "Theo"
+   },
+   "original_post_url": "https://x.com/its_theoux/status/2138148880634335711",
+   "posted_at": "2026-12-30T05:43:12.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1658,
+     "height": 1080,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138148784458924032/img/sXBJxRdc7nWJnZCf.jpg"
+    }
+   ],
+   "views": 7881,
+   "likes": 146,
+   "bookmarks": 83,
+   "views_checked_at": "2027-01-01T01:17:49.771Z",
+   "tools_reported": [
+    "Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {

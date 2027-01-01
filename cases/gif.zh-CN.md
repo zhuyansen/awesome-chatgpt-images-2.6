@@ -1,6 +1,6 @@
 # GIF 动图
 
-共 33 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 34 个作品，其中 8 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 类型 | 创作者 | 提示词 |
 |---|---|---|---|
@@ -34,6 +34,7 @@
 | [Ostrelle 复古 GT 跑车网站交互界面动画](https://x.com/its_theoux/status/2136826430722134336) | video | [@its_theoux](https://x.com/its_theoux) | — |
 | [像素风女巫施放魔法循环 GIF](https://x.com/Mayz1169/status/2119108577927548944) | gif | [@Mayz1169](https://x.com/Mayz1169) | — |
 | [戴大帽子的绿色角色阅读报纸循环 GIF](https://x.com/testingcatalog/status/2118138826212385225) | gif | [@testingcatalog](https://x.com/testingcatalog) | — |
+| [复古跑车品牌网页界面动画](https://x.com/its_theoux/status/2138148880634335711) | video | [@its_theoux](https://x.com/its_theoux) | — |
 | [卡特曼角色循环 GIF](https://x.com/DeryaTR_/status/2118135257618657778) | gif | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [动漫偶像心跳舞的低中高模式对比](https://x.com/Mayz1169/status/2118241781074862569) | video | [@Mayz1169](https://x.com/Mayz1169) | — |
 | [GTA 风格城市落日，AI 动作短片画面](https://x.com/MonetizationDon/status/2125194893853122823) | video | [@MonetizationDon](https://x.com/MonetizationDon) | — |

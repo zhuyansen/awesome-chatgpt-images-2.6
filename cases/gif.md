@@ -1,6 +1,6 @@
 # GIFs & animation
 
-33 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+34 works, 8 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Type | Creator | Prompt |
 |---|---|---|---|
@@ -34,6 +34,7 @@
 | [Ostrelle GT vintage car website UI animation](https://x.com/its_theoux/status/2136826430722134336) | video | [@its_theoux](https://x.com/its_theoux) | — |
 | [Pixel-art witch casting spells, looping GIF](https://x.com/Mayz1169/status/2119108577927548944) | gif | [@Mayz1169](https://x.com/Mayz1169) | — |
 | [Green sombrero characters reading newspapers, looping GIF](https://x.com/testingcatalog/status/2118138826212385225) | gif | [@testingcatalog](https://x.com/testingcatalog) | — |
+| [Classic sports car website UI animation](https://x.com/its_theoux/status/2138148880634335711) | video | [@its_theoux](https://x.com/its_theoux) | — |
 | [Cartman character loop GIF](https://x.com/DeryaTR_/status/2118135257618657778) | gif | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [Anime idol heartbeat dance, low/medium/high comparison](https://x.com/Mayz1169/status/2118241781074862569) | video | [@Mayz1169](https://x.com/Mayz1169) | — |
 | [GTA-inspired city sunset, AI short film frame](https://x.com/MonetizationDon/status/2125194893853122823) | video | [@MonetizationDon](https://x.com/MonetizationDon) | — |
